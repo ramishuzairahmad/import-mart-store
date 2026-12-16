@@ -152,6 +152,14 @@
   .delivery-note{font-size:13px;color:var(--muted);margin:0 0 16px}
   .drawer-foot .btn{width:100%}
   .drawer-foot .btn[aria-disabled="true"]{opacity:.45;pointer-events:none}
+  .checkout-form{margin:0 0 14px;display:grid;gap:10px}
+  .checkout-form .cf-title{font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:2px 0 0}
+  .checkout-form input,.checkout-form textarea{width:100%;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;font:inherit;font-size:15px;background:#fff;color:var(--text)}
+  .checkout-form input:focus,.checkout-form textarea:focus{outline:none;border-color:#111}
+  .checkout-form input.cf-error,.checkout-form textarea.cf-error{border-color:#e05252;background:#fff7f7}
+  .checkout-form textarea{resize:vertical;min-height:64px}
+  .cf-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .cf-hint{font-size:12.5px;color:var(--muted);margin:0}
 
   /* modals */
   .modal{position:fixed;inset:0;z-index:70;display:grid;place-items:start center;padding:8vh 16px 16px;visibility:hidden;opacity:0;transition:.25s}
@@ -342,6 +350,16 @@
     <div class="drawer-foot">
       <div class="cart-total"><span>Order total</span><strong id="cartTotal">Rs. 0</strong></div>
       <p class="delivery-note">Delivery: Rawalpindi / Islamabad COD Rs 200 • Baqi Pakistan advance Rs 300 • Fateh Jang FREE</p>
+      <form class="checkout-form" id="checkoutForm" novalidate>
+        <p class="cf-title">Order ki tafseel</p>
+        <input id="cfName" type="text" placeholder="Aap ka naam *" autocomplete="name" />
+        <div class="cf-row">
+          <input id="cfPhone" type="tel" placeholder="Mobile number *" autocomplete="tel" inputmode="tel" />
+          <input id="cfCity" type="text" placeholder="Sheher *" autocomplete="address-level2" />
+        </div>
+        <textarea id="cfAddress" placeholder="Poora pata *" autocomplete="street-address"></textarea>
+        <p class="cf-hint">Button dabane par ye tafseel WhatsApp par tayyar message ki soorat mein chali jayegi.</p>
+      </form>
       <a class="btn btn-green" id="checkoutBtn" href="https://wa.me/923015550121" target="_blank" rel="noopener" aria-disabled="true">Order on WhatsApp</a>
     </div>
   </aside>

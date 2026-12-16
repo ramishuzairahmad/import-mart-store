@@ -19,9 +19,32 @@
     return (p.old_price && p.old_price > p.price) ? Math.round((1 - p.price / p.old_price) * 100) : 0;
   }
   function waLink(msg) { return 'https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(msg); }
-  function orderMessage(items, total) {
+  function orderMessage(items, total, customer) {
     var lines = items.map(function (it) { return '• ' + it.qty + 'x ' + it.name + ' — ' + money(it.price * it.qty); });
-    return 'Assalam-o-Alaikum! Mujhe Import Mart se order karna hai:\n' + lines.join('\n') + '\nTotal: ' + money(total);
+    var msg = 'Assalam-o-Alaikum! Mujhe Import Mart se order karna hai:\n' + lines.join('\n') + '\nTotal: ' + money(total);
+    if (customer) {
+      msg += '\n\nNaam: ' + customer.name +
+        '\nMobile: ' + customer.phone +
+        '\nSheher: ' + customer.city +
+        '\nPata: ' + customer.address;
+    }
+    return msg;
+  }
+  function checkoutCustomer() {
+    var name = $('cfName'), phone = $('cfPhone'), city = $('cfCity'), address = $('cfAddress');
+    if (!name || !phone || !city || !address) return null;
+    return {
+      name: name.value.trim(),
+      phone: phone.value.trim(),
+      city: city.value.trim(),
+      address: address.value.trim()
+    };
+  }
+  function syncCheckoutLink() {
+    var total = cart.reduce(function (s, it) { return s + it.price * it.qty; }, 0);
+    var checkout = $('checkoutBtn');
+    if (!cart.length) { checkout.href = 'https://wa.me/' + WA_NUMBER; return; }
+    checkout.href = waLink(orderMessage(cart, total, checkoutCustomer()));
   }
   function loadCart() {
     try {
@@ -217,7 +240,7 @@
     $('cartItems').innerHTML = cart.map(function (item) {
       return '<div class="cart-item"><img src="' + esc(item.image) + '" alt=""><div><h3>' + esc(item.name) + '</h3><div class="cart-item-price">' + money(item.price * item.qty) + '</div><div class="qty"><button type="button" data-action="minus" data-id="' + item.id + '">−</button><span>' + item.qty + '</span><button type="button" data-action="plus" data-id="' + item.id + '">+</button></div></div><button class="remove-item" type="button" data-action="remove" data-id="' + item.id + '" aria-label="Remove">×</button></div>';
     }).join('');
-    checkout.href = waLink(orderMessage(cart, total));
+    syncCheckoutLink();
   }
   function openCart() {
     renderCart();
@@ -251,6 +274,36 @@
     if (action === 'remove' || item.qty < 1) cart = cart.filter(function (entry) { return entry.id !== id; });
     saveCart();
     renderCart();
+  });
+
+  /* ---------- checkout form -> WhatsApp order message ---------- */
+  ['cfName', 'cfPhone', 'cfCity', 'cfAddress'].forEach(function (id) {
+    var el = $(id);
+    if (!el) return;
+    el.addEventListener('input', function () {
+      el.classList.remove('cf-error');
+      syncCheckoutLink();
+    });
+  });
+  $('checkoutForm').addEventListener('submit', function (event) { event.preventDefault(); });
+  $('checkoutBtn').addEventListener('click', function (event) {
+    if (!cart.length) { event.preventDefault(); return; }
+    var customer = checkoutCustomer();
+    var fields = [['cfName', customer.name], ['cfPhone', customer.phone], ['cfCity', customer.city], ['cfAddress', customer.address]];
+    var firstEmpty = null;
+    fields.forEach(function (pair) {
+      var el = $(pair[0]);
+      var empty = !pair[1];
+      el.classList.toggle('cf-error', empty);
+      if (empty && !firstEmpty) firstEmpty = el;
+    });
+    if (firstEmpty) {
+      event.preventDefault();
+      firstEmpty.focus();
+      showToast('Order ke liye naam, number, sheher aur pata lazmi hai');
+      return;
+    }
+    syncCheckoutLink();
   });
 
   /* ---------- search ---------- */
