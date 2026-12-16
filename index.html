@@ -196,7 +196,7 @@
   @media(max-width:820px){
     nav.main-nav{display:none}
     body{padding-bottom:78px}
-    .bottom-nav{position:fixed;left:12px;right:12px;bottom:12px;z-index:45;display:grid;grid-template-columns:repeat(4,1fr);background:#fff;border:1px solid var(--line);border-radius:22px;box-shadow:0 18px 40px rgba(76,29,149,.25);padding:6px 6px calc(6px + env(safe-area-inset-bottom))}
+    .bottom-nav{position:fixed;left:12px;right:12px;bottom:12px;z-index:45;display:grid;grid-template-columns:repeat(5,1fr);background:#fff;border:1px solid var(--line);border-radius:22px;box-shadow:0 18px 40px rgba(76,29,149,.25);padding:6px 6px calc(6px + env(safe-area-inset-bottom))}
     .bottom-nav a,.bottom-nav button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;background:none;border:0;font-size:11.5px;font-weight:700;color:var(--muted);position:relative;padding:6px 0;min-height:52px;border-radius:14px}
     .bottom-nav svg{width:23px;height:23px}
     .bottom-nav .on{color:var(--purple)}
@@ -335,6 +335,55 @@
     html[dir="rtl"] .intro-main{font-size:clamp(14px,4.2vw,18px)}
     html[dir="rtl"] .intro-sub{font-size:13px}
   }
+
+  /* ---------- sort chips, saved, share, cod total, recent, faq ---------- */
+  .sort-row{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding:6px 2px 2px}
+  .sort-row::-webkit-scrollbar{display:none}
+  .sort-chip{flex:0 0 auto;min-height:40px;padding:7px 14px;border-radius:999px;border:1.5px dashed #c9bdf5;background:#f5f1ff;font-weight:700;font-size:12.5px;color:var(--purple);white-space:nowrap}
+  .sort-chip.active{background:var(--navy);border-style:solid;border-color:transparent;color:#fff}
+  .sort-chip:active{transform:scale(.96)}
+  .p-overlay{position:absolute;top:10px;inset-inline-end:10px;z-index:4;display:flex;flex-direction:column;gap:7px}
+  .product.soldout .p-overlay{top:46px}
+  .p-icon-btn{width:42px;height:42px;border:0;border-radius:50%;background:rgba(255,255,255,.94);color:var(--navy);display:grid;place-items:center;box-shadow:0 4px 14px rgba(22,18,43,.22)}
+  .p-icon-btn svg{width:20px;height:20px}
+  .p-icon-btn:active{transform:scale(.9)}
+  .p-heart.on{color:#fff;background:var(--pink)}
+  .p-heart.on svg{fill:#fff}
+  .p-notify-btn{display:flex;align-items:center;justify-content:center;text-align:center;padding:6px 10px;line-height:1.3}
+  .cod-line{margin:0 0 12px;padding:10px 12px;border-radius:12px;background:#ecfdf5;border:1px solid #a7f3d0;color:var(--green-dark);font-weight:800;font-size:13.5px;text-align:center;line-height:1.5}
+  .cod-line:empty{display:none}
+  .cart-cod{margin-bottom:8px}
+  .pm-share-row{display:flex;gap:10px;margin:0 0 18px}
+  .pm-mini-btn{flex:1;min-height:48px;display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1.5px solid var(--line);border-radius:999px;background:#fff;font-weight:800;font-size:14px;color:var(--navy)}
+  .pm-mini-btn svg{width:19px;height:19px}
+  .pm-mini-btn.p-heart.on{background:var(--pink);border-color:transparent;color:#fff}
+  .pm-mini-btn.p-heart.on svg{fill:#fff}
+  .saved-bar{margin:18px 0 4px;text-align:center}
+  .saved-bar .btn{width:min(430px,100%);min-height:54px}
+  .saved-top-count{position:static;display:inline-grid;vertical-align:middle}
+  .recent-rail{margin:34px 0 4px}
+  .recent-rail h2{font-size:19px;font-weight:800;margin:0 0 12px;color:var(--navy)}
+  .recent-track{display:flex;gap:12px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding:2px}
+  .recent-track::-webkit-scrollbar{display:none}
+  .recent-card{flex:0 0 128px;border:1px solid var(--line);border-radius:16px;background:#fff;padding:8px;text-align:start;display:grid;gap:4px;color:inherit}
+  .recent-card img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:11px}
+  .recent-name{font-size:12.5px;font-weight:700;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.7em}
+  .recent-price{color:var(--green);font-weight:800;font-size:13.5px}
+  .faq{margin:38px auto 8px;max-width:820px}
+  .faq h2{font-size:22px;font-weight:800;text-align:center;margin:0 0 16px;color:var(--navy)}
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:16px;margin-bottom:10px;overflow:hidden}
+  .faq-q{width:100%;min-height:54px;display:flex;align-items:center;gap:10px;padding:13px 16px;border:0;background:none;text-align:start;font-weight:800;font-size:14.5px;color:var(--navy)}
+  .faq-q svg{width:18px;height:18px;flex:0 0 18px;margin-inline-start:auto;transition:transform .3s;color:var(--purple)}
+  .faq-item.open .faq-q svg{transform:rotate(180deg)}
+  .faq-a{display:grid;grid-template-rows:0fr;visibility:hidden;transition:grid-template-rows .35s cubic-bezier(.22,1,.36,1),visibility 0s .35s}
+  .faq-item.open .faq-a{grid-template-rows:1fr;visibility:visible;transition:grid-template-rows .35s cubic-bezier(.22,1,.36,1)}
+  .faq-a-in{overflow:hidden;min-height:0}
+  .faq-a p{margin:0;padding:0 16px 16px;color:var(--muted);font-size:14px;line-height:1.7}
+  html[dir="rtl"] .faq-a p{font-size:15.5px;line-height:1.95}
+  .search-chip-row{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 4px}
+  .search-chip{min-height:44px;padding:8px 16px;border-radius:999px;border:1.5px solid var(--line);background:#faf7ff;font-weight:700;font-size:13.5px;color:var(--navy)}
+  .search-chip.recent{background:#fff;color:var(--muted)}
+  .search-chip:active{transform:scale(.96)}
   @media(prefers-reduced-motion:reduce){
     *,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important}
     html{scroll-behavior:auto}
@@ -352,7 +401,7 @@
       <span>IMPORT <span class="mart">MART</span></span>
     </a>
     <nav class="main-nav" aria-label="Main navigation">
-      <a href="#home" data-i18n="navHome">Home</a><a href="#shop" data-i18n="navProducts">Products</a><a href="#categories" data-i18n="navCategories">Categories</a><a href="#contact" data-i18n="navContact">Contact</a>
+      <a href="#home" data-i18n="navHome">Home</a><a href="#shop" data-i18n="navProducts">Products</a><a href="#categories" data-i18n="navCategories">Categories</a><a href="#contact" data-i18n="navContact">Contact</a><a href="#shop" id="openSavedTop"><span data-i18n="navSaved">Saved</span> <span class="cart-count saved-top-count" id="savedCount">0</span></a>
     </nav>
     <div class="head-actions">
       <div class="lang-toggle" role="group" aria-label="Language / زبان">
@@ -391,12 +440,13 @@
     <!-- category chips -->
     <div class="chip-bar" id="categories"><div class="wrap">
       <div class="cat-row" id="catGrid" role="group" aria-label="Categories"></div>
+      <div class="sort-row" id="sortRow" role="group" aria-label="Sort and price filters"></div>
     </div></div>
 
     <!-- products first: one long scrolling grid, newest first -->
     <section id="shop"><div class="wrap">
       <div class="shop-head">
-        <h1><span data-i18n="allProducts">All</span> <span class="grad" data-i18n="productsWord">Products</span></h1>
+        <h1 id="shopHeadTitle"><span data-i18n="allProducts">All</span> <span class="grad" data-i18n="productsWord">Products</span></h1>
         <p id="shopCount"></p>
       </div>
       <div class="products" id="allGrid">
@@ -406,6 +456,13 @@
         <div class="skel"><div class="sk-photo shimmer"></div><div class="sk-line shimmer"></div><div class="sk-line short shimmer"></div><div class="sk-line shimmer"></div><div class="sk-btn shimmer"></div></div>
       </div>
       <p class="empty-note" id="shopEmpty" style="display:none" data-i18n="noProducts">No products in this category yet.</p>
+      <div class="saved-bar" id="savedBar" style="display:none"><button type="button" class="btn btn-green" id="orderSavedBtn">Order saved items on WhatsApp</button></div>
+
+      <!-- recently viewed: slim rail below the grid -->
+      <section class="recent-rail" id="recentRail" style="display:none">
+        <h2 id="recentTitle">Recently Viewed</h2>
+        <div class="recent-track" id="recentTrack"></div>
+      </section>
 
       <!-- trust info below the grid; each item opens WhatsApp help -->
       <div class="trust-row">
@@ -414,6 +471,15 @@
         <button type="button" class="trust-item" data-trust="guarantee"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m5 12 4 4L19 6"/><circle cx="12" cy="12" r="10"/></svg><div><span data-i18n="trust3t" style="display:inline;color:inherit;font-size:13.5px">Working Guarantee</span><span data-i18n="trust3s">Every product tested first</span></div></button>
         <button type="button" class="trust-item" data-trust="video"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m10 9 5 3-5 3V9Z"/></svg><div><span data-i18n="trust4t" style="display:inline;color:inherit;font-size:13.5px">Packing Video</span><span data-i18n="trust4s">Video sent before dispatch</span></div></button>
       </div>
+      <section class="faq" id="faq">
+        <h2 data-i18n="faqTitle">Questions &amp; Answers</h2>
+        <div class="faq-item"><button type="button" class="faq-q" aria-expanded="false"><span data-i18n="faq1q"></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="faq-a" aria-hidden="true"><div class="faq-a-in"><p data-i18n="faq1a"></p></div></div></div>
+        <div class="faq-item"><button type="button" class="faq-q" aria-expanded="false"><span data-i18n="faq2q"></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="faq-a" aria-hidden="true"><div class="faq-a-in"><p data-i18n="faq2a"></p></div></div></div>
+        <div class="faq-item"><button type="button" class="faq-q" aria-expanded="false"><span data-i18n="faq3q"></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="faq-a" aria-hidden="true"><div class="faq-a-in"><p data-i18n="faq3a"></p></div></div></div>
+        <div class="faq-item"><button type="button" class="faq-q" aria-expanded="false"><span data-i18n="faq4q"></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="faq-a" aria-hidden="true"><div class="faq-a-in"><p data-i18n="faq4a"></p></div></div></div>
+        <div class="faq-item"><button type="button" class="faq-q" aria-expanded="false"><span data-i18n="faq5q"></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="faq-a" aria-hidden="true"><div class="faq-a-in"><p data-i18n="faq5a"></p></div></div></div>
+        <div class="faq-item"><button type="button" class="faq-q" aria-expanded="false"><span data-i18n="faq6q"></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="faq-a" aria-hidden="true"><div class="faq-a-in"><p data-i18n="faq6a"></p></div></div></div>
+      </section>
     </div></section>
 
     <!-- whatsapp band -->
@@ -442,6 +508,7 @@
   <nav class="bottom-nav" aria-label="Mobile navigation">
     <a href="#home" class="on" id="navHome"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m3 11 9-8 9 8"/><path d="M5 10v10h14V10"/></svg><span data-i18n="navHome">Home</span></a>
     <a href="#categories" id="navCats"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span data-i18n="navCategories">Categories</span></a>
+    <button type="button" id="openSavedNav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20.7C6.4 17 3 13.6 3 9.9 3 7.2 5 5 7.6 5c1.7 0 3.4 1 4.4 2.4C13 6 14.7 5 16.4 5 19 5 21 7.2 21 9.9c0 3.7-3.4 7.1-9 10.8Z"/></svg><span data-i18n="navSaved">Saved</span><span class="cart-count" id="savedCountNav">0</span></button>
     <button type="button" id="openCartNav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 4h2l2 12h10l2-8H6"/><circle cx="9" cy="20" r="1"/><circle cx="17" cy="20" r="1"/></svg><span data-i18n="navCart">Cart</span><span class="cart-count" id="cartCountNav">0</span></button>
     <a class="wa-item" href="https://wa.me/923015550121" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a9.7 9.7 0 0 0-8.4 14.55L2 22l5.62-1.47A9.95 9.95 0 1 0 12 2Zm5.77 13.95c-.24.68-1.4 1.3-1.94 1.38-.5.08-1.14.12-1.84-.1-.42-.14-.97-.32-1.67-.62-2.94-1.27-4.86-4.23-5-4.42-.15-.2-1.2-1.6-1.2-3.04 0-1.45.75-2.16 1.02-2.45.27-.3.6-.37.8-.37h.57c.18 0 .42-.07.66.5.24.58.83 2.02.9 2.17.08.14.13.31.03.5-.1.2-.14.32-.29.5-.14.17-.3.39-.43.52-.14.15-.3.31-.13.6.17.3.76 1.25 1.63 2.03 1.12 1 2.06 1.31 2.36 1.46.29.14.46.12.63-.08.17-.2.73-.85.92-1.14.2-.3.4-.24.66-.15.27.1 1.7.8 2 .95.28.14.48.21.55.34.07.12.07.72-.17 1.4Z"/></svg><span>WhatsApp</span></a>
   </nav>
@@ -453,6 +520,7 @@
     <div class="drawer-body" id="cartItems"><p class="cart-empty">Your cart is empty.</p></div>
     <div class="drawer-foot" id="drawerFoot">
       <div class="cart-total"><span data-i18n="orderTotal">Order total</span><strong id="cartTotal">Rs. 0</strong></div>
+      <p class="cod-line cart-cod" id="cartCodLine"></p>
       <p class="delivery-note" data-i18n="deliveryNote">COD All Over Pakistan • Delivery Rs 250 • Fateh Jang FREE</p>
       <form class="checkout-form" id="checkoutForm" novalidate>
         <p class="cf-title" data-i18n="orderDetails">Order Details</p>
@@ -476,6 +544,7 @@
         <input class="search-input" id="searchInput" type="search" placeholder="Search products..." autocomplete="off" data-i18n-ph="searchPh" />
         <button class="close-x" type="button" data-close="search" aria-label="Close search">×</button>
       </div>
+      <div id="searchChips"></div>
       <div class="suggest-label" data-i18n="navProducts">Products</div>
       <div id="searchResults"></div>
     </div>

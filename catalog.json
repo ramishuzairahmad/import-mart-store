@@ -8,10 +8,10 @@
     "category": "Health & Care",
     "in_stock": true,
     "is_sample": false,
-    "image_file": "assets/mesh-nebulizer-1.jpg",
+    "image_file": "assets/41-mesh-nebulizer-web-1.jpg",
     "images": [
-      "assets/mesh-nebulizer-1.jpg",
-      "assets/mesh-nebulizer-2.jpg"
+      "assets/41-mesh-nebulizer-web-1.jpg",
+      "assets/41-mesh-nebulizer-web-2.jpg"
     ],
     "specs": [
       "Brand new mesh nebulizer",
@@ -45,10 +45,11 @@
     "category": "Beauty & Care",
     "in_stock": true,
     "is_sample": false,
-    "image_file": "assets/teeth-whitener-1.jpg",
+    "image_file": "assets/40-teeth-whitener-web-1.jpg",
     "images": [
-      "assets/teeth-whitener-1.jpg",
-      "assets/teeth-whitener-2.jpg"
+      "assets/40-teeth-whitener-web-1.jpg",
+      "assets/40-teeth-whitener-web-2.jpg",
+      "assets/40-teeth-whitener-web-3.jpg"
     ],
     "specs": [
       "Colour corrector serum",
@@ -82,11 +83,11 @@
     "category": "Health & Care",
     "in_stock": true,
     "is_sample": false,
-    "image_file": "assets/bp-device-1.jpg",
+    "image_file": "assets/39-bp-device-web-1.jpg",
     "images": [
-      "assets/bp-device-1.jpg",
-      "assets/bp-device-2.jpg",
-      "assets/bp-device-3.jpg"
+      "assets/39-bp-device-web-1.jpg",
+      "assets/39-bp-device-web-2.jpg",
+      "assets/39-bp-device-web-3.jpg"
     ],
     "specs": [
       "Portable wrist BP monitor",
@@ -194,10 +195,11 @@
     "category": "Health & Care",
     "in_stock": true,
     "is_sample": false,
-    "image_file": "assets/wahl-cushion-1.jpg",
+    "image_file": "assets/36-wahl-cushion-web-1.jpg",
     "images": [
-      "assets/wahl-cushion-1.jpg",
-      "assets/wahl-cushion-2.jpg"
+      "assets/36-wahl-cushion-web-1.jpg",
+      "assets/36-wahl-cushion-web-2.jpg",
+      "assets/36-wahl-cushion-web-3.jpg"
     ],
     "specs": [
       "Model 4230",
@@ -231,10 +233,10 @@
     "category": "Tools",
     "in_stock": true,
     "is_sample": false,
-    "image_file": "assets/craft-knife-set-1.jpg",
+    "image_file": "assets/35-craft-knife-set-web-1.jpg",
     "images": [
-      "assets/craft-knife-set-1.jpg",
-      "assets/craft-knife-set-2.jpg"
+      "assets/35-craft-knife-set-web-1.jpg",
+      "assets/35-craft-knife-set-web-2.jpg"
     ],
     "specs": [
       "3 handles + multiple blades",
@@ -306,11 +308,11 @@
     "category": "Electronics",
     "in_stock": true,
     "is_sample": false,
-    "image_file": "assets/neckband-1.jpg",
+    "image_file": "assets/33-neckband-web-1.jpg",
     "images": [
-      "assets/neckband-1.jpg",
-      "assets/neckband-2.jpg",
-      "assets/neckband-3.jpg"
+      "assets/33-neckband-web-1.jpg",
+      "assets/33-neckband-web-2.jpg",
+      "assets/33-neckband-web-3.jpg"
     ],
     "specs": [
       "Wireless Bluetooth neckband",
@@ -344,11 +346,10 @@
     "category": "Beauty & Care",
     "in_stock": true,
     "is_sample": false,
-    "image_file": "assets/vgr-trimmer-1.jpg",
+    "image_file": "assets/32-vgr-trimmer-web-1.jpg",
     "images": [
-      "assets/vgr-trimmer-1.jpg",
-      "assets/vgr-trimmer-2.jpg",
-      "assets/vgr-trimmer-3.jpg"
+      "assets/32-vgr-trimmer-web-1.jpg",
+      "assets/32-vgr-trimmer-web-2.jpg"
     ],
     "specs": [
       "Best quality trimmer",
@@ -382,11 +383,10 @@
     "category": "Beauty & Care",
     "in_stock": true,
     "is_sample": false,
-    "image_file": "assets/storm-oud-oriental-1.jpg",
+    "image_file": "assets/31-storm-oud-oriental-web-1.jpg",
     "images": [
-      "assets/storm-oud-oriental-1.jpg",
-      "assets/storm-oud-oriental-2.jpg",
-      "assets/storm-oud-oriental-3.jpg"
+      "assets/31-storm-oud-oriental-web-1.jpg",
+      "assets/31-storm-oud-oriental-web-2.jpg"
     ],
     "specs": [
       "Original, made in Turkey",
@@ -420,11 +420,10 @@
     "category": "Beauty & Care",
     "in_stock": true,
     "is_sample": false,
-    "image_file": "assets/storm-blue-wave-1.jpg",
+    "image_file": "assets/30-storm-blue-wave-web-1.jpg",
     "images": [
-      "assets/storm-blue-wave-1.jpg",
-      "assets/storm-blue-wave-2.jpg",
-      "assets/storm-blue-wave-3.jpg"
+      "assets/30-storm-blue-wave-web-1.jpg",
+      "assets/30-storm-blue-wave-web-2.jpg"
     ],
     "specs": [
       "Original, made in Turkey",
@@ -533,11 +532,10 @@
     "category": "Home & Living",
     "in_stock": true,
     "is_sample": false,
-    "image_file": "assets/silicone-bottle-1.jpg",
+    "image_file": "assets/27-silicone-bottle-web-1.jpg",
     "images": [
-      "assets/silicone-bottle-1.jpg",
-      "assets/silicone-bottle-2.jpg",
-      "assets/silicone-bottle-3.jpg"
+      "assets/27-silicone-bottle-web-1.jpg",
+      "assets/27-silicone-bottle-web-2.jpg"
     ],
     "specs": [
       "Foldable, space saving",
@@ -571,11 +569,10 @@
     "category": "Electronics",
     "in_stock": true,
     "is_sample": false,
-    "image_file": "assets/cable-3in1-1.jpg",
+    "image_file": "assets/26-cable-3in1-web-1.jpg",
     "images": [
-      "assets/cable-3in1-1.jpg",
-      "assets/cable-3in1-2.jpg",
-      "assets/cable-3in1-3.jpg"
+      "assets/26-cable-3in1-web-1.jpg",
+      "assets/26-cable-3in1-web-2.jpg"
     ],
     "specs": [
       "3 in 1 — Type-C, Lightning, Micro",
@@ -685,12 +682,11 @@
     "category": "Home & Living",
     "in_stock": true,
     "is_sample": false,
-    "image_file": "assets/pressure-washer-1.jpg",
+    "image_file": "assets/23-pressure-washer-web-1.jpg",
     "images": [
-      "assets/pressure-washer-1.jpg",
-      "assets/pressure-washer-2.jpg",
-      "assets/pressure-washer-3.jpg",
-      "assets/pressure-washer-4.jpg"
+      "assets/23-pressure-washer-web-1.jpg",
+      "assets/23-pressure-washer-web-2.jpg",
+      "assets/23-pressure-washer-web-3.jpg"
     ],
     "specs": [
       "Cordless, rechargeable battery",
@@ -762,12 +758,11 @@
     "category": "Fashion",
     "in_stock": true,
     "is_sample": false,
-    "image_file": "assets/dakine-backpack-1.jpg",
+    "image_file": "assets/21-dakine-backpack-web-1.jpg",
     "images": [
-      "assets/dakine-backpack-1.jpg",
-      "assets/dakine-backpack-2.jpg",
-      "assets/dakine-backpack-3.jpg",
-      "assets/dakine-backpack-4.jpg"
+      "assets/21-dakine-backpack-web-1.jpg",
+      "assets/21-dakine-backpack-web-2.jpg",
+      "assets/21-dakine-backpack-web-3.jpg"
     ],
     "specs": [
       "25 litre capacity",
@@ -803,11 +798,11 @@
     "category": "Beauty & Care",
     "in_stock": true,
     "is_sample": false,
-    "image_file": "assets/hair-oil-comb-1.jpg",
+    "image_file": "assets/20-hair-oil-comb-web-1.jpg",
     "images": [
-      "assets/hair-oil-comb-1.jpg",
-      "assets/hair-oil-comb-2.jpg",
-      "assets/hair-oil-comb-3.jpg"
+      "assets/20-hair-oil-comb-web-1.jpg",
+      "assets/20-hair-oil-comb-web-2.jpg",
+      "assets/20-hair-oil-comb-web-3.jpg"
     ],
     "specs": [
       "Transparent refillable oil tank",
@@ -841,11 +836,11 @@
     "category": "Home & Living",
     "in_stock": true,
     "is_sample": false,
-    "image_file": "assets/duster-1.jpg",
+    "image_file": "assets/19-duster-web-1.jpg",
     "images": [
-      "assets/duster-1.jpg",
-      "assets/duster-2.jpg",
-      "assets/duster-3.jpg"
+      "assets/19-duster-web-1.jpg",
+      "assets/19-duster-web-2.jpg",
+      "assets/19-duster-web-3.jpg"
     ],
     "specs": [
       "Adjustable shape & size",
@@ -879,11 +874,11 @@
     "category": "Electronics",
     "in_stock": true,
     "is_sample": false,
-    "image_file": "assets/dell-e7450-1.jpg",
+    "image_file": "assets/18-dell-e7450-web-1.jpg",
     "images": [
-      "assets/dell-e7450-1.jpg",
-      "assets/dell-e7450-2.jpg",
-      "assets/dell-e7450-3.jpg"
+      "assets/18-dell-e7450-web-1.jpg",
+      "assets/18-dell-e7450-web-2.jpg",
+      "assets/18-dell-e7450-web-3.jpg"
     ],
     "specs": [
       "Core i5 5th Gen processor",
@@ -920,11 +915,11 @@
     "category": "Fashion",
     "in_stock": true,
     "is_sample": false,
-    "image_file": "assets/slippers-1.jpg",
+    "image_file": "assets/13-slippers-web-1.jpg",
     "images": [
-      "assets/slippers-1.jpg",
-      "assets/slippers-2.jpg",
-      "assets/slippers-3.jpg"
+      "assets/13-slippers-web-1.jpg",
+      "assets/13-slippers-web-2.jpg",
+      "assets/13-slippers-web-3.jpg"
     ],
     "specs": [
       "Soft cotton upper, cushioned sole",
@@ -958,11 +953,11 @@
     "category": "Watches",
     "in_stock": true,
     "is_sample": false,
-    "image_file": "assets/clover-watch-1.jpg",
+    "image_file": "assets/14-clover-watch-web-1.jpg",
     "images": [
-      "assets/clover-watch-1.jpg",
-      "assets/clover-watch-2.jpg",
-      "assets/clover-watch-3.jpg"
+      "assets/14-clover-watch-web-1.jpg",
+      "assets/14-clover-watch-web-2.jpg",
+      "assets/14-clover-watch-web-3.jpg"
     ],
     "specs": [
       "Four-leaf clover dial design",
@@ -1036,10 +1031,10 @@
     "category": "Health & Care",
     "in_stock": true,
     "is_sample": false,
-    "image_file": "assets/posture-corrector-1.jpg",
+    "image_file": "assets/16-posture-corrector-web-1.jpg",
     "images": [
-      "assets/posture-corrector-1.jpg",
-      "assets/posture-corrector-2.jpg"
+      "assets/16-posture-corrector-web-1.jpg",
+      "assets/16-posture-corrector-web-2.jpg"
     ],
     "specs": [
       "Dual metal support rods",
@@ -1114,7 +1109,7 @@
     "category": "Beauty & Care",
     "in_stock": true,
     "is_sample": false,
-    "image_file": "assets/product-1.jpg",
+    "image_file": "assets/1-mens-watch-web-1.jpg",
     "specs": [
       "Imported lot — working guarantee",
       "3-day check warranty"
@@ -1134,6 +1129,10 @@
       "درآمدی لاٹ پیس",
       "ورکنگ گارنٹی شامل",
       "3 دن چیک وارنٹی"
+    ],
+    "images": [
+      "assets/1-mens-watch-web-1.jpg",
+      "assets/1-mens-watch-web-2.jpg"
     ]
   },
   {
@@ -1269,7 +1268,7 @@
     "category": "Electronics",
     "in_stock": true,
     "is_sample": false,
-    "image_file": "assets/product-11.jpg",
+    "image_file": "assets/11-kids-toy-gun-web-1.jpg",
     "specs": [
       "Kids toy gun",
       "Imported lot — working guarantee"
@@ -1289,6 +1288,10 @@
       "درآمدی لاٹ پیس",
       "ورکنگ گارنٹی شامل",
       "3 دن چیک وارنٹی"
+    ],
+    "images": [
+      "assets/11-kids-toy-gun-web-1.jpg",
+      "assets/11-kids-toy-gun-web-2.jpg"
     ]
   },
   {
@@ -1300,7 +1303,7 @@
     "category": "Electronics",
     "in_stock": true,
     "is_sample": false,
-    "image_file": "assets/product-12.jpg",
+    "image_file": "assets/12-erorex-neckband-web-1.jpg",
     "specs": [
       "Bluetooth 5.3 wireless",
       "ENC clear call quality",
@@ -1323,6 +1326,11 @@
       "مقناطیسی ایئربڈز ڈیزائن",
       "20 گھنٹے تک موسیقی پلے بیک",
       "ہلکا نیک بینڈ آرام"
+    ],
+    "images": [
+      "assets/12-erorex-neckband-web-1.jpg",
+      "assets/12-erorex-neckband-web-2.jpg",
+      "assets/12-erorex-neckband-web-3.jpg"
     ]
   }
 ]
