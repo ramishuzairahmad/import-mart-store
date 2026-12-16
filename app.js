@@ -243,10 +243,17 @@
 
   /* ---------- photo slider markup ---------- */
   var CART_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 4h2l2 12h10l2-8H6"/><circle cx="9" cy="20" r="1"/><circle cx="17" cy="20" r="1"/></svg>';
+  var BLANK_IMG = 'data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==';
   function sliderHTML(p, eager) {
     var imgs = imagesOf(p);
     var track = imgs.map(function (src, i) {
-      return '<img src="' + esc(src) + '" alt="' + esc(p.name) + '" ' + (eager && i === 0 ? '' : 'loading="lazy" ') + 'draggable="false" />';
+      if (i === 0 && eager) {
+        return '<img src="' + esc(src) + '" alt="' + esc(p.name) + '" decoding="async" fetchpriority="high" draggable="false" />';
+      }
+      // photos load only when the card nears the screen (see the
+      // observers below) so first paint stays light on mobile data
+      return '<img src="' + BLANK_IMG + '" data-src="' + esc(src) + '" data-defer="' + (i === 0 ? 'first' : 'extra') +
+        '" alt="' + esc(p.name) + '" decoding="async" draggable="false" />';
     }).join('');
     var dots = imgs.length > 1
       ? '<div class="p-dots">' + imgs.map(function (_, i) {
@@ -316,6 +323,39 @@
 
   /* ---------- photo sliders: auto-swipe + manual swipe ---------- */
   var sliderStates = [];
+  var visibleSliders = new Set();
+  var scrollingUntil = 0;
+  window.addEventListener('scroll', function () { scrollingUntil = Date.now() + 220; }, { passive: true });
+  window.addEventListener('touchstart', function () { scrollingUntil = Date.now() + 350; }, { passive: true });
+  function loadDeferredImages(scope, onlyFirst) {
+    scope.querySelectorAll('img[data-src]').forEach(function (img) {
+      if (onlyFirst && img.getAttribute('data-defer') !== 'first') return;
+      img.src = img.getAttribute('data-src');
+      img.removeAttribute('data-src');
+    });
+  }
+  // near the screen: load the card's first photo ahead of the scroll
+  var nearObserver = ('IntersectionObserver' in window) ? new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (entry.isIntersecting) loadDeferredImages(entry.target.parentElement || entry.target, true);
+    });
+  }, { rootMargin: '450px 0px' }) : null;
+  // truly on screen: auto-swipe + badge animation + extra photos
+  var viewObserver = ('IntersectionObserver' in window) ? new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      var st = entry.target._sliderState;
+      if (!st) return;
+      var card = entry.target.closest('.product');
+      if (entry.isIntersecting) {
+        visibleSliders.add(st);
+        loadDeferredImages(entry.target.parentElement || entry.target);
+        if (card) card.classList.add('inview');
+      } else {
+        visibleSliders.delete(st);
+        if (card) card.classList.remove('inview');
+      }
+    });
+  }, { threshold: 0.15 }) : null;
   function initSliders(root) {
     root.querySelectorAll('.p-slider').forEach(function (slider) {
       if (slider._sliderState) return;
@@ -325,10 +365,13 @@
       var st = {
         el: slider, track: track, count: count, index: 0,
         pausedUntil: 0, lastAdvance: Date.now() + Math.random() * 1800,
+        stagger: (sliderStates.length % 5) * 500,
         dots: dotsWrap ? Array.prototype.slice.call(dotsWrap.querySelectorAll('.p-dot')) : []
       };
       slider._sliderState = st;
       sliderStates.push(st);
+      if (nearObserver && viewObserver) { nearObserver.observe(slider); viewObserver.observe(slider); }
+      else { loadDeferredImages(slider.parentElement || slider); visibleSliders.add(st); }
       st.go = function (i) {
         st.index = ((i % count) + count) % count;
         track.style.transform = 'translateX(-' + (st.index * 100) + '%)';
@@ -342,18 +385,20 @@
         });
       });
       if (count > 1) {
-        var startX = 0, startY = 0, dragging = false, horizontal = false;
+        var startX = 0, startY = 0, dragging = false, horizontal = false, dragW = 0;
         slider.addEventListener('pointerdown', function (event) {
           startX = event.clientX; startY = event.clientY;
           dragging = true; horizontal = false;
+          dragW = slider.clientWidth;
+          loadDeferredImages(slider.parentElement || slider);
           try { slider.setPointerCapture(event.pointerId); } catch (e) {}
-        });
+        }, { passive: true });
         slider.addEventListener('pointermove', function (event) {
           if (!dragging) return;
           var dx = event.clientX - startX, dy = event.clientY - startY;
           if (!horizontal && Math.abs(dx) > 12 && Math.abs(dx) > Math.abs(dy) * 1.4) horizontal = true;
           if (horizontal) {
-            var base = -st.index * slider.clientWidth;
+            var base = -st.index * dragW;
             track.style.transition = 'none';
             track.style.transform = 'translateX(' + (base + dx) + 'px)';
           }
@@ -370,27 +415,32 @@
           else if (dx > 42) st.go(st.index - 1);
           else st.go(st.index);
         }
-        slider.addEventListener('pointerup', endDrag);
-        slider.addEventListener('pointercancel', endDrag);
+        slider.addEventListener('pointerup', endDrag, { passive: true });
+        slider.addEventListener('pointercancel', endDrag, { passive: true });
       }
     });
   }
+  var reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   setInterval(function () {
-    if (document.visibilityState !== 'visible') return;
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    if (document.visibilityState !== 'visible' || reducedMotion.matches) return;
     var now = Date.now();
-    sliderStates = sliderStates.filter(function (st) { return document.contains(st.el); });
-    sliderStates.forEach(function (st, i) {
+    if (now < scrollingUntil) return; // never fight the customer's scroll
+    if (document.body.classList.contains('locked')) return; // modal/drawer open
+    visibleSliders.forEach(function (st) {
       if (st.count < 2 || now < st.pausedUntil) return;
-      var rect = st.el.getBoundingClientRect();
-      var onScreen = rect.bottom > 40 && rect.top < window.innerHeight - 40 && rect.width > 0;
-      if (!onScreen) { st.lastAdvance = now; return; }
-      if (now - st.lastAdvance >= 3200 + (i % 5) * 450) {
+      if (!document.contains(st.el)) { visibleSliders.delete(st); return; }
+      if (now - st.lastAdvance >= 3400 + st.stagger) {
+        var nextImg = st.track.children[(st.index + 1) % st.count];
+        if (nextImg && nextImg.hasAttribute('data-src')) {
+          loadDeferredImages(st.el.parentElement || st.el);
+          st.lastAdvance = now - 2600; // slide shortly after it loads
+          return;
+        }
         st.lastAdvance = now;
         st.go(st.index + 1);
       }
     });
-  }, 500);
+  }, 600);
 
   /* ---------- product detail (modal) ---------- */
   function openProduct(id) {
@@ -433,6 +483,7 @@
     openModal('productModal');
     $('productModalCard').scrollTop = 0;
     initSliders($('productModalCard'));
+    loadDeferredImages($('productModalCard'));
     var qtyNum = $('pmQtyNum');
     var minus = $('pmMinus'), plus = $('pmPlus');
     if (minus) minus.addEventListener('click', function () { if (currentQty > 1) { currentQty -= 1; qtyNum.textContent = currentQty; } });
@@ -526,7 +577,7 @@
     }
     $('drawerFoot').style.display = '';
     $('cartItems').innerHTML = cart.map(function (item) {
-      return '<div class="cart-item"><img src="' + esc(item.image) + '" alt=""><div><h3>' + esc(item.name) + '</h3>' +
+      return '<div class="cart-item"><img src="' + esc(item.image) + '" alt="" loading="lazy" decoding="async"><div><h3>' + esc(item.name) + '</h3>' +
         '<div class="cart-item-price">' + money(item.price * item.qty) + '</div>' +
         '<div class="qty"><button type="button" data-action="minus" data-id="' + item.id + '" aria-label="Minus">−</button><span>' + item.qty + '</span>' +
         '<button type="button" data-action="plus" data-id="' + item.id + '" aria-label="Plus">+</button></div></div>' +
@@ -635,17 +686,14 @@
       return;
     }
     var hits = products.filter(function (p) {
-      var haystack = [p.name, p.category || '', p.lot_tag || '', p.tagline || '', p.tagline_ur || '',
-        p.description || '', p.description_ur || '', (p.specs || []).join(' '),
-        (p.highlights || []).join(' '), (p.highlights_ur || []).join(' ')].join(' ').toLowerCase();
-      return haystack.indexOf(q) !== -1;
+      return (p._haystack || '').indexOf(q) !== -1;
     }).slice(0, 8);
     box.innerHTML = hits.length
       ? hits.map(suggestHTML).join('')
       : '<p style="color:var(--muted);padding:14px 6px">' + esc(t('noResults')) + '</p>';
   }
   function suggestHTML(p) {
-    return '<button type="button" class="suggest-row" data-id="' + p.id + '"><img src="' + esc(imagesOf(p)[0]) + '" alt="" /><span><h4>' + esc(p.name) + '</h4><span class="price">' + money(p.price) + '</span></span></button>';
+    return '<button type="button" class="suggest-row" data-id="' + p.id + '"><img src="' + esc(imagesOf(p)[0]) + '" alt="" loading="lazy" decoding="async" /><span><h4>' + esc(p.name) + '</h4><span class="price">' + money(p.price) + '</span></span></button>';
   }
   function openSearch() {
     renderSearch($('searchInput').value);
@@ -653,7 +701,12 @@
     setTimeout(function () { $('searchInput').focus(); }, 80);
   }
   $('openSearch').addEventListener('click', openSearch);
-  $('searchInput').addEventListener('input', function () { renderSearch(this.value); });
+  var searchTimer;
+  $('searchInput').addEventListener('input', function () {
+    var value = this.value;
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(function () { renderSearch(value); }, 120);
+  });
   $('searchResults').addEventListener('click', function (event) {
     var row = event.target.closest('.suggest-row');
     if (!row) return;
@@ -722,6 +775,11 @@
     .then(function (res) { if (!res.ok) throw new Error('catalog load failed'); return res.json(); })
     .then(function (data) {
       products = (data || []).filter(function (p) { return p && p.name && p.price; });
+      products.forEach(function (p) {
+        p._haystack = [p.name, p.category || '', p.lot_tag || '', p.tagline || '', p.tagline_ur || '',
+          p.description || '', p.description_ur || '', (p.specs || []).join(' '),
+          (p.highlights || []).join(' '), (p.highlights_ur || []).join(' ')].join(' ').toLowerCase();
+      });
       renderCategories();
       renderGrid();
     })
