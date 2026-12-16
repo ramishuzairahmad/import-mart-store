@@ -86,6 +86,8 @@
       noResults: 'Nothing found — try another name.',
       loadFail: 'Products could not load — please refresh the page.',
       allChip: 'All Products', newestFirst: 'newest first',
+      productWord: 'product', subUnder: 'under Rs 1,000', subLow: 'price low to high',
+      subHigh: 'price high to low', subDiscount: 'biggest discount first', subSaved: 'saved items',
       feat1: 'Working guarantee — every product tested before dispatch.',
       feat2: '3-day check warranty — check it and relax.',
       feat3: 'Packing video — sent before dispatch.',
@@ -150,6 +152,8 @@
       noResults: 'کچھ نہیں ملا — دوسرا نام آزمائیں۔',
       loadFail: 'مصنوعات لوڈ نہیں ہو سکیں — براہ کرم صفحہ ریفریش کریں۔',
       allChip: 'تمام مصنوعات', newestFirst: 'نئی پہلے',
+      productWord: 'مصنوعات', subUnder: '1,000 روپے سے کم', subLow: 'قیمت کم سے زیادہ',
+      subHigh: 'قیمت زیادہ سے کم', subDiscount: 'سب سے بڑی رعایت پہلے', subSaved: 'محفوظ مصنوعات',
       feat1: 'ورکنگ گارنٹی — ہر مصنوعات بھیجنے سے پہلے ٹیسٹ شدہ۔',
       feat2: '3 دن چیک وارنٹی — چیک کریں اور مطمئن رہیں۔',
       feat3: 'پیکنگ ویڈیو — بھیجنے سے پہلے بھیجی جاتی ہے۔',
@@ -186,6 +190,21 @@
     if (savedLang === 'ur' || savedLang === 'en') lang = savedLang;
   } catch (e) {}
   function t(key) { return (STRINGS[lang] && STRINGS[lang][key]) || STRINGS.en[key] || key; }
+
+  /* category display names — internal category values stay English for filtering */
+  var CATEGORY_UR = {
+    'Beauty & Care': 'خوبصورتی و نگہداشت',
+    'Health & Care': 'صحت و نگہداشت',
+    'Electronics': 'الیکٹرانکس',
+    'Home & Living': 'گھر کی اشیا',
+    'Fashion': 'فیشن',
+    'Tools': 'اوزار',
+    'Kids': 'بچوں کی اشیا',
+    'Watches': 'گھڑیاں',
+    'Kitchen': 'باورچی خانہ',
+    'Other': 'دیگر'
+  };
+  function catLabel(c) { return lang === 'ur' ? (CATEGORY_UR[c] || c) : c; }
 
   /* ---------- state ---------- */
   var products = [];
@@ -236,7 +255,7 @@
     if (p.specs && p.specs.length) return p.specs;
     var fallback = [];
     if (p.lot_tag) fallback.push(p.lot_tag);
-    if (p.category) fallback.push(p.category);
+    if (p.category) fallback.push(catLabel(p.category));
     return fallback;
   }
   function localField(p, base) {
@@ -458,6 +477,18 @@
       btn.addEventListener('click', function () { openProduct(Number(btn.getAttribute('data-recent'))); });
     });
   }
+  function shopSubtitle(count) {
+    var parts = [];
+    if (showSaved) parts.push(t('subSaved'));
+    if (under1000) parts.push(t('subUnder'));
+    if (currentFilter !== 'all') parts.push(catLabel(currentFilter));
+    if (sortMode === 'low') parts.push(t('subLow'));
+    else if (sortMode === 'high') parts.push(t('subHigh'));
+    else if (sortMode === 'discount') parts.push(t('subDiscount'));
+    else if (!under1000 && !showSaved) parts.push(t('newestFirst'));
+    var word = count === 1 ? t('productWord') : t('navProducts').toLowerCase();
+    return count + ' ' + word + (parts.length ? ' • ' + parts.join(' • ') : '');
+  }
   function renderGrid() {
     var list = visibleProducts(); // catalog order = newest first
     $('allGrid').innerHTML = list.length
@@ -465,7 +496,7 @@
       : '<p class="empty-note">' + esc(showSaved ? t('savedEmpty') : t('noProducts')) + '</p>';
     renderSavedCounts();
     $('shopEmpty').style.display = 'none';
-    $('shopCount').textContent = list.length + ' ' + t('navProducts').toLowerCase() + ' • ' + t('newestFirst');
+    $('shopCount').textContent = shopSubtitle(list.length);
     initSliders($('allGrid'));
   }
   function renderCategories() {
@@ -476,7 +507,7 @@
       esc(t('allChip')) + ' <span class="n">(' + products.length + ')</span></button>';
     html += cats.map(function (c) {
       return '<button class="cat-chip' + (currentFilter === c ? ' active' : '') + '" type="button" data-cat="' + esc(c) + '">' +
-        esc(c) + ' <span class="n">(' + counts[c] + ')</span></button>';
+        esc(catLabel(c)) + ' <span class="n">(' + counts[c] + ')</span></button>';
     }).join('');
     $('catGrid').innerHTML = html;
     $('catGrid').querySelectorAll('.cat-chip').forEach(function (chip) {
