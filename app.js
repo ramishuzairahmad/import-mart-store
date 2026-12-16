@@ -16,7 +16,7 @@
 
   // Visitor/order notifications: paste the analytics endpoint URL
   // between the quotes to switch it on (empty = disabled, nothing
-  // is sent). Events: page_view, product_click, order_intent
+  // is sent). Events: page_view, product_click, whatsapp_group_click, order_intent
   // (order_intent carries items, total, name, phone, city, address
   // so the owner can generate the order). A page may also set
   // window.IMPORT_MART_ANALYTICS_ENDPOINT to override at runtime.
@@ -53,7 +53,7 @@
     en: {
       navHome: 'Home', navProducts: 'Products', navCategories: 'Categories',
       navContact: 'Contact', navCart: 'Cart',
-      saleStrip: 'MEGA SALE • Imported lots at <span class="hl">half price</span> • Cash on Delivery',
+      waStrip: 'Join our WhatsApp Group — more exclusive discounts than website!',
       allProducts: 'All', productsWord: 'Products',
       noProducts: 'No products in this category yet.',
       trust1t: 'Fateh Jang FREE Delivery', trust1s: 'Easy delivery to all cities',
@@ -90,7 +90,7 @@
     ur: {
       navHome: 'ہوم', navProducts: 'مصنوعات', navCategories: 'زمرے',
       navContact: 'رابطہ', navCart: 'ٹوکری',
-      saleStrip: 'میگا سیل • <span class="hl">آدھی قیمت</span> • کیش آن ڈیلیوری',
+      waStrip: 'ہمارا واٹس ایپ گروپ جوائن کریں — ویب سائٹ سے زیادہ خصوصی رعایت پائیں!',
       allProducts: 'تمام', productsWord: 'مصنوعات',
       noProducts: 'اس زمرے میں ابھی کوئی مصنوعات نہیں۔',
       trust1t: 'فتح جنگ مفت ڈیلیوری', trust1s: 'تمام شہروں میں آسان ڈیلیوری',
@@ -632,9 +632,9 @@
     closeModal('productModal');
   });
 
-  /* ---------- sale strip + trust items: everything tappable works ---------- */
-  $('saleStrip').addEventListener('click', function () {
-    document.getElementById('shop').scrollIntoView({ behavior: 'smooth' });
+  /* ---------- WhatsApp group strip + trust items: everything tappable works ---------- */
+  $('waStrip').addEventListener('click', function () {
+    track('whatsapp_group_click', {});
   });
   var TRUST_MSG = {
     delivery: 'Assalam-o-Alaikum! Mujhe delivery charges aur time ke baare mein maloomat chahiye.',

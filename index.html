@@ -60,9 +60,14 @@
   .cart-count{position:absolute;top:-3px;inset-inline-end:-3px;min-width:19px;height:19px;padding:0 5px;border-radius:10px;background:var(--grad-badge);color:#fff;font-size:11px;font-weight:800;display:grid;place-items:center;opacity:0;transform:scale(.6);transition:.25s;pointer-events:none}
   .cart-count.show{opacity:1;transform:scale(1)}
 
-  /* ---------- thin sale strip (one line, tappable -> products) ---------- */
-  .sale-strip{display:block;width:100%;border:0;background:var(--grad-sale);background-size:200% 100%;animation:gradSlide 9s linear infinite;color:#fff;text-align:center;font-weight:800;font-size:13.5px;letter-spacing:.02em;padding:7px 12px;line-height:1.35}
-  .sale-strip .hl{color:#fde047}
+  /* ---------- WhatsApp group strip: very top, whole strip tappable ---------- */
+  .wa-strip{position:relative;display:flex;align-items:center;justify-content:center;gap:8px;overflow:hidden;background:linear-gradient(90deg,#075e54,#128c4b 45%,#20bd5d);color:#fff;text-align:center;font-weight:800;font-size:13px;line-height:1.35;padding:8px 12px;min-height:40px;-webkit-tap-highlight-color:transparent}
+  .wa-strip svg{width:19px;height:19px;flex:0 0 19px;animation:waPulse 1.8s ease-in-out infinite}
+  @keyframes waPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.14)}}
+  .wa-strip::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:45%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.35),transparent);transform:skewX(-18deg);animation:waShine 3.2s ease-in-out infinite;pointer-events:none}
+  @keyframes waShine{0%{left:-60%}55%,100%{left:120%}}
+  .wa-strip:active{filter:brightness(.94)}
+  html[dir="rtl"] .wa-strip{font-size:14.5px;line-height:1.55}
 
   /* ---------- category chips: one slim scrollable row ---------- */
   .chip-bar{position:sticky;top:var(--header-h);z-index:35;background:rgba(248,246,255,.95);backdrop-filter:blur(10px);padding:9px 0 7px}
@@ -292,6 +297,9 @@
 </style>
 </head>
 <body>
+  <!-- WhatsApp group strip: very top, tap anywhere to join the group -->
+  <a class="wa-strip" id="waStrip" href="https://chat.whatsapp.com/HKbPbd7my20LOsFFBkbXb0" target="_blank" rel="noopener" aria-label="Join our WhatsApp group"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a9.7 9.7 0 0 0-8.4 14.55L2 22l5.62-1.47A9.95 9.95 0 1 0 12 2Zm5.77 13.95c-.24.68-1.4 1.3-1.94 1.38-.5.08-1.14.12-1.84-.1-.42-.14-.97-.32-1.67-.62-2.94-1.27-4.86-4.23-5-4.42-.15-.2-1.2-1.6-1.2-3.04 0-1.45.75-2.16 1.02-2.45.27-.3.6-.37.8-.37h.57c.18 0 .42-.07.66.5.24.58.83 2.02.9 2.17.08.14.13.31.03.5-.1.2-.14.32-.29.5-.14.17-.3.39-.43.52-.14.15-.3.31-.13.6.17.3.76 1.25 1.63 2.03 1.12 1 2.06 1.31 2.36 1.46.29.14.46.12.63-.08.17-.2.73-.85.92-1.14.2-.3.4-.24.66-.15.27.1 1.7.8 2 .95.28.14.48.21.55.34.07.12.07.72-.17 1.4Z"/></svg><span data-i18n="waStrip">Join our WhatsApp Group — more exclusive discounts than website!</span></a>
+
   <!-- slim header: logo + language + search + cart in ONE line -->
   <header class="site-header"><div class="wrap head">
     <a class="brand" href="#home" aria-label="Import Mart home">
@@ -310,9 +318,6 @@
       <button class="icon-btn" id="openCart" type="button" aria-label="Open shopping cart" aria-haspopup="dialog" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 4h2l2 12h10l2-8H6"/><circle cx="9" cy="20" r="1"/><circle cx="17" cy="20" r="1"/></svg><span class="cart-count" id="cartCount">0</span></button>
     </div>
   </div></header>
-
-  <!-- one thin sale strip, tap = go to products -->
-  <button type="button" class="sale-strip" id="saleStrip" data-i18n-html="saleStrip">MEGA SALE • Imported lots at <span class="hl">half price</span> • Cash on Delivery</button>
 
   <main id="home">
     <!-- category chips -->
