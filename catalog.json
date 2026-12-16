@@ -1,5 +1,529 @@
 [
   {
+    "id": 41,
+    "name": "Mesh Nebulizer",
+    "price": 1200,
+    "old_price": 1800,
+    "lot_tag": "Imported Lot",
+    "category": "Health & Care",
+    "in_stock": true,
+    "is_sample": false,
+    "image_file": "assets/mesh-nebulizer-1.jpg",
+    "images": [
+      "assets/mesh-nebulizer-1.jpg",
+      "assets/mesh-nebulizer-2.jpg"
+    ],
+    "specs": [
+      "Brand new mesh nebulizer",
+      "Portable, easy to carry",
+      "Quiet working",
+      "Limited stock"
+    ]
+  },
+  {
+    "id": 40,
+    "name": "Hi-Smile Teeth Whitener",
+    "price": 600,
+    "old_price": 900,
+    "lot_tag": "Imported Lot",
+    "category": "Beauty & Care",
+    "in_stock": true,
+    "is_sample": false,
+    "image_file": "assets/teeth-whitener-1.jpg",
+    "images": [
+      "assets/teeth-whitener-1.jpg",
+      "assets/teeth-whitener-2.jpg"
+    ],
+    "specs": [
+      "Colour corrector serum",
+      "Brush par laga kar use karein",
+      "Imported lot piece",
+      "Daily smile care"
+    ]
+  },
+  {
+    "id": 39,
+    "name": "Rechargeable BP Device",
+    "price": 2800,
+    "old_price": 4200,
+    "lot_tag": "Imported Lot",
+    "category": "Health & Care",
+    "in_stock": true,
+    "is_sample": false,
+    "image_file": "assets/bp-device-1.jpg",
+    "images": [
+      "assets/bp-device-1.jpg",
+      "assets/bp-device-2.jpg",
+      "assets/bp-device-3.jpg"
+    ],
+    "specs": [
+      "Portable wrist BP monitor",
+      "C-type rechargeable",
+      "Digital display reading",
+      "Ghar par asaan check"
+    ]
+  },
+  {
+    "id": 38,
+    "name": "Rechargeable Massager",
+    "price": 5500,
+    "old_price": 8250,
+    "lot_tag": "Imported Lot",
+    "category": "Health & Care",
+    "in_stock": true,
+    "is_sample": false,
+    "image_file": "assets/massager-1.jpg",
+    "images": [
+      "assets/massager-1.jpg",
+      "assets/massager-2.jpg"
+    ],
+    "specs": [
+      "Imported quality, brand new",
+      "Rechargeable battery",
+      "Neck & shoulder massage",
+      "Easy one-button control"
+    ]
+  },
+  {
+    "id": 37,
+    "name": "Dagmara Work Gloves",
+    "price": 250,
+    "old_price": 400,
+    "lot_tag": "Imported Lot",
+    "category": "Tools",
+    "in_stock": true,
+    "is_sample": false,
+    "image_file": "assets/work-gloves-1.jpg",
+    "images": [
+      "assets/work-gloves-1.jpg",
+      "assets/work-gloves-2.jpg"
+    ],
+    "specs": [
+      "Mazboot work gloves",
+      "Grip coating palm",
+      "Kaam aur safai ke liye",
+      "Comfortable stretch fit"
+    ]
+  },
+  {
+    "id": 36,
+    "name": "Wahl Heated Lumbar Seat Cushion Massager",
+    "price": 5000,
+    "old_price": 7500,
+    "lot_tag": "Imported Lot",
+    "category": "Health & Care",
+    "in_stock": true,
+    "is_sample": false,
+    "image_file": "assets/wahl-cushion-1.jpg",
+    "images": [
+      "assets/wahl-cushion-1.jpg",
+      "assets/wahl-cushion-2.jpg"
+    ],
+    "specs": [
+      "Model 4230",
+      "Heating + massage function",
+      "Car, office & home use",
+      "Lumbar back support cushion"
+    ]
+  },
+  {
+    "id": 35,
+    "name": "Craft Knife Set",
+    "price": 999,
+    "old_price": 1500,
+    "lot_tag": "Imported Lot",
+    "category": "Tools",
+    "in_stock": true,
+    "is_sample": false,
+    "image_file": "assets/craft-knife-set-1.jpg",
+    "images": [
+      "assets/craft-knife-set-1.jpg",
+      "assets/craft-knife-set-2.jpg"
+    ],
+    "specs": [
+      "3 handles + multiple blades",
+      "Hard case packing",
+      "Craft, paper & model cutting",
+      "Sharp precision blades"
+    ]
+  },
+  {
+    "id": 34,
+    "name": "Markhill Hair Straightener",
+    "price": 3300,
+    "old_price": 4950,
+    "lot_tag": "Original Lot",
+    "category": "Beauty & Care",
+    "in_stock": true,
+    "is_sample": false,
+    "image_file": "assets/hair-straightener-1.jpg",
+    "images": [
+      "assets/hair-straightener-1.jpg",
+      "assets/hair-straightener-2.jpg",
+      "assets/hair-straightener-3.jpg"
+    ],
+    "specs": [
+      "Original lot piece",
+      "Digital temperature display",
+      "Smooth ceramic plates",
+      "Salon style straightening ghar par"
+    ]
+  },
+  {
+    "id": 33,
+    "name": "Neckband Wireless Bluetooth",
+    "price": 900,
+    "old_price": 1350,
+    "lot_tag": "Imported Lot",
+    "category": "Electronics",
+    "in_stock": true,
+    "is_sample": false,
+    "image_file": "assets/neckband-1.jpg",
+    "images": [
+      "assets/neckband-1.jpg",
+      "assets/neckband-2.jpg",
+      "assets/neckband-3.jpg"
+    ],
+    "specs": [
+      "Wireless Bluetooth neckband",
+      "Clear sound, comfortable fit",
+      "Daily use ke liye best",
+      "Imported lot quality"
+    ]
+  },
+  {
+    "id": 32,
+    "name": "VGR Trimmer",
+    "price": 2700,
+    "old_price": 4050,
+    "lot_tag": "Imported Lot",
+    "category": "Beauty & Care",
+    "in_stock": true,
+    "is_sample": false,
+    "image_file": "assets/vgr-trimmer-1.jpg",
+    "images": [
+      "assets/vgr-trimmer-1.jpg",
+      "assets/vgr-trimmer-2.jpg",
+      "assets/vgr-trimmer-3.jpg"
+    ],
+    "specs": [
+      "Best quality trimmer",
+      "Brand new, box packing",
+      "Guide combs included",
+      "Hair & beard styling"
+    ]
+  },
+  {
+    "id": 31,
+    "name": "Storm Oud Oriental Body Spray 250ml",
+    "price": 800,
+    "old_price": 1200,
+    "lot_tag": "Made in Turkey",
+    "category": "Beauty & Care",
+    "in_stock": true,
+    "is_sample": false,
+    "image_file": "assets/storm-oud-oriental-1.jpg",
+    "images": [
+      "assets/storm-oud-oriental-1.jpg",
+      "assets/storm-oud-oriental-2.jpg",
+      "assets/storm-oud-oriental-3.jpg"
+    ],
+    "specs": [
+      "Original, made in Turkey",
+      "250ml big bottle",
+      "Oud oriental fragrance",
+      "Long lasting"
+    ]
+  },
+  {
+    "id": 30,
+    "name": "Storm Blue Wave Body Spray for Men",
+    "price": 800,
+    "old_price": 1200,
+    "lot_tag": "Made in Turkey",
+    "category": "Beauty & Care",
+    "in_stock": true,
+    "is_sample": false,
+    "image_file": "assets/storm-blue-wave-1.jpg",
+    "images": [
+      "assets/storm-blue-wave-1.jpg",
+      "assets/storm-blue-wave-2.jpg",
+      "assets/storm-blue-wave-3.jpg"
+    ],
+    "specs": [
+      "Original, made in Turkey",
+      "250ml perfumed body spray",
+      "Sirf 1 piece available",
+      "Long lasting fragrance"
+    ]
+  },
+  {
+    "id": 29,
+    "name": "Korean Spray Bottle",
+    "price": 300,
+    "old_price": 450,
+    "lot_tag": "Imported Lot",
+    "category": "Home & Living",
+    "in_stock": true,
+    "is_sample": false,
+    "image_file": "assets/spray-bottle-1.jpg",
+    "images": [
+      "assets/spray-bottle-1.jpg",
+      "assets/spray-bottle-2.jpg"
+    ],
+    "specs": [
+      "Fine mist spray",
+      "Barber & home use",
+      "Refillable bottle",
+      "Easy trigger spray"
+    ]
+  },
+  {
+    "id": 28,
+    "name": "Glowing Stars (Pack of 20)",
+    "price": 400,
+    "old_price": 600,
+    "lot_tag": "Imported Lot",
+    "category": "Kids",
+    "in_stock": true,
+    "is_sample": false,
+    "image_file": "assets/glowing-stars-1.jpg",
+    "images": [
+      "assets/glowing-stars-1.jpg",
+      "assets/glowing-stars-2.jpg",
+      "assets/glowing-stars-3.jpg"
+    ],
+    "specs": [
+      "Rs 400 per piece — 3 piece deal Rs 1,000",
+      "Pack of 20 glowing stars",
+      "Different articles/designs",
+      "Room ceiling decoration"
+    ]
+  },
+  {
+    "id": 27,
+    "name": "Foldable Silicone Bottle",
+    "price": 800,
+    "old_price": 1200,
+    "lot_tag": "Imported Lot",
+    "category": "Home & Living",
+    "in_stock": true,
+    "is_sample": false,
+    "image_file": "assets/silicone-bottle-1.jpg",
+    "images": [
+      "assets/silicone-bottle-1.jpg",
+      "assets/silicone-bottle-2.jpg",
+      "assets/silicone-bottle-3.jpg"
+    ],
+    "specs": [
+      "Foldable, space saving",
+      "Portable & travel friendly",
+      "Soft silicone body",
+      "Brand new"
+    ]
+  },
+  {
+    "id": 26,
+    "name": "3 in 1 Fast Charging Cable",
+    "price": 600,
+    "old_price": 900,
+    "lot_tag": "Original Imported",
+    "category": "Electronics",
+    "in_stock": true,
+    "is_sample": false,
+    "image_file": "assets/cable-3in1-1.jpg",
+    "images": [
+      "assets/cable-3in1-1.jpg",
+      "assets/cable-3in1-2.jpg",
+      "assets/cable-3in1-3.jpg"
+    ],
+    "specs": [
+      "3 in 1 — Type-C, Lightning, Micro",
+      "Fast charging support",
+      "Fully metal coating, mazboot",
+      "Original imported quality"
+    ]
+  },
+  {
+    "id": 25,
+    "name": "Kids Water Mate — Big Size",
+    "price": 800,
+    "old_price": 1200,
+    "lot_tag": "Imported Lot",
+    "category": "Kids",
+    "in_stock": true,
+    "is_sample": false,
+    "image_file": "assets/kids-water-mate-1.jpg",
+    "images": [
+      "assets/kids-water-mate-1.jpg",
+      "assets/kids-water-mate-2.jpg",
+      "assets/kids-water-mate-3.jpg"
+    ],
+    "specs": [
+      "Big size water play mat",
+      "Brand new",
+      "Colorful sea animals design",
+      "Babies & kids ke liye fun"
+    ]
+  },
+  {
+    "id": 24,
+    "name": "Warm Knee Pad (Pair)",
+    "price": 850,
+    "old_price": 1300,
+    "lot_tag": "Imported Lot",
+    "category": "Health & Care",
+    "in_stock": true,
+    "is_sample": false,
+    "image_file": "assets/knee-pad-1.jpg",
+    "images": [
+      "assets/knee-pad-1.jpg",
+      "assets/knee-pad-2.jpg",
+      "assets/knee-pad-3.jpg"
+    ],
+    "specs": [
+      "Brand new pair",
+      "Soft warm inner lining",
+      "Best for winters",
+      "Limited stock"
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Portable Cordless Pressure Washer",
+    "price": 5500,
+    "old_price": 8250,
+    "lot_tag": "Imported Lot",
+    "category": "Home & Living",
+    "in_stock": true,
+    "is_sample": false,
+    "image_file": "assets/pressure-washer-1.jpg",
+    "images": [
+      "assets/pressure-washer-1.jpg",
+      "assets/pressure-washer-2.jpg",
+      "assets/pressure-washer-3.jpg",
+      "assets/pressure-washer-4.jpg"
+    ],
+    "specs": [
+      "Cordless, rechargeable battery",
+      "Car, bike & solar panel cleaning",
+      "Foam bottle & hose included",
+      "Complete kit in carry case"
+    ]
+  },
+  {
+    "id": 22,
+    "name": "Men's Shoes — Walk Brand (Size 43)",
+    "price": 2500,
+    "old_price": 3750,
+    "lot_tag": "Original Imported",
+    "category": "Fashion",
+    "in_stock": true,
+    "is_sample": false,
+    "image_file": "assets/mens-shoes-1.jpg",
+    "images": [
+      "assets/mens-shoes-1.jpg",
+      "assets/mens-shoes-2.jpg",
+      "assets/mens-shoes-3.jpg"
+    ],
+    "specs": [
+      "Original imported shoes",
+      "Walk brand, size 43",
+      "Lightweight sports style",
+      "Comfortable cushioned sole"
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Dakine Method Backpack 25L",
+    "price": 3500,
+    "old_price": 5250,
+    "lot_tag": "Imported Lot",
+    "category": "Fashion",
+    "in_stock": true,
+    "is_sample": false,
+    "image_file": "assets/dakine-backpack-1.jpg",
+    "images": [
+      "assets/dakine-backpack-1.jpg",
+      "assets/dakine-backpack-2.jpg",
+      "assets/dakine-backpack-3.jpg",
+      "assets/dakine-backpack-4.jpg"
+    ],
+    "specs": [
+      "25 litre capacity",
+      "Carbon Heather color",
+      "Padded shoulder straps",
+      "Front zip pocket, laptop friendly"
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Refillable Essential Oil Hair Comb",
+    "price": 700,
+    "old_price": 1050,
+    "lot_tag": "Imported Lot",
+    "category": "Beauty & Care",
+    "in_stock": true,
+    "is_sample": false,
+    "image_file": "assets/hair-oil-comb-1.jpg",
+    "images": [
+      "assets/hair-oil-comb-1.jpg",
+      "assets/hair-oil-comb-2.jpg",
+      "assets/hair-oil-comb-3.jpg"
+    ],
+    "specs": [
+      "Transparent refillable oil tank",
+      "Scalp care applicator brush",
+      "Oil lagana asaan, mess-free",
+      "Box packing included"
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Multiple Purpose Duster",
+    "price": 1500,
+    "old_price": 2250,
+    "lot_tag": "Imported Lot",
+    "category": "Home & Living",
+    "in_stock": true,
+    "is_sample": false,
+    "image_file": "assets/duster-1.jpg",
+    "images": [
+      "assets/duster-1.jpg",
+      "assets/duster-2.jpg",
+      "assets/duster-3.jpg"
+    ],
+    "specs": [
+      "Adjustable shape & size",
+      "Bends to clean fans, AC & corners",
+      "Long reach handle",
+      "Multifunctional home cleaning"
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Dell Latitude E7450 Laptop",
+    "price": 32000,
+    "old_price": 45000,
+    "lot_tag": "Fresh USA Stock",
+    "category": "Electronics",
+    "in_stock": true,
+    "is_sample": false,
+    "image_file": "assets/dell-e7450-1.jpg",
+    "images": [
+      "assets/dell-e7450-1.jpg",
+      "assets/dell-e7450-2.jpg",
+      "assets/dell-e7450-3.jpg"
+    ],
+    "specs": [
+      "Core i5 5th Gen processor",
+      "8GB RAM, 128GB SSD",
+      "14 inch Full HD display",
+      "Charger included",
+      "Fresh USA stock, brand new condition"
+    ]
+  },
+  {
     "id": 13,
     "name": "Soft Cotton Slippers for Women",
     "price": 300,
