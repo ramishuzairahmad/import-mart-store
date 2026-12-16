@@ -71,9 +71,9 @@
 
   /* ---------- intro lines: price hook + trust, compact ---------- */
   .intro{text-align:center;padding:10px 12px 2px}
-  .intro-main{margin:0;font-size:19px;font-weight:800;letter-spacing:-.01em;line-height:1.3;background:var(--grad-sale);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:gradSlide 7s linear infinite}
+  .intro-main{margin:0;font-size:clamp(13px,3.9vw,19px);font-weight:800;letter-spacing:-.01em;line-height:1.3;white-space:nowrap;background:var(--grad-sale);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:gradSlide 7s linear infinite}
   .intro-sub{margin:3px 0 0;font-size:12.5px;font-weight:700;color:var(--navy)}
-  html[dir="rtl"] .intro-main{font-size:20px;line-height:1.6}
+  html[dir="rtl"] .intro-main{font-size:clamp(15px,4.6vw,20px);line-height:1.6}
   html[dir="rtl"] .intro-sub{font-size:14px;line-height:1.7}
 
   /* ---------- takeaway strip: animated, tap expands description ---------- */
@@ -326,9 +326,9 @@
     .p-now{font-size:17px}
     .shop-head h1{font-size:18px}
     .intro{padding-top:8px}
-    .intro-main{font-size:16.5px}
+    .intro-main{font-size:clamp(13px,3.9vw,16.5px)}
     .intro-sub{font-size:11.5px}
-    html[dir="rtl"] .intro-main{font-size:18px}
+    html[dir="rtl"] .intro-main{font-size:clamp(15px,4.6vw,18px)}
     html[dir="rtl"] .intro-sub{font-size:13px}
   }
   @media(prefers-reduced-motion:reduce){
