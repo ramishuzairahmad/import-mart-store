@@ -1,5 +1,119 @@
 [
   {
+    "id": 13,
+    "name": "Soft Cotton Slippers for Women",
+    "price": 300,
+    "old_price": 450,
+    "lot_tag": "Imported Lot",
+    "category": "Fashion",
+    "in_stock": true,
+    "is_sample": false,
+    "image_file": "assets/slippers-1.jpg",
+    "images": [
+      "assets/slippers-1.jpg",
+      "assets/slippers-2.jpg",
+      "assets/slippers-3.jpg"
+    ],
+    "specs": [
+      "Soft cotton upper, cushioned sole",
+      "5 colors: red, white, brown, grey, navy",
+      "Lightweight — daily home use",
+      "Easy slip-on style"
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Luxury Crystal Clover Bracelet Watch",
+    "price": 1200,
+    "old_price": 1800,
+    "lot_tag": "Imported Lot",
+    "category": "Watches",
+    "in_stock": true,
+    "is_sample": false,
+    "image_file": "assets/clover-watch-1.jpg",
+    "images": [
+      "assets/clover-watch-1.jpg",
+      "assets/clover-watch-2.jpg",
+      "assets/clover-watch-3.jpg"
+    ],
+    "specs": [
+      "Four-leaf clover dial design",
+      "Rose-gold plated bracelet",
+      "Sparkling crystal embellishments",
+      "Quartz movement",
+      "3 dial colors: pink, black, red"
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Kids Sport Digital Watch",
+    "price": 1000,
+    "old_price": 1500,
+    "lot_tag": "Imported Lot",
+    "category": "Watches",
+    "in_stock": true,
+    "is_sample": false,
+    "image_file": "assets/kids-watch-1.jpg",
+    "images": [
+      "assets/kids-watch-1.jpg",
+      "assets/kids-watch-2.jpg",
+      "assets/kids-watch-3.jpg"
+    ],
+    "specs": [
+      "Digital + analog dual display",
+      "Water resistant",
+      "Soft silicone strap",
+      "Transparent gift box packing",
+      "Multiple colors available"
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Posture Corrector with Dual Metal Rods",
+    "price": 850,
+    "old_price": 1300,
+    "lot_tag": "Imported Lot",
+    "category": "Health & Care",
+    "in_stock": true,
+    "is_sample": false,
+    "image_file": "assets/posture-corrector-1.jpg",
+    "images": [
+      "assets/posture-corrector-1.jpg",
+      "assets/posture-corrector-2.jpg"
+    ],
+    "specs": [
+      "Dual metal support rods",
+      "Breathable mesh fabric",
+      "Adjustable shoulder & waist straps",
+      "X-strap back support design",
+      "Brand new, high quality"
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Knife Sharpener 4 in 1",
+    "price": 350,
+    "old_price": 550,
+    "lot_tag": "Imported Lot",
+    "category": "Kitchen",
+    "in_stock": true,
+    "is_sample": false,
+    "image_file": "assets/knife-sharpener-1.jpg",
+    "images": [
+      "assets/knife-sharpener-1.jpg",
+      "assets/knife-sharpener-2.jpg",
+      "assets/knife-sharpener-3.jpg",
+      "assets/knife-sharpener-4.jpg"
+    ],
+    "specs": [
+      "4 sharpening slots in one",
+      "Coarse, medium & fine ceramic stages",
+      "Separate slot for scissors",
+      "Easy pull-through design",
+      "Comfortable grip handle"
+    ]
+  },
+  {
     "id": 1,
     "name": "Men's watch",
     "price": 1700,
@@ -8,7 +122,11 @@
     "category": "Beauty & Care",
     "in_stock": true,
     "is_sample": false,
-    "image_file": "assets/product-1.jpg"
+    "image_file": "assets/product-1.jpg",
+    "specs": [
+      "Imported lot — working guarantee",
+      "3-day check warranty"
+    ]
   },
   {
     "id": 2,
@@ -19,7 +137,11 @@
     "category": "Beauty & Care",
     "in_stock": true,
     "is_sample": false,
-    "image_file": "assets/product-2.jpg"
+    "image_file": "assets/product-2.jpg",
+    "specs": [
+      "Fashion earrings pair",
+      "Imported lot quality"
+    ]
   },
   {
     "id": 5,
@@ -30,7 +152,11 @@
     "category": "Beauty & Care",
     "in_stock": false,
     "is_sample": false,
-    "image_file": "assets/product-5.jpg"
+    "image_file": "assets/product-5.jpg",
+    "specs": [
+      "5 meter LED strip lights",
+      "Room decoration ke liye best"
+    ]
   },
   {
     "id": 4,
@@ -41,7 +167,11 @@
     "category": "Beauty & Care",
     "in_stock": true,
     "is_sample": false,
-    "image_file": "assets/product-4.jpg"
+    "image_file": "assets/product-4.jpg",
+    "specs": [
+      "Fashion earrings pair",
+      "Imported lot quality"
+    ]
   },
   {
     "id": 10,
@@ -52,7 +182,11 @@
     "category": "Beauty & Care",
     "in_stock": true,
     "is_sample": false,
-    "image_file": "assets/product-10.jpg"
+    "image_file": "assets/product-10.jpg",
+    "specs": [
+      "Fashion earrings",
+      "Imported lot quality"
+    ]
   },
   {
     "id": 11,
@@ -63,7 +197,11 @@
     "category": "Electronics",
     "in_stock": true,
     "is_sample": false,
-    "image_file": "assets/product-11.jpg"
+    "image_file": "assets/product-11.jpg",
+    "specs": [
+      "Kids toy gun",
+      "Imported lot — working guarantee"
+    ]
   },
   {
     "id": 12,
@@ -74,6 +212,11 @@
     "category": "Electronics",
     "in_stock": true,
     "is_sample": false,
-    "image_file": "assets/product-12.jpg"
+    "image_file": "assets/product-12.jpg",
+    "specs": [
+      "Bluetooth 5.3 wireless",
+      "ENC clear call quality",
+      "Neckband design, long battery"
+    ]
   }
 ]
