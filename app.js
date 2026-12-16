@@ -16,7 +16,8 @@
 
   // Visitor/order notifications: paste the analytics endpoint URL
   // between the quotes to switch it on (empty = disabled, nothing
-  // is sent). Events: page_view, product_click, whatsapp_group_click, order_intent
+  // is sent). Events: page_view, product_click, whatsapp_group_click,
+  // takeaway_click, order_intent
   // (order_intent carries items, total, name, phone, city, address
   // so the owner can generate the order). A page may also set
   // window.IMPORT_MART_ANALYTICS_ENDPOINT to override at runtime.
@@ -54,9 +55,14 @@
       navHome: 'Home', navProducts: 'Products', navCategories: 'Categories',
       navContact: 'Contact', navCart: 'Cart',
       waStrip: 'Join our WhatsApp Group — more exclusive discounts than website!',
+      introMain: 'Imported Products — Market Se Aadhi Qeemat Par!',
+      introSub: '3-Day Check Warranty • Packing Video • COD All Over Pakistan',
+      takeStrip: 'Takeaway Also Available — Khud Aayein, Parcel Check Kar Ke Le Jayein!',
+      takeDesc: 'Order on WhatsApp first, then come yourself, check the parcel, pay cash and take it home. For location and timing, tap the button below.',
+      takeBtn: 'WhatsApp Par Location Lein',
       allProducts: 'All', productsWord: 'Products',
       noProducts: 'No products in this category yet.',
-      trust1t: 'Fateh Jang FREE Delivery', trust1s: 'Easy delivery to all cities',
+      trust1t: 'COD All Over Pakistan', trust1s: 'Pay cash when parcel arrives',
       trust2t: '3-Day Check Warranty', trust2s: 'Check the product, then relax',
       trust3t: 'Working Guarantee', trust3s: 'Every product tested first',
       trust4t: 'Packing Video', trust4s: 'Video sent before dispatch',
@@ -64,7 +70,7 @@
       joinGroupSub: 'New lots, prices and deals first — direct on WhatsApp.',
       joinGroupBtn: 'Join WhatsApp Group', orderDirect: 'Or order direct:',
       yourCart: 'Your Cart', orderTotal: 'Order total',
-      deliveryNote: 'Delivery: Rawalpindi / Islamabad Rs 200 (Cash on Delivery) • Other cities Rs 300 advance • Fateh Jang FREE',
+      deliveryNote: 'COD All Over Pakistan • Delivery Rs 250 • Fateh Jang FREE',
       orderDetails: 'Order Details',
       phName: 'Your Name *', phPhone: 'Mobile Number *', phCity: 'City *', phAddress: 'Full Address *',
       cfHint: 'Tap the button below — your order will open ready in WhatsApp.',
@@ -84,16 +90,21 @@
       feat2: '3-day check warranty — check it and relax.',
       feat3: 'Packing video — sent before dispatch.',
       feat4: 'Original imported lot',
-      feat5: 'Delivery: Rawalpindi / Islamabad COD Rs 200 • Other cities Rs 300 advance • Fateh Jang FREE.',
-      descSuffix: 'Original imported product, with working guarantee.'
+      feat5: 'COD All Over Pakistan • Delivery Rs 250 • Fateh Jang FREE.',
+      productDetail: 'Product Detail', whyLove: 'Why You Will Love It'
     },
     ur: {
       navHome: 'ہوم', navProducts: 'مصنوعات', navCategories: 'زمرے',
       navContact: 'رابطہ', navCart: 'ٹوکری',
       waStrip: 'ہمارا واٹس ایپ گروپ جوائن کریں — ویب سائٹ سے زیادہ خصوصی رعایت پائیں!',
+      introMain: 'درآمدی مصنوعات — مارکیٹ سے آدھی قیمت پر!',
+      introSub: '3 دن چیک وارنٹی • پیکنگ ویڈیو • پورے پاکستان میں COD',
+      takeStrip: 'ٹیک اوے بھی دستیاب ہے — خود آئیں، پارسل چیک کر کے لے جائیں!',
+      takeDesc: 'پہلے واٹس ایپ پر آرڈر کریں، پھر خود آئیں، پارسل چیک کریں، نقد ادائیگی کریں اور لے جائیں۔ لوکیشن اور وقت کے لیے نیچے والا بٹن دبائیں۔',
+      takeBtn: 'واٹس ایپ پر لوکیشن لیں',
       allProducts: 'تمام', productsWord: 'مصنوعات',
       noProducts: 'اس زمرے میں ابھی کوئی مصنوعات نہیں۔',
-      trust1t: 'فتح جنگ مفت ڈیلیوری', trust1s: 'تمام شہروں میں آسان ڈیلیوری',
+      trust1t: 'پورے پاکستان میں COD', trust1s: 'پارسل ملنے پر نقد ادائیگی کریں',
       trust2t: '3 دن چیک وارنٹی', trust2s: 'مصنوعات چیک کریں، پھر مطمئن رہیں',
       trust3t: 'ورکنگ گارنٹی', trust3s: 'ہر مصنوعات پہلے ٹیسٹ شدہ',
       trust4t: 'پیکنگ ویڈیو', trust4s: 'بھیجنے سے پہلے ویڈیو ملے گی',
@@ -101,7 +112,7 @@
       joinGroupSub: 'نئی لاٹ، قیمتیں اور آفرز سب سے پہلے — سیدھا واٹس ایپ پر۔',
       joinGroupBtn: 'واٹس ایپ گروپ جوائن کریں', orderDirect: 'یا سیدھا آرڈر کریں:',
       yourCart: 'آپ کی ٹوکری', orderTotal: 'آرڈر کی کل رقم',
-      deliveryNote: 'ڈیلیوری: راولپنڈی / اسلام آباد 200 روپے (کیش آن ڈیلیوری) • دوسرے شہر 300 روپے ایڈوانس • فتح جنگ مفت',
+      deliveryNote: 'پورے پاکستان میں COD • ڈیلیوری 250 روپے • فتح جنگ مفت',
       orderDetails: 'آرڈر کی تفصیل',
       phName: 'آپ کا نام *', phPhone: 'موبائل نمبر *', phCity: 'شہر *', phAddress: 'مکمل پتہ *',
       cfHint: 'نیچے والا بٹن دبائیں — آپ کا آرڈر واٹس ایپ میں تیار کھل جائے گا۔',
@@ -121,8 +132,8 @@
       feat2: '3 دن چیک وارنٹی — چیک کریں اور مطمئن رہیں۔',
       feat3: 'پیکنگ ویڈیو — بھیجنے سے پہلے بھیجی جاتی ہے۔',
       feat4: 'اصل درآمدی لاٹ',
-      feat5: 'ڈیلیوری: راولپنڈی / اسلام آباد کیش آن ڈیلیوری 200 روپے • دوسرے شہر 300 روپے ایڈوانس • فتح جنگ مفت۔',
-      descSuffix: 'اصل درآمدی مصنوعات، ورکنگ گارنٹی کے ساتھ۔'
+      feat5: 'پورے پاکستان میں COD • ڈیلیوری 250 روپے • فتح جنگ مفت۔',
+      productDetail: 'مصنوعات کی تفصیل', whyLove: 'آپ کو کیوں پسند آئے گی'
     }
   };
   var lang = 'en';
@@ -160,6 +171,14 @@
     if (p.lot_tag) fallback.push(p.lot_tag);
     if (p.category) fallback.push(p.category);
     return fallback;
+  }
+  function localField(p, base) {
+    if (lang === 'ur' && p[base + '_ur']) return p[base + '_ur'];
+    return p[base] || '';
+  }
+  function localList(p, base) {
+    if (lang === 'ur' && p[base + '_ur'] && p[base + '_ur'].length) return p[base + '_ur'];
+    return p[base] || [];
   }
   function waLink(msg) { return 'https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(msg); }
   function orderMessage(items, total, customer) {
@@ -212,6 +231,12 @@
     }
     renderCart();
     if ($('searchModal').classList.contains('open')) renderSearch($('searchInput').value);
+    if (rerender && currentProduct && $('productModal').classList.contains('open')) {
+      var savedQty = currentQty;
+      openProduct(currentProduct.id);
+      currentQty = savedQty;
+      if ($('pmQtyNum')) $('pmQtyNum').textContent = currentQty;
+    }
   }
   $('langEn').addEventListener('click', function () { applyLang('en', true); });
   $('langUr').addEventListener('click', function () { applyLang('ur', true); });
@@ -235,14 +260,16 @@
   function cardHTML(p, index) {
     var soldOut = !p.in_stock;
     var off = discountOf(p);
-    var specs = specsOf(p).slice(0, 2).map(function (s) { return '<li>' + esc(s) + '</li>'; }).join('');
+    var tagline = localField(p, 'tagline');
+    var keySpec = specsOf(p)[0] || '';
     return '<article class="product' + (soldOut ? ' soldout' : '') + '" data-id="' + p.id + '" style="--i:' + (index % 8) + '">' +
       '<div class="p-photo">' + sliderHTML(p, index < 4) +
         (off && !soldOut ? '<span class="p-badge">-' + off + '%</span>' : '') +
         (soldOut ? '<span class="soldout-badge">' + esc(t('soldOut')) + '</span>' : '') +
       '</div>' +
       '<div class="product-body"><h3>' + esc(p.name) + '</h3>' +
-        (specs ? '<ul class="p-specs">' + specs + '</ul>' : '') +
+        (tagline ? '<p class="p-tagline">' + esc(tagline) + '</p>' : '') +
+        (keySpec ? '<p class="p-key-spec">' + esc(keySpec) + '</p>' : '') +
         '<div class="p-price-row"><div class="p-price-col">' +
           (p.old_price && p.old_price > p.price ? '<span class="p-old">' + money(p.old_price) + '</span>' : '') +
           '<span class="p-now">' + money(p.price) + '</span></div>' +
@@ -382,20 +409,25 @@
         '<button class="btn btn-green" type="button" id="pmOrder">' + esc(t('orderNow')) + '</button>' +
         '<button class="btn btn-black" type="button" id="pmAdd">' + esc(t('addToCart')) + '</button></div>'
       : '<div class="pm-actions"><button class="btn btn-black" type="button" disabled>' + esc(t('soldOut')) + '</button></div>';
+    var tagline = localField(p, 'tagline');
+    var description = localField(p, 'description');
+    var highlights = localList(p, 'highlights');
     $('productModalCard').innerHTML =
       '<button class="close-x pm-close" type="button" data-close="product" aria-label="Close">×</button>' +
       '<div class="pm-grid"><div class="pm-img">' + sliderHTML(p, true) +
         (off && p.in_stock ? '<span class="p-badge">-' + off + '% OFF</span>' : '') + '</div>' +
       '<div class="pm-body"><a class="crumb" href="#shop" data-close="product">Import Mart</a>' +
       '<h2>' + esc(p.name) + '</h2>' +
+      (tagline ? '<p class="pm-tagline">' + esc(tagline) + '</p>' : '') +
       '<div class="pm-price"><span class="now">' + money(p.price) + '</span>' +
         (p.old_price && p.old_price > p.price ? '<span class="old">' + money(p.old_price) + '</span><span class="off">' + esc(t('save')) + ' ' + money(p.old_price - p.price) + '</span>' : '') + '</div>' +
+      (description ? '<h3 class="pm-section-title">' + esc(t('productDetail')) + '</h3><p class="pm-desc">' + esc(description) + '</p>' : '') +
+      (highlights.length ? '<h3 class="pm-section-title">' + esc(t('whyLove')) + '</h3><ul class="pm-highlights">' + highlights.map(function (h) { return '<li>' + esc(h) + '</li>'; }).join('') + '</ul>' : '') +
       '<ul class="pm-specs">' + specsOf(p).map(function (s) { return '<li>' + esc(s) + '</li>'; }).join('') + '</ul>' +
+      '<ul class="pm-features">' + features.map(function (f, i) { return '<li><b>' + (i + 1) + '</b><span>' + esc(f) + '</span></li>'; }).join('') + '</ul>' +
       '<p class="pm-label">' + esc(t('quantity')) + '</p>' +
       '<div class="pm-qty"><button type="button" id="pmMinus" aria-label="Decrease quantity">−</button><span id="pmQtyNum">1</span><button type="button" id="pmPlus" aria-label="Increase quantity">+</button></div>' +
       actions +
-      '<p class="pm-desc">' + esc(p.name) + ' — ' + esc(t('descSuffix')) + '</p>' +
-      '<ul class="pm-features">' + features.map(function (f, i) { return '<li><b>' + (i + 1) + '</b><span>' + esc(f) + '</span></li>'; }).join('') + '</ul>' +
       '</div></div>' +
       (related.length ? '<div class="pm-related"><h3>' + esc(t('youMayLike')) + '</h3><div class="products">' + related.map(cardHTML).join('') + '</div></div>' : '');
     openModal('productModal');
@@ -603,7 +635,10 @@
       return;
     }
     var hits = products.filter(function (p) {
-      return (p.name + ' ' + (p.category || '') + ' ' + (p.lot_tag || '')).toLowerCase().indexOf(q) !== -1;
+      var haystack = [p.name, p.category || '', p.lot_tag || '', p.tagline || '', p.tagline_ur || '',
+        p.description || '', p.description_ur || '', (p.specs || []).join(' '),
+        (p.highlights || []).join(' '), (p.highlights_ur || []).join(' ')].join(' ').toLowerCase();
+      return haystack.indexOf(q) !== -1;
     }).slice(0, 8);
     box.innerHTML = hits.length
       ? hits.map(suggestHTML).join('')
@@ -635,6 +670,14 @@
   /* ---------- WhatsApp group strip + trust items: everything tappable works ---------- */
   $('waStrip').addEventListener('click', function () {
     track('whatsapp_group_click', {});
+  });
+  /* takeaway strip: tap expands/collapses the description panel */
+  $('takeStrip').addEventListener('click', function () {
+    var panel = $('takePanel');
+    var open = panel.classList.toggle('open');
+    this.setAttribute('aria-expanded', open ? 'true' : 'false');
+    panel.setAttribute('aria-hidden', open ? 'false' : 'true');
+    track('takeaway_click', {});
   });
   var TRUST_MSG = {
     delivery: 'Assalam-o-Alaikum! Mujhe delivery charges aur time ke baare mein maloomat chahiye.',

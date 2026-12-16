@@ -69,8 +69,33 @@
   .wa-strip:active{filter:brightness(.94)}
   html[dir="rtl"] .wa-strip{font-size:14.5px;line-height:1.55}
 
+  /* ---------- intro lines: price hook + trust, compact ---------- */
+  .intro{text-align:center;padding:10px 12px 2px}
+  .intro-main{margin:0;font-size:19px;font-weight:800;letter-spacing:-.01em;line-height:1.3;background:var(--grad-sale);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:gradSlide 7s linear infinite}
+  .intro-sub{margin:3px 0 0;font-size:12.5px;font-weight:700;color:var(--navy)}
+  html[dir="rtl"] .intro-main{font-size:20px;line-height:1.6}
+  html[dir="rtl"] .intro-sub{font-size:14px;line-height:1.7}
+
+  /* ---------- takeaway strip: animated, tap expands description ---------- */
+  .take-wrap{margin-top:9px}
+  .take-strip{position:relative;display:flex;align-items:center;gap:9px;width:100%;min-height:46px;padding:9px 14px;border:0;border-radius:14px;overflow:hidden;color:#fff;text-align:start;font-weight:800;font-size:13.5px;line-height:1.35;background:linear-gradient(100deg,#b45309,#ff7a18 35%,#ec2c8c 70%,#7c3aed);background-size:220% 100%;animation:gradSlide 6s linear infinite;box-shadow:0 10px 24px rgba(236,44,140,.35);-webkit-tap-highlight-color:transparent}
+  .take-strip::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:45%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.4),transparent);transform:skewX(-18deg);animation:waShine 3.6s ease-in-out infinite;pointer-events:none}
+  .take-strip:active{filter:brightness(.94)}
+  .take-strip .take-ic{flex:0 0 22px;width:22px;height:22px;animation:takeBounce 1.8s ease-in-out infinite}
+  @keyframes takeBounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+  .take-strip .chev{flex:0 0 18px;width:18px;height:18px;margin-inline-start:auto;transition:transform .35s}
+  .take-strip[aria-expanded="true"] .chev{transform:rotate(180deg)}
+  html[dir="rtl"] .take-strip{font-size:15px;line-height:1.6}
+  .take-panel{display:grid;grid-template-rows:0fr;visibility:hidden;transition:grid-template-rows .38s cubic-bezier(.22,1,.36,1),visibility 0s .38s}
+  .take-panel.open{grid-template-rows:1fr;visibility:visible;transition:grid-template-rows .38s cubic-bezier(.22,1,.36,1)}
+  .take-panel-in{overflow:hidden;min-height:0}
+  .take-card{margin-top:8px;background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:14px 16px;text-align:center;box-shadow:0 8px 22px rgba(76,29,149,.08)}
+  .take-card p{margin:0 0 12px;font-size:14px;color:var(--text)}
+  .take-card .btn{min-height:48px;width:100%;max-width:340px}
+  html[dir="rtl"] .take-card p{font-size:15.5px;line-height:1.8}
+
   /* ---------- category chips: one slim scrollable row ---------- */
-  .chip-bar{position:sticky;top:var(--header-h);z-index:35;background:rgba(248,246,255,.95);backdrop-filter:blur(10px);padding:9px 0 7px}
+  .chip-bar{position:sticky;top:var(--header-h);z-index:35;background:rgba(248,246,255,.95);backdrop-filter:blur(10px);padding:7px 0 5px}
   .cat-row{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding:2px}
   .cat-row::-webkit-scrollbar{display:none}
   .cat-chip{flex:0 0 auto;min-height:42px;padding:8px 16px;border-radius:999px;border:1.5px solid var(--line);background:#fff;font-weight:700;font-size:13.5px;color:var(--navy);white-space:nowrap}
@@ -80,8 +105,8 @@
   .cat-chip:active{transform:scale(.96)}
 
   /* ---------- products heading (compact) ---------- */
-  .shop-head{display:flex;align-items:baseline;gap:10px;padding:12px 2px 12px}
-  .shop-head h1{font-size:22px;font-weight:800;letter-spacing:-.02em;margin:0}
+  .shop-head{display:flex;align-items:baseline;gap:10px;padding:7px 2px 9px}
+  .shop-head h1{font-size:20px;font-weight:800;letter-spacing:-.02em;margin:0}
   .shop-head h1 .grad{background:var(--grad-btn);-webkit-background-clip:text;background-clip:text;color:transparent}
   .shop-head p{margin:0;color:var(--muted);font-size:13px}
 
@@ -109,9 +134,10 @@
   .p-dot.on::before{width:20px;background:#fff}
   .product-body{padding:12px 13px 14px}
   .product h3{font-size:14.5px;font-weight:700;margin:0 0 5px;line-height:1.32;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.64em}
-  .p-specs{margin:0 0 10px;padding:0;list-style:none}
-  .p-specs li{font-size:12px;color:var(--muted);line-height:1.45;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-  .p-specs li::before{content:"✓ ";color:var(--green);font-weight:800}
+  .p-tagline{display:inline-block;max-width:100%;margin:0 0 7px;padding:4px 9px;border-radius:999px;background:linear-gradient(90deg,#fff1f2,#f5f3ff);color:#be185d;font-size:12.5px;font-weight:800;line-height:1.35;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;vertical-align:top}
+  html[dir="rtl"] .p-tagline{font-size:13.5px;line-height:1.7;padding-top:1px;padding-bottom:1px}
+  .p-key-spec{margin:0 0 10px;font-size:12px;color:var(--muted);line-height:1.45;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .p-key-spec::before{content:"✓ ";color:var(--green);font-weight:800}
   .p-price-row{display:flex;align-items:center;gap:8px;margin-bottom:10px}
   .p-price-col{line-height:1.15;min-width:0}
   .p-old{display:block;color:#a39db8;text-decoration:line-through;font-size:12.5px;font-weight:600}
@@ -239,7 +265,9 @@
   .pm-body{padding:30px 30px 26px;position:relative}
   .pm-body .crumb{font-size:13px;color:var(--purple);font-weight:700;padding:6px 0;display:inline-block}
   .pm-body h2{font-size:26px;font-weight:800;margin:6px 0 10px;letter-spacing:-.02em;line-height:1.25}
-  .pm-price{display:flex;align-items:baseline;gap:12px;margin-bottom:16px;flex-wrap:wrap}
+  .pm-tagline{display:inline-block;margin:0 0 12px;padding:5px 12px;border-radius:999px;background:var(--grad-btn);color:#fff;font-size:13.5px;font-weight:800;line-height:1.45}
+  html[dir="rtl"] .pm-tagline{font-size:15px;line-height:1.8;padding-top:2px;padding-bottom:2px}
+  .pm-price{display:flex;align-items:baseline;gap:12px;margin-bottom:18px;flex-wrap:wrap}
   .pm-price .now{font-size:30px;font-weight:800;color:var(--green)}
   .pm-price .old{color:#a39db8;text-decoration:line-through;font-size:17px;font-weight:600}
   .pm-price .off{background:var(--grad-badge);color:#fff;font-size:12.5px;font-weight:800;padding:3px 10px;border-radius:999px}
@@ -250,10 +278,15 @@
   .pm-qty{display:inline-flex;align-items:center;border:1.5px solid var(--line);border-radius:999px;margin-bottom:18px}
   .pm-qty button{width:48px;height:48px;border:0;background:transparent;font-size:20px;font-weight:700}
   .pm-qty span{min-width:36px;text-align:center;font-weight:700}
-  .pm-actions{display:grid;gap:10px;margin-bottom:20px;position:sticky;bottom:0;z-index:4;background:#fff;padding:10px 0 4px;box-shadow:0 -12px 24px rgba(255,255,255,.9)}
+  .pm-actions{display:grid;gap:10px;margin-bottom:4px;position:sticky;bottom:0;z-index:4;background:#fff;padding:10px 0 4px;box-shadow:0 -12px 24px rgba(255,255,255,.9)}
   .pm-actions .btn{width:100%;min-height:54px;font-size:15.5px}
-  .pm-desc{color:var(--muted);margin:0 0 16px}
-  .pm-features{margin:0 0 8px;padding:0;list-style:none}
+  .pm-section-title{font-size:17px;font-weight:800;margin:20px 0 8px;color:var(--navy)}
+  .pm-desc{color:var(--muted);margin:0 0 6px;line-height:1.75;font-size:15px}
+  html[dir="rtl"] .pm-desc{line-height:2}
+  .pm-highlights{margin:0 0 20px;padding:14px 16px;list-style:none;display:grid;gap:9px;background:linear-gradient(135deg,#fff7ed,#fdf2f8);border:1px solid #fbcfe8;border-radius:16px}
+  .pm-highlights li{font-size:14.5px;font-weight:650;display:flex;gap:9px;line-height:1.5}
+  .pm-highlights li::before{content:"♥";color:var(--pink);font-weight:900}
+  .pm-features{margin:0 0 20px;padding:0;list-style:none}
   .pm-features li{display:flex;gap:12px;padding:11px 0;border-top:1px solid var(--line2);font-size:14.5px}
   .pm-features li b{flex:0 0 22px;color:var(--pink)}
   .pm-close{position:absolute;top:12px;inset-inline-end:12px;z-index:5;background:#fff;box-shadow:0 4px 14px rgba(22,18,43,.2)}
@@ -262,7 +295,8 @@
   .pm-related .products{grid-template-columns:repeat(4,1fr);gap:12px}
   .pm-related .product-body{padding:10px 12px 12px}
   .pm-related .product h3{font-size:13px;min-height:0}
-  .pm-related .p-specs{display:none}
+  .pm-related .p-key-spec{display:none}
+  .pm-related .p-tagline{font-size:11.5px;padding:3px 8px;margin-bottom:8px}
   .pm-related .p-now{font-size:15px}
   .pm-related .p-cart-btn{width:38px;height:38px}
   .pm-related .p-order-btn{min-height:42px;font-size:13.5px}
@@ -287,8 +321,15 @@
     .pm-body{padding:22px 18px}
     .pm-related{padding:6px 18px 22px}
     .product-body{padding:11px 12px 13px}
+    .p-tagline{font-size:11.5px;padding-left:7px;padding-right:7px;letter-spacing:-.01em}
+    html[dir="rtl"] .p-tagline{font-size:12.5px}
     .p-now{font-size:17px}
-    .shop-head h1{font-size:20px}
+    .shop-head h1{font-size:18px}
+    .intro{padding-top:8px}
+    .intro-main{font-size:16.5px}
+    .intro-sub{font-size:11.5px}
+    html[dir="rtl"] .intro-main{font-size:18px}
+    html[dir="rtl"] .intro-sub{font-size:13px}
   }
   @media(prefers-reduced-motion:reduce){
     *,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important}
@@ -320,6 +361,29 @@
   </div></header>
 
   <main id="home">
+    <!-- intro lines: price hook + trust -->
+    <div class="wrap intro">
+      <p class="intro-main" data-i18n="introMain">Imported Products — Market Se Aadhi Qeemat Par!</p>
+      <p class="intro-sub" data-i18n="introSub">3-Day Check Warranty • Packing Video • COD All Over Pakistan</p>
+    </div>
+
+    <!-- takeaway strip: tap expands the description below -->
+    <div class="wrap take-wrap">
+      <button type="button" class="take-strip" id="takeStrip" aria-expanded="false" aria-controls="takePanel">
+        <svg class="take-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2L5 8Z"/><path d="M8.5 10V6.5a3.5 3.5 0 0 1 7 0V10"/></svg>
+        <span data-i18n="takeStrip">Takeaway Also Available — Khud Aayein, Parcel Check Kar Ke Le Jayein!</span>
+        <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+      </button>
+      <div class="take-panel" id="takePanel" role="region" aria-hidden="true">
+        <div class="take-panel-in">
+          <div class="take-card">
+            <p data-i18n="takeDesc">Order on WhatsApp first, then come yourself, check the parcel, pay cash and take it home. For location and timing, tap the button below.</p>
+            <a class="btn btn-green" id="takeWaBtn" href="https://wa.me/923015550121?text=Assalam-o-Alaikum!%20Mujhe%20takeaway%20ke%20liye%20location%20aur%20timing%20chahiye" target="_blank" rel="noopener" data-i18n="takeBtn">WhatsApp Par Location Lein</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
     <!-- category chips -->
     <div class="chip-bar" id="categories"><div class="wrap">
       <div class="cat-row" id="catGrid" role="group" aria-label="Categories"></div>
@@ -341,7 +405,7 @@
 
       <!-- trust info below the grid; each item opens WhatsApp help -->
       <div class="trust-row">
-        <button type="button" class="trust-item" data-trust="delivery"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 7h11v10H3zM14 10h4l3 3v4h-7z"/><circle cx="7" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg><div><span data-i18n="trust1t" style="display:inline;color:inherit;font-size:13.5px">Fateh Jang FREE Delivery</span><span data-i18n="trust1s">Easy delivery to all cities</span></div></button>
+        <button type="button" class="trust-item" data-trust="delivery"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 7h11v10H3zM14 10h4l3 3v4h-7z"/><circle cx="7" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg><div><span data-i18n="trust1t" style="display:inline;color:inherit;font-size:13.5px">COD All Over Pakistan</span><span data-i18n="trust1s">Pay cash when parcel arrives</span></div></button>
         <button type="button" class="trust-item" data-trust="warranty"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12a8 8 0 1 0 2.34-5.66L4 8.68"/><path d="M4 4v4.68h4.68"/><path d="M12 8v4l2.5 1.5"/></svg><div><span data-i18n="trust2t" style="display:inline;color:inherit;font-size:13.5px">3-Day Check Warranty</span><span data-i18n="trust2s">Check the product, then relax</span></div></button>
         <button type="button" class="trust-item" data-trust="guarantee"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m5 12 4 4L19 6"/><circle cx="12" cy="12" r="10"/></svg><div><span data-i18n="trust3t" style="display:inline;color:inherit;font-size:13.5px">Working Guarantee</span><span data-i18n="trust3s">Every product tested first</span></div></button>
         <button type="button" class="trust-item" data-trust="video"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m10 9 5 3-5 3V9Z"/></svg><div><span data-i18n="trust4t" style="display:inline;color:inherit;font-size:13.5px">Packing Video</span><span data-i18n="trust4s">Video sent before dispatch</span></div></button>
@@ -385,7 +449,7 @@
     <div class="drawer-body" id="cartItems"><p class="cart-empty">Your cart is empty.</p></div>
     <div class="drawer-foot" id="drawerFoot">
       <div class="cart-total"><span data-i18n="orderTotal">Order total</span><strong id="cartTotal">Rs. 0</strong></div>
-      <p class="delivery-note" data-i18n="deliveryNote">Delivery: Rawalpindi / Islamabad Rs 200 (Cash on Delivery) • Other cities Rs 300 advance • Fateh Jang FREE</p>
+      <p class="delivery-note" data-i18n="deliveryNote">COD All Over Pakistan • Delivery Rs 250 • Fateh Jang FREE</p>
       <form class="checkout-form" id="checkoutForm" novalidate>
         <p class="cf-title" data-i18n="orderDetails">Order Details</p>
         <input id="cfName" type="text" placeholder="Your Name *" autocomplete="name" data-i18n-ph="phName" />
