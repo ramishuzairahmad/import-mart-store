@@ -94,7 +94,8 @@
       feat4: 'Original imported lot',
       feat5: 'COD All Over Pakistan • Delivery Rs 250 • Fateh Jang FREE.',
       productDetail: 'Product Detail', whyLove: 'Why You Will Love It',
-      moreAbout: 'More About This Product', showLess: 'Show Less',
+      detailHint: 'Tap to view full detail', detailHideHint: 'Tap to hide detail',
+      specifications: 'Specifications',
       navSaved: 'Saved', sortUnder: 'Under Rs 1,000', sortLow: 'Price: Low to High',
       sortHigh: 'Price: High to Low', sortDiscount: 'Biggest Discount', sortNewest: 'Newest First',
       share: 'Share', linkCopied: 'Link copied', saveItem: 'Save item', savedItem: 'Saved',
@@ -160,8 +161,9 @@
       feat3: 'پیکنگ ویڈیو — بھیجنے سے پہلے بھیجی جاتی ہے۔',
       feat4: 'اصل درآمدی لاٹ',
       feat5: 'پورے پاکستان میں COD • ڈیلیوری 250 روپے • فتح جنگ مفت۔',
-      productDetail: 'مصنوعات کی تفصیل', whyLove: 'آپ کو کیوں پسند آئے گی',
-      moreAbout: 'اس پروڈکٹ کے بارے میں مزید', showLess: 'کم دکھائیں',
+      productDetail: 'پروڈکٹ کی تفصیل', whyLove: 'آپ کو کیوں پسند آئے گی',
+      detailHint: 'مکمل تفصیل دیکھنے کے لیے دبائیں', detailHideHint: 'تفصیل چھپانے کے لیے دبائیں',
+      specifications: 'خصوصیات',
       navSaved: 'محفوظ', sortUnder: '1,000 روپے سے کم', sortLow: 'قیمت: کم سے زیادہ',
       sortHigh: 'قیمت: زیادہ سے کم', sortDiscount: 'سب سے بڑی رعایت', sortNewest: 'نئی پہلے',
       share: 'شیئر کریں', linkCopied: 'لنک کاپی ہو گیا', saveItem: 'محفوظ کریں', savedItem: 'محفوظ ہے',
@@ -240,27 +242,69 @@
     var oldNum = Number(p.old_price).toLocaleString('en-PK');
     var newNum = Number(p.price).toLocaleString('en-PK');
     var inner = (lang === 'ur')
-      ? 'دوسری ویب سائٹس پر اصل قیمت <b>' + oldNum + ' روپے</b> — امپورٹ مارٹ پر صرف <b>' + newNum + ' روپے!</b>'
-      : 'Original price on other websites: <b>' + money(p.old_price) + '</b> — listed on Import Mart for only <b>' + money(p.price) + '!</b>';
+      ? 'دوسری ویب سائٹس: <b>' + oldNum + ' روپے</b> — امپورٹ مارٹ: صرف <b>' + newNum + ' روپے!</b>'
+      : 'Other websites: <b>' + money(p.old_price) + '</b> — Import Mart: only <b>' + money(p.price) + '!</b>';
     return '<p class="pm-price-banner">' + inner + '</p>';
   }
-  // Full description for "More About This Product": catalog full_description
-  // (full_description_ur in Urdu); until that is merged, fall back to the
-  // short description + highlights so the button always has real text.
+  // Complete product detail for the "Product Detail" tab in the modal:
+  // full description, specifications table, highlights — all in one place.
+  // Catalog fields: full_description(_ur), detailed_specs(_ur) rows of
+  // label:value (string "Label: Value", {label, value} or [label, value]);
+  // falls back to short description / existing specs until merged.
   function fullDescHTML(p) {
-    var full = localField(p, 'full_description');
-    if (full) {
-      return String(full).split(/\n+/).map(function (para) { return para.trim(); })
-        .filter(Boolean)
-        .map(function (para) { return '<p class="pm-full-p">' + esc(para) + '</p>'; }).join('');
-    }
-    var desc = localField(p, 'description');
-    var hl = localList(p, 'highlights');
-    var html = desc ? '<p class="pm-full-p">' + esc(desc) + '</p>' : '';
-    if (hl.length) {
-      html += '<ul class="pm-full-list">' + hl.map(function (h) { return '<li>' + esc(h) + '</li>'; }).join('') + '</ul>';
-    }
-    return html;
+    var full = localField(p, 'full_description') || localField(p, 'description');
+    if (!full) return '';
+    return String(full).split(/\n+/).map(function (para) { return para.trim(); })
+      .filter(Boolean)
+      .map(function (para) { return '<p class="pm-full-p">' + esc(para) + '</p>'; }).join('');
+  }
+  function specRowsOf(p) {
+    var rows = localList(p, 'detailed_specs');
+    if (!rows.length) rows = specsOf(p);
+    var out = [];
+    rows.forEach(function (r) {
+      var label = '', value = '';
+      if (typeof r === 'string') {
+        var m = r.match(/^([^:：]{1,60})[:：]\s*(.+)$/);
+        if (m) { label = m[1].trim(); value = m[2].trim(); } else value = r.trim();
+      } else if (Array.isArray(r)) {
+        label = String(r[0] || '').trim(); value = String(r[1] || '').trim();
+      } else if (r && typeof r === 'object') {
+        label = String(r.label || r.name || r.key || r.title || '').trim();
+        value = String(r.value || r.detail || r.text || '').trim();
+      }
+      if (label || value) out.push({ label: label, value: value });
+    });
+    return out;
+  }
+  function specsTableHTML(p) {
+    var rows = specRowsOf(p);
+    if (!rows.length) return '';
+    return '<h3 class="pm-section-title pm-detail-title">' + esc(t('specifications')) + '</h3>' +
+      '<div class="pm-spec-wrap"><table class="pm-spec-table"><tbody>' +
+      rows.map(function (r) {
+        return r.label
+          ? '<tr><th scope="row">' + esc(r.label) + '</th><td>' + esc(r.value) + '</td></tr>'
+          : '<tr><td colspan="2">' + esc(r.value) + '</td></tr>';
+      }).join('') + '</tbody></table></div>';
+  }
+  function detailPanelHTML(p) {
+    var descHTML = fullDescHTML(p);
+    var highlights = localList(p, 'highlights');
+    var inner = descHTML + specsTableHTML(p) +
+      (highlights.length
+        ? '<h3 class="pm-section-title pm-detail-title">' + esc(t('whyLove')) + '</h3>' +
+          '<ul class="pm-highlights pm-detail-highlights">' +
+          highlights.map(function (h) { return '<li>' + esc(h) + '</li>'; }).join('') + '</ul>'
+        : '');
+    if (!inner) return '';
+    return '<div class="pm-detail">' +
+      '<button type="button" class="pm-detail-btn" id="pmDetailBtn" aria-expanded="false" aria-controls="pmDetailPanel">' +
+      '<span class="pm-detail-btn-text"><span class="pm-detail-btn-label">' + esc(t('productDetail')) + '</span>' +
+      '<span class="pm-detail-btn-hint" id="pmDetailHint">' + esc(t('detailHint')) + '</span></span>' +
+      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>' +
+      '<div class="pm-detail-panel" id="pmDetailPanel"><div class="pm-detail-in">' +
+      '<div class="pm-full">' + inner + '</div></div></div></div>';
   }
   function productLink(p) { return 'https://import-mart-store.onrender.com/?product=' + p.id; }
   function shareHref(p) {
@@ -696,17 +740,9 @@
         '<button class="btn btn-black" type="button" id="pmAdd">' + esc(t('addToCart')) + '</button></div>'
       : '<div class="pm-actions"><a class="btn btn-green" data-notify="' + p.id + '" href="' + esc(waLink('Assalam-o-Alaikum! Ye product dobara aaye to mujhe bata dein: ' + p.name + ' (' + productLink(p) + ')')) + '" target="_blank" rel="noopener">' + esc(t('notifyMe')) + '</a></div>';
     var tagline = localField(p, 'tagline');
-    var description = localField(p, 'description');
-    var highlights = localList(p, 'highlights');
-    var fullHTML = fullDescHTML(p);
-    var moreHTML = fullHTML
-      ? '<div class="pm-more">' +
-        '<button type="button" class="pm-more-btn" id="pmMoreBtn" aria-expanded="false" aria-controls="pmMorePanel">' +
-        '<span id="pmMoreLabel">' + esc(t('moreAbout')) + '</span>' +
-        '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>' +
-        '<div class="pm-more-panel" id="pmMorePanel"><div class="pm-more-in">' +
-        '<div class="pm-full">' + fullHTML + '</div></div></div></div>'
-      : '';
+    // All detail (full description, specifications, highlights) lives in
+    // ONE Product Detail tab directly under the price banner.
+    var detailHTML = detailPanelHTML(p);
     $('productModalCard').innerHTML =
       '<button class="close-x pm-close" type="button" data-close="product" aria-label="Close">×</button>' +
       '<div class="pm-grid"><div class="pm-img">' + sliderHTML(p, true) +
@@ -717,13 +753,10 @@
       '<div class="pm-price"><span class="now">' + money(p.price) + '</span>' +
         (p.old_price && p.old_price > p.price ? '<span class="old">' + money(p.old_price) + '</span><span class="off">' + esc(t('save')) + ' ' + money(p.old_price - p.price) + '</span>' : '') + '</div>' +
       priceBannerHTML(p) +
+      detailHTML +
       '<div class="pm-share-row">' +
         '<button type="button" class="pm-mini-btn p-heart' + (isSaved(p.id) ? ' on' : '') + '" data-save="' + p.id + '" aria-pressed="' + isSaved(p.id) + '">' + HEART_SVG + '<span>' + esc(t('saveItem')) + '</span></button>' +
         '<a class="pm-mini-btn" data-share="' + p.id + '" href="' + esc(shareHref(p)) + '" target="_blank" rel="noopener">' + SHARE_SVG + '<span>' + esc(t('share')) + '</span></a></div>' +
-      (description ? '<h3 class="pm-section-title">' + esc(t('productDetail')) + '</h3><p class="pm-desc">' + esc(description) + '</p>' : '') +
-      (highlights.length ? '<h3 class="pm-section-title">' + esc(t('whyLove')) + '</h3><ul class="pm-highlights">' + highlights.map(function (h) { return '<li>' + esc(h) + '</li>'; }).join('') + '</ul>' : '') +
-      moreHTML +
-      '<ul class="pm-specs">' + specsOf(p).map(function (s) { return '<li>' + esc(s) + '</li>'; }).join('') + '</ul>' +
       '<ul class="pm-features">' + features.map(function (f, i) { return '<li><b>' + (i + 1) + '</b><span>' + esc(f) + '</span></li>'; }).join('') + '</ul>' +
       '<p class="pm-label">' + esc(t('quantity')) + '</p>' +
       '<div class="pm-qty"><button type="button" id="pmMinus" aria-label="Decrease quantity">−</button><span id="pmQtyNum">1</span><button type="button" id="pmPlus" aria-label="Increase quantity">+</button></div>' +
@@ -752,16 +785,22 @@
       addToCart(p, currentQty);
       closeModal('productModal');
     });
-    // "More About This Product" — starts collapsed on every product open
+    // "Product Detail" tab — starts collapsed on every product open
     // (the modal body is rebuilt each time), tap expands/collapses.
-    var moreBtn = $('pmMoreBtn');
-    if (moreBtn) moreBtn.addEventListener('click', function (event) {
+    var detailBtn = $('pmDetailBtn');
+    if (detailBtn) detailBtn.addEventListener('click', function (event) {
       event.stopPropagation();
-      var panel = $('pmMorePanel');
+      var panel = $('pmDetailPanel');
       var open = panel.classList.toggle('open');
-      moreBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
-      var label = $('pmMoreLabel');
-      if (label) label.textContent = open ? t('showLess') : t('moreAbout');
+      detailBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      var hint = $('pmDetailHint');
+      if (hint) hint.textContent = open ? t('detailHideHint') : t('detailHint');
+      if (open) {
+        // Bring the tab to the top of the modal so the detail is in view.
+        setTimeout(function () {
+          detailBtn.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }, 80);
+      }
     });
   }
 
