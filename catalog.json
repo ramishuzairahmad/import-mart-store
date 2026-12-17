@@ -8,7 +8,7 @@
   "category": "Kitchen",
   "in_stock": true,
   "is_sample": false,
-  "specs": "1.3L Glass • 24/7 Keep Warm",
+  "specs": ["1.3L Glass • 24/7 Keep Warm"],
   "tagline": "Perfect Formula Temperature, Har Waqt",
   "tagline_ur": "درست درجہ حرارت، ہر وقت تیار",
   "description": "1.3 litre glass baby formula kettle with touch control base. Water ko formula ke liye munasib temperature par garam aur warm rakhta hai, taake raat ko bhi bottle jaldi tayyar ho jaye.",
