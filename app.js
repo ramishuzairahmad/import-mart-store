@@ -94,6 +94,7 @@
       feat4: 'Original imported lot',
       feat5: 'COD All Over Pakistan • Delivery Rs 250 • Fateh Jang FREE.',
       productDetail: 'Product Detail', whyLove: 'Why You Will Love It',
+      moreAbout: 'More About This Product', showLess: 'Show Less',
       navSaved: 'Saved', sortUnder: 'Under Rs 1,000', sortLow: 'Price: Low to High',
       sortHigh: 'Price: High to Low', sortDiscount: 'Biggest Discount', sortNewest: 'Newest First',
       share: 'Share', linkCopied: 'Link copied', saveItem: 'Save item', savedItem: 'Saved',
@@ -160,6 +161,7 @@
       feat4: 'اصل درآمدی لاٹ',
       feat5: 'پورے پاکستان میں COD • ڈیلیوری 250 روپے • فتح جنگ مفت۔',
       productDetail: 'مصنوعات کی تفصیل', whyLove: 'آپ کو کیوں پسند آئے گی',
+      moreAbout: 'اس پروڈکٹ کے بارے میں مزید', showLess: 'کم دکھائیں',
       navSaved: 'محفوظ', sortUnder: '1,000 روپے سے کم', sortLow: 'قیمت: کم سے زیادہ',
       sortHigh: 'قیمت: زیادہ سے کم', sortDiscount: 'سب سے بڑی رعایت', sortNewest: 'نئی پہلے',
       share: 'شیئر کریں', linkCopied: 'لنک کاپی ہو گیا', saveItem: 'محفوظ کریں', savedItem: 'محفوظ ہے',
@@ -230,6 +232,35 @@
   function codLine(subtotal) {
     return t('codProduct') + ' ' + money(subtotal) + ' + ' + t('codDelivery') + ' ' + money(DELIVERY_RS) +
       ' = ' + t('codPay') + ' ' + money(subtotal + DELIVERY_RS) + ' ' + t('codOnDelivery');
+  }
+  // Attractive price banner inside the product modal (product price only —
+  // delivery charges are mentioned outside the product, never inside it).
+  function priceBannerHTML(p) {
+    if (!p.old_price || p.old_price <= p.price) return '';
+    var oldNum = Number(p.old_price).toLocaleString('en-PK');
+    var newNum = Number(p.price).toLocaleString('en-PK');
+    var inner = (lang === 'ur')
+      ? 'دوسری ویب سائٹس پر اصل قیمت <b>' + oldNum + ' روپے</b> — امپورٹ مارٹ پر صرف <b>' + newNum + ' روپے!</b>'
+      : 'Original price on other websites: <b>' + money(p.old_price) + '</b> — listed on Import Mart for only <b>' + money(p.price) + '!</b>';
+    return '<p class="pm-price-banner">' + inner + '</p>';
+  }
+  // Full description for "More About This Product": catalog full_description
+  // (full_description_ur in Urdu); until that is merged, fall back to the
+  // short description + highlights so the button always has real text.
+  function fullDescHTML(p) {
+    var full = localField(p, 'full_description');
+    if (full) {
+      return String(full).split(/\n+/).map(function (para) { return para.trim(); })
+        .filter(Boolean)
+        .map(function (para) { return '<p class="pm-full-p">' + esc(para) + '</p>'; }).join('');
+    }
+    var desc = localField(p, 'description');
+    var hl = localList(p, 'highlights');
+    var html = desc ? '<p class="pm-full-p">' + esc(desc) + '</p>' : '';
+    if (hl.length) {
+      html += '<ul class="pm-full-list">' + hl.map(function (h) { return '<li>' + esc(h) + '</li>'; }).join('') + '</ul>';
+    }
+    return html;
   }
   function productLink(p) { return 'https://import-mart-store.onrender.com/?product=' + p.id; }
   function shareHref(p) {
@@ -326,7 +357,6 @@
       openProduct(currentProduct.id);
       currentQty = savedQty;
       if ($('pmQtyNum')) $('pmQtyNum').textContent = currentQty;
-      if ($('pmCodLine') && currentProduct) $('pmCodLine').textContent = codLine(currentProduct.price * currentQty);
     }
   }
   $('langEn').addEventListener('click', function () { applyLang('en', true); });
@@ -656,8 +686,10 @@
     try { history.replaceState(null, '', location.pathname + '?product=' + p.id); } catch (e) {}
     var related = products.filter(function (x) { return x.id !== p.id && x.in_stock; }).slice(0, 4);
     var off = discountOf(p);
+    // No delivery-charge line inside the product (owner's word 17 Dec):
+    // delivery is mentioned once outside — cart, FAQ, takeaway.
     var features = [t('feat1'), t('feat2'), t('feat3'),
-      t('feat4') + ' — ' + (p.lot_tag || 'Imported Lot') + '.', t('feat5')];
+      t('feat4') + ' — ' + (p.lot_tag || 'Imported Lot') + '.'];
     var actions = p.in_stock
       ? '<div class="pm-actions">' +
         '<button class="btn btn-green" type="button" id="pmOrder">' + esc(t('orderNow')) + '</button>' +
@@ -666,6 +698,15 @@
     var tagline = localField(p, 'tagline');
     var description = localField(p, 'description');
     var highlights = localList(p, 'highlights');
+    var fullHTML = fullDescHTML(p);
+    var moreHTML = fullHTML
+      ? '<div class="pm-more">' +
+        '<button type="button" class="pm-more-btn" id="pmMoreBtn" aria-expanded="false" aria-controls="pmMorePanel">' +
+        '<span id="pmMoreLabel">' + esc(t('moreAbout')) + '</span>' +
+        '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>' +
+        '<div class="pm-more-panel" id="pmMorePanel"><div class="pm-more-in">' +
+        '<div class="pm-full">' + fullHTML + '</div></div></div></div>'
+      : '';
     $('productModalCard').innerHTML =
       '<button class="close-x pm-close" type="button" data-close="product" aria-label="Close">×</button>' +
       '<div class="pm-grid"><div class="pm-img">' + sliderHTML(p, true) +
@@ -675,12 +716,13 @@
       (tagline ? '<p class="pm-tagline">' + esc(tagline) + '</p>' : '') +
       '<div class="pm-price"><span class="now">' + money(p.price) + '</span>' +
         (p.old_price && p.old_price > p.price ? '<span class="old">' + money(p.old_price) + '</span><span class="off">' + esc(t('save')) + ' ' + money(p.old_price - p.price) + '</span>' : '') + '</div>' +
-      '<p class="cod-line" id="pmCodLine">' + esc(codLine(p.price)) + '</p>' +
+      priceBannerHTML(p) +
       '<div class="pm-share-row">' +
         '<button type="button" class="pm-mini-btn p-heart' + (isSaved(p.id) ? ' on' : '') + '" data-save="' + p.id + '" aria-pressed="' + isSaved(p.id) + '">' + HEART_SVG + '<span>' + esc(t('saveItem')) + '</span></button>' +
         '<a class="pm-mini-btn" data-share="' + p.id + '" href="' + esc(shareHref(p)) + '" target="_blank" rel="noopener">' + SHARE_SVG + '<span>' + esc(t('share')) + '</span></a></div>' +
       (description ? '<h3 class="pm-section-title">' + esc(t('productDetail')) + '</h3><p class="pm-desc">' + esc(description) + '</p>' : '') +
       (highlights.length ? '<h3 class="pm-section-title">' + esc(t('whyLove')) + '</h3><ul class="pm-highlights">' + highlights.map(function (h) { return '<li>' + esc(h) + '</li>'; }).join('') + '</ul>' : '') +
+      moreHTML +
       '<ul class="pm-specs">' + specsOf(p).map(function (s) { return '<li>' + esc(s) + '</li>'; }).join('') + '</ul>' +
       '<ul class="pm-features">' + features.map(function (f, i) { return '<li><b>' + (i + 1) + '</b><span>' + esc(f) + '</span></li>'; }).join('') + '</ul>' +
       '<p class="pm-label">' + esc(t('quantity')) + '</p>' +
@@ -696,8 +738,6 @@
     var minus = $('pmMinus'), plus = $('pmPlus');
     function syncQty() {
       qtyNum.textContent = currentQty;
-      var cod = $('pmCodLine');
-      if (cod) cod.textContent = codLine(p.price * currentQty);
     }
     if (minus) minus.addEventListener('click', function () { if (currentQty > 1) { currentQty -= 1; syncQty(); } });
     if (plus) plus.addEventListener('click', function () { currentQty += 1; syncQty(); });
@@ -711,6 +751,17 @@
     if (addBtn) addBtn.addEventListener('click', function () {
       addToCart(p, currentQty);
       closeModal('productModal');
+    });
+    // "More About This Product" — starts collapsed on every product open
+    // (the modal body is rebuilt each time), tap expands/collapses.
+    var moreBtn = $('pmMoreBtn');
+    if (moreBtn) moreBtn.addEventListener('click', function (event) {
+      event.stopPropagation();
+      var panel = $('pmMorePanel');
+      var open = panel.classList.toggle('open');
+      moreBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      var label = $('pmMoreLabel');
+      if (label) label.textContent = open ? t('showLess') : t('moreAbout');
     });
   }
 
