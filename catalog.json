@@ -2439,8 +2439,11 @@
   "category": "Kids",
   "in_stock": true,
   "is_sample": false,
-  "image_file": "assets/kids-water-mate-1.jpg",
+  "image_file": "assets/25-kids-water-mate-web-1.jpg",
   "images": [
+   "assets/25-kids-water-mate-web-1.jpg",
+   "assets/25-kids-water-mate-web-2.jpg",
+   "assets/25-kids-water-mate-web-3.jpg",
    "assets/kids-water-mate-1.jpg",
    "assets/kids-water-mate-2.jpg",
    "assets/kids-water-mate-3.jpg"
@@ -3565,8 +3568,9 @@
   "category": "Watches",
   "in_stock": true,
   "is_sample": false,
-  "image_file": "assets/kids-watch-1.jpg",
+  "image_file": "assets/15-kids-watch-web-1.jpg",
   "images": [
+   "assets/15-kids-watch-web-1.jpg",
    "assets/kids-watch-1.jpg",
    "assets/kids-watch-2.jpg",
    "assets/kids-watch-3.jpg"
@@ -3790,8 +3794,10 @@
   "category": "Kitchen",
   "in_stock": true,
   "is_sample": false,
-  "image_file": "assets/knife-sharpener-1.jpg",
+  "image_file": "assets/17-knife-sharpener-web-1.jpg",
   "images": [
+   "assets/17-knife-sharpener-web-1.jpg",
+   "assets/17-knife-sharpener-web-2.jpg",
    "assets/knife-sharpener-1.jpg",
    "assets/knife-sharpener-2.jpg",
    "assets/knife-sharpener-3.jpg",
