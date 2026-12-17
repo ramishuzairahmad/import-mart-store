@@ -1,5 +1,114 @@
 [
  {
+  "id": 47,
+  "name": "Rowenta Compact Pro Ionic 2200W Hair Dryer",
+  "price": 4200,
+  "old_price": 8500,
+  "lot_tag": "Imported Lot",
+  "category": "Beauty",
+  "in_stock": true,
+  "is_sample": false,
+  "specs": [
+   "2200W Ionic • Cool Shot"
+  ],
+  "tagline": "Salon Jaisi Blow-Dry Ghar Par",
+  "tagline_ur": "سیلون جیسی بلو ڈرائی گھر پر",
+  "description": "Rowenta Compact Pro Ionic 2200W hair dryer, concentrator nozzle, speed aur heat sliders, cool-shot button ke saath. Imported lot piece hai, halki kharash/dhool ho sakti hai, working guarantee ke saath.",
+  "description_ur": "Rowenta Compact Pro Ionic 2200W ہیئر ڈرائر، کنسنٹریٹر نوزل، سپیڈ اور ہیٹ سلائیڈرز، کول شاٹ بٹن کے ساتھ۔ درآمدی لاٹ کا پیس ہے، ہلکی خراش/دھول ہو سکتی ہے، ورکنگ گارنٹی کے ساتھ۔",
+  "highlights": [
+   "2200W tez hawa, baal jaldi sookhein",
+   "Ionic technology, baal kam uljhein aur chamkein",
+   "Speed aur heat sliders, cool-shot button",
+   "Concentrator nozzle styling ke liye",
+   "Imported lot piece — halki kharash/dhool ho sakti hai",
+   "3-day check warranty, packing video ke saath"
+  ],
+  "highlights_ur": [
+   "2200W تیز ہوا، بال جلدی سوکھیں",
+   "آئیونک ٹیکنالوجی، بال کم الجھیں اور چمکیں",
+   "سپیڈ اور ہیٹ سلائیڈرز، کول شاٹ بٹن",
+   "کنسنٹریٹر نوزل اسٹائلنگ کے لیے",
+   "درآمدی لاٹ کا پیس — ہلکی خراش/دھول ہو سکتی ہے",
+   "3 دن چیک وارنٹی، پیکنگ ویڈیو کے ساتھ"
+  ],
+  "full_description": "Rowenta Compact Pro Ionic 2200W hair dryer ghar par salon jaisi blow-dry ke liye hai. 2200W ki tez hawa baalon ko jaldi sukhata hai, aur ionic technology baalon ki uljhan aur frizz kam kar ke chamak barhati hai. Speed aur heat ke alag sliders se aap apne baalon ke hisab se setting rakh sakte hain, cool-shot button styling ko set karne ke kaam aata hai, aur concentrator nozzle hawa ko ek jagah focus kar ke seedhi, saaf styling deta hai. Ye imported lot piece hai, is liye halki kharash ya dhool ho sakti hai — brand new nahi hai, lekin working guarantee aur 3-day check warranty ke saath hai, packing video bhi bheji jati hai.",
+  "full_description_ur": "Rowenta Compact Pro Ionic 2200W ہیئر ڈرائر گھر پر سیلون جیسی بلو ڈرائی کے لیے ہے۔ 2200W کی تیز ہوا بالوں کو جلدی سکھاتی ہے، اور آئیونک ٹیکنالوجی بالوں کی الجھن کم کر کے چمک بڑھاتی ہے۔ سپیڈ اور ہیٹ کے الگ سلائیڈرز، کول شاٹ بٹن اور کنسنٹریٹر نوزل اسٹائلنگ کے لیے ہیں۔ یہ درآمدی لاٹ کا پیس ہے، اس لیے ہلکی خراش یا دھول ہو سکتی ہے — برانڈ نیو نہیں ہے، لیکن ورکنگ گارنٹی اور 3 دن چیک وارنٹی کے ساتھ ہے، پیکنگ ویڈیو بھی بھیجی جاتی ہے۔",
+  "detailed_specs": [
+   [
+    "Brand",
+    "Rowenta"
+   ],
+   [
+    "Model",
+    "Compact Pro Ionic"
+   ],
+   [
+    "Power",
+    "2200W"
+   ],
+   [
+    "Features",
+    "Ionic, cool-shot, speed + heat sliders"
+   ],
+   [
+    "Nozzle",
+    "Concentrator"
+   ],
+   [
+    "Plug",
+    "EU 2-pin"
+   ],
+   [
+    "Condition",
+    "Imported lot piece — light scratches/dust possible"
+   ],
+   [
+    "Warranty",
+    "3-Day Check Warranty"
+   ]
+  ],
+  "detailed_specs_ur": [
+   [
+    "برانڈ",
+    "Rowenta"
+   ],
+   [
+    "ماڈل",
+    "Compact Pro Ionic"
+   ],
+   [
+    "طاقت",
+    "2200W"
+   ],
+   [
+    "خصوصیات",
+    "آئیونک، کول شاٹ، سپیڈ + ہیٹ سلائیڈرز"
+   ],
+   [
+    "نوزل",
+    "کنسنٹریٹر"
+   ],
+   [
+    "پلگ",
+    "EU 2-pin"
+   ],
+   [
+    "حالت",
+    "درآمدی لاٹ پیس — ہلکی خراش/دھول ممکن"
+   ],
+   [
+    "وارنٹی",
+    "3 دن چیک وارنٹی"
+   ]
+  ],
+  "images": [
+   "assets/47-rowenta-web-1.jpg",
+   "assets/47-rowenta-web-2.jpg",
+   "assets/47-rowenta-web-3.jpg"
+  ],
+  "image_file": "assets/47-rowenta-web-1.jpg"
+ },
+ {
   "id": 46,
   "name": "Kovar K-203 Windproof Camping Stove",
   "price": 2100,
@@ -93,8 +202,10 @@
     "3 دن چیک وارنٹی"
    ]
   ],
-  "image_file": "assets/46-camping-stove-1.jpg",
+  "image_file": "assets/46-stove-web-1.jpg",
   "images": [
+   "assets/46-stove-web-1.jpg",
+   "assets/46-stove-web-2.jpg",
    "assets/46-camping-stove-1.jpg",
    "assets/46-camping-stove-2.jpg",
    "assets/46-camping-stove-3.jpg"
@@ -176,8 +287,10 @@
     "3 دن چیک وارنٹی"
    ]
   ],
-  "image_file": "assets/45-jlab-kids-1.jpg",
+  "image_file": "assets/45-jlab-web-1.jpg",
   "images": [
+   "assets/45-jlab-web-1.jpg",
+   "assets/45-jlab-web-2.jpg",
    "assets/45-jlab-kids-1.jpg",
    "assets/45-jlab-kids-2.jpg",
    "assets/45-jlab-kids-3.jpg"
@@ -275,8 +388,10 @@
     "3 دن چیک وارنٹی"
    ]
   ],
-  "image_file": "assets/44-otterbox-30w-1.jpg",
+  "image_file": "assets/44-otterbox-web-1.jpg",
   "images": [
+   "assets/44-otterbox-web-1.jpg",
+   "assets/44-otterbox-web-2.jpg",
    "assets/44-otterbox-30w-1.jpg",
    "assets/44-otterbox-30w-2.jpg",
    "assets/44-otterbox-30w-3.jpg",
@@ -359,8 +474,10 @@
     "3 دن چیک وارنٹی"
    ]
   ],
-  "image_file": "assets/43-yinpage-real1pro.jpg",
+  "image_file": "assets/43-earbuds-web-1.jpg",
   "images": [
+   "assets/43-earbuds-web-1.jpg",
+   "assets/43-earbuds-web-2.jpg",
    "assets/43-yinpage-real1pro.jpg"
   ]
  },
@@ -464,8 +581,10 @@
     "3 دن چیک وارنٹی"
    ]
   ],
-  "image_file": "assets/42-baby-formula-kettle.jpg",
+  "image_file": "assets/42-kettle-web-1.jpg",
   "images": [
+   "assets/42-kettle-web-1.jpg",
+   "assets/42-kettle-web-2.jpg",
    "assets/42-baby-formula-kettle.jpg",
    "assets/42-baby-formula-kettle-2.jpg",
    "assets/42-baby-formula-kettle-3.jpg",
