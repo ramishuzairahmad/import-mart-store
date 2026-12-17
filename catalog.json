@@ -1,5 +1,100 @@
 [
  {
+  "id": 48,
+  "name": "NSG F9 Heating Rod 2500W",
+  "price": 1200,
+  "old_price": 2200,
+  "lot_tag": "Imported Lot",
+  "category": "Home",
+  "in_stock": true,
+  "is_sample": false,
+  "specs": [
+   "2500W • Auto Off • Anti-Shock"
+  ],
+  "tagline": "Garam Pani Minutes Mein Tayyar",
+  "tagline_ur": "گرم پانی منٹوں میں تیار",
+  "description": "NSG F9 immersion heating rod 2500W 220V, auto temperature control, auto off, timer aur anti-shock protection ke saath. Balti ka pani minutes mein garam karein.",
+  "description_ur": "NSG F9 ہیٹنگ راڈ 2500W 220V، آٹو ٹمپریچر کنٹرول، آٹو آف، ٹائمر اور اینٹی شاک تحفظ کے ساتھ۔ بالٹی کا پانی منٹوں میں گرم کریں۔",
+  "highlights": [
+   "2500W quick heating, pani minutes mein garam",
+   "Auto temperature control aur auto off",
+   "Timer ki sahulat, apni marzi ka waqt set karein",
+   "Anti-shock protection, mehfooz istemal",
+   "Sardi mein nahane/dhone ke garam pani ke liye behtareen",
+   "3-day check warranty, packing video ke saath"
+  ],
+  "highlights_ur": [
+   "2500W کوئک ہیٹنگ، پانی منٹوں میں گرم",
+   "آٹو ٹمپریچر کنٹرول اور آٹو آف",
+   "ٹائمر کی سہولت، اپنی مرضی کا وقت سیٹ کریں",
+   "اینٹی شاک تحفظ، محفوظ استعمال",
+   "سردی میں نہانے/دھونے کے گرم پانی کے لیے بہترین",
+   "3 دن چیک وارنٹی، پیکنگ ویڈیو کے ساتھ"
+  ],
+  "full_description": "NSG F9 Heating Rod sardi ke mausam ki sab se kaam ki cheez hai. 2500W ki taqat se balti bhar pani minutes mein garam ho jata hai — nahane, kapray dhone ya bartan ke liye garam pani ab intezar ke baghair. Auto temperature control pani ko matlooba garamahat par rok deta hai aur auto off ki wajah se zyada garam honay ya bhool janay ki fikar nahi rehti. Timer se aap waqt set kar sakte hain, aur anti-shock protection istemal ko mehfooz banati hai. Hamesha rod ko pani mein poora dubo kar chalain aur plug lagane se pehle pani mein dalain. Imported lot product hai, working guarantee aur 3-day check warranty ke saath, packing video bhi bheji jati hai.",
+  "full_description_ur": "NSG F9 ہیٹنگ راڈ سردی کے موسم کی سب سے کام کی چیز ہے۔ 2500W کی طاقت سے بالٹی بھر پانی منٹوں میں گرم ہو جاتا ہے۔ آٹو ٹمپریچر کنٹرول پانی کو مطلوبہ گرماہٹ پر روک دیتا ہے اور آٹو آف کی وجہ سے زیادہ گرم ہونے کی فکر نہیں رہتی۔ ٹائمر سے وقت سیٹ کر سکتے ہیں اور اینٹی شاک تحفظ استعمال کو محفوظ بناتا ہے۔ ہمیشہ راڈ کو پانی میں پورا ڈبو کر چلائیں۔ درآمدی لاٹ کی مصنوعہ ہے، ورکنگ گارنٹی اور 3 دن چیک وارنٹی کے ساتھ، پیکنگ ویڈیو بھی بھیجی جاتی ہے۔",
+  "detailed_specs": [
+   [
+    "Model",
+    "NSG F9"
+   ],
+   [
+    "Power",
+    "2500W, 220V"
+   ],
+   [
+    "Control",
+    "Auto temperature control, auto off, timer"
+   ],
+   [
+    "Safety",
+    "Anti-shock protection"
+   ],
+   [
+    "Use",
+    "Immersion water heating"
+   ],
+   [
+    "Warranty",
+    "3-Day Check Warranty"
+   ]
+  ],
+  "detailed_specs_ur": [
+   [
+    "ماڈل",
+    "NSG F9"
+   ],
+   [
+    "طاقت",
+    "2500W، 220V"
+   ],
+   [
+    "کنٹرول",
+    "آٹو ٹمپریچر کنٹرول، آٹو آف، ٹائمر"
+   ],
+   [
+    "حفاظت",
+    "اینٹی شاک تحفظ"
+   ],
+   [
+    "استعمال",
+    "پانی گرم کرنا"
+   ],
+   [
+    "وارنٹی",
+    "3 دن چیک وارنٹی"
+   ]
+  ],
+  "images": [
+   "assets/48-heating-rod-web-1.jpg",
+   "assets/48-heating-rod-web-2.jpg",
+   "assets/48-heating-rod-1.jpg",
+   "assets/48-heating-rod-2.jpg",
+   "assets/48-heating-rod-3.jpg"
+  ],
+  "image_file": "assets/48-heating-rod-web-1.jpg"
+ },
+ {
   "id": 47,
   "name": "Rowenta Compact Pro Ionic 2200W Hair Dryer",
   "price": 4200,
