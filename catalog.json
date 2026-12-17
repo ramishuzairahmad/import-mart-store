@@ -1,5 +1,186 @@
 [
  {
+  "id": 44,
+  "name": "OtterBox Original 30W USB-C Fast Charging Adaptor",
+  "price": 2200,
+  "old_price": 4500,
+  "lot_tag": "Imported Lot",
+  "category": "Electronics",
+  "in_stock": true,
+  "is_sample": false,
+  "specs": [
+   "30W Fast Charge • iPhone & Samsung"
+  ],
+  "tagline": "30W Fast Charging, Original OtterBox",
+  "tagline_ur": "30W فاسٹ چارجنگ، اوریجنل OtterBox",
+  "description": "OtterBox original 30W USB-C fast charging adaptor, iPhone aur Samsung dono ke liye. Model OBFTC-0078-A, Made in Vietnam. Note: plug pins angled (AU style) hain, converter ke saath istemal hoga.",
+  "description_ur": "OtterBox اوریجنل 30W USB-C فاسٹ چارجنگ اڈاپٹر، آئی فون اور سام سنگ دونوں کے لیے۔ ماڈل OBFTC-0078-A، ویتنام میں بنا۔ نوٹ: پلگ پن ترچھے (AU اسٹائل) ہیں، کنورٹر کے ساتھ استعمال ہوگا۔",
+  "highlights": [
+   "30W fast charging, phone jaldi charge ho",
+   "iPhone aur Samsung dono ke liye mozoon",
+   "Original OtterBox, Model OBFTC-0078-A",
+   "USB-C output, up to 20V/1.5A",
+   "3-day check warranty, packing video ke saath"
+  ],
+  "highlights_ur": [
+   "30W فاسٹ چارجنگ، فون جلدی چارج ہو",
+   "آئی فون اور سام سنگ دونوں کے لیے موزوں",
+   "اوریجنل OtterBox، ماڈل OBFTC-0078-A",
+   "USB-C آؤٹ پٹ، 20V/1.5A تک",
+   "3 دن چیک وارنٹی، پیکنگ ویڈیو کے ساتھ"
+  ],
+  "full_description": "OtterBox Original 30W USB-C Fast Charging Adaptor un logon ke liye hai jo apne iPhone ya Samsung ko tez aur mehfooz tareeqay se charge karna chahte hain. 30W output ki wajah se compatible phones aam charger ke muqablay mein kahin jaldi charge hotay hain. Ye original OtterBox adaptor hai, model OBFTC-0078-A, Made in Vietnam, output up to 20V/1.5A (30W). Ek zaroori baat: is ke plug pins angled AU style ke hain, is liye Pakistan ke aam socket mein lagane ke liye chhota sa converter/adapter darkar hoga — ye baat pehle se wazeh kar di gayi hai taake baad mein koi pareshani na ho. Daraz par yehi adaptor Rs 4,500 ke aas paas bik raha hai. Imported lot product hai, working guarantee aur 3-day check warranty ke saath, packing video bhi bheji jati hai.",
+  "full_description_ur": "OtterBox اوریجنل 30W USB-C فاسٹ چارجنگ اڈاپٹر ان لوگوں کے لیے ہے جو اپنے آئی فون یا سام سنگ کو تیز اور محفوظ طریقے سے چارج کرنا چاہتے ہیں۔ 30W آؤٹ پٹ کی وجہ سے فون عام چارجر کے مقابلے میں کہیں جلدی چارج ہوتے ہیں۔ یہ اوریجنل OtterBox اڈاپٹر ہے، ماڈل OBFTC-0078-A، ویتنام میں بنا، آؤٹ پٹ 20V/1.5A تک۔ ایک ضروری بات: اس کے پلگ پن ترچھے AU اسٹائل کے ہیں، اس لیے پاکستان کے عام ساکٹ میں لگانے کے لیے چھوٹا سا کنورٹر درکار ہوگا۔ درآمدی لاٹ کی مصنوعہ ہے، ورکنگ گارنٹی اور 3 دن چیک وارنٹی کے ساتھ، پیکنگ ویڈیو بھی بھیجی جاتی ہے۔",
+  "detailed_specs": [
+   [
+    "Brand",
+    "OtterBox Original"
+   ],
+   [
+    "Model",
+    "OBFTC-0078-A"
+   ],
+   [
+    "Output",
+    "30W USB-C, up to 20V/1.5A"
+   ],
+   [
+    "Compatibility",
+    "iPhone & Samsung"
+   ],
+   [
+    "Plug Type",
+    "Angled pins (AU style) — converter needed"
+   ],
+   [
+    "Made In",
+    "Vietnam"
+   ],
+   [
+    "Warranty",
+    "3-Day Check Warranty"
+   ]
+  ],
+  "detailed_specs_ur": [
+   [
+    "برانڈ",
+    "OtterBox اوریجنل"
+   ],
+   [
+    "ماڈل",
+    "OBFTC-0078-A"
+   ],
+   [
+    "آؤٹ پٹ",
+    "30W USB-C، 20V/1.5A تک"
+   ],
+   [
+    "مطابقت",
+    "آئی فون اور سام سنگ"
+   ],
+   [
+    "پلگ قسم",
+    "ترچھے پن (AU اسٹائل) — کنورٹر درکار"
+   ],
+   [
+    "بنا ہوا",
+    "ویتنام"
+   ],
+   [
+    "وارنٹی",
+    "3 دن چیک وارنٹی"
+   ]
+  ],
+  "image_file": "assets/44-otterbox-30w-1.jpg",
+  "images": [
+   "assets/44-otterbox-30w-1.jpg",
+   "assets/44-otterbox-30w-2.jpg",
+   "assets/44-otterbox-30w-3.jpg",
+   "assets/44-otterbox-30w-4.jpg"
+  ]
+ },
+ {
+  "id": 43,
+  "name": "YinPage Real 1 Pro TWS Wireless Earbuds",
+  "price": 3000,
+  "old_price": 5500,
+  "lot_tag": "Imported Lot",
+  "category": "Electronics",
+  "in_stock": true,
+  "is_sample": false,
+  "specs": [
+   "ANC + ENC • App Connection"
+  ],
+  "tagline": "Clear Calls, Zabardast Sound",
+  "tagline_ur": "صاف کالز، زبردست ساؤنڈ",
+  "description": "YinPage Real 1 Pro true wireless earbuds with ANC noise cancellation for music and ENC for clear calls. App se connect ho kar settings apni marzi se set karein.",
+  "description_ur": "YinPage Real 1 Pro وائرلیس ایئربڈز، میوزک کے لیے ANC اور صاف کالز کے لیے ENC کے ساتھ۔ ایپ سے کنیکٹ کر کے سیٹنگز اپنی مرضی سے سیٹ کریں۔",
+  "highlights": [
+   "ANC — aas paas ka shor kam, music wazeh",
+   "ENC — calls mein aap ki awaz saaf jati hai",
+   "App connection, settings phone se control karein",
+   "True wireless design, case ke saath asan charging",
+   "3-day check warranty, packing video ke saath"
+  ],
+  "highlights_ur": [
+   "ANC — آس پاس کا شور کم، میوزک واضح",
+   "ENC — کالز میں آپ کی آواز صاف جاتی ہے",
+   "ایپ کنکشن، سیٹنگز فون سے کنٹرول کریں",
+   "ٹرو وائرلیس ڈیزائن، کیس کے ساتھ آسان چارجنگ",
+   "3 دن چیک وارنٹی، پیکنگ ویڈیو کے ساتھ"
+  ],
+  "full_description": "YinPage Real 1 Pro un logon ke liye hain jo ek hi earbuds mein music aur calls dono ka behtareen tajurba chahte hain. ANC (Active Noise Cancellation) aas paas ke shor ko kam kar ke music aur videos ki awaz wazeh karta hai, jabke ENC (Environmental Noise Cancellation) calls ke dauran background ka shor filter kar ke doosri taraf aap ki awaz saaf pohchata hai. App connection ki sahulat se settings phone se hi control ki ja sakti hain. True wireless design ki wajah se na taar ki uljhan hai na girne ka dar — safar, office, walk aur rozmarra istemal ke liye mozoon hain. Imported lot product hai, working guarantee aur 3-day check warranty ke saath, packing video bhi bheji jati hai.",
+  "full_description_ur": "YinPage Real 1 Pro ان لوگوں کے لیے ہیں جو ایک ہی ایئربڈز میں میوزک اور کالز دونوں کا بہترین تجربہ چاہتے ہیں۔ ANC آس پاس کے شور کو کم کر کے میوزک کی آواز واضح کرتا ہے، جبکہ ENC کالز کے دوران پس منظر کا شور فلٹر کر کے دوسری طرف آپ کی آواز صاف پہنچاتا ہے۔ ایپ کنکشن کی سہولت سے سیٹنگز فون سے ہی کنٹرول کی جا سکتی ہیں۔ ٹرو وائرلیس ڈیزائن کی وجہ سے نہ تار کی الجھن ہے نہ گرنے کا ڈر۔ درآمدی لاٹ کی مصنوعہ ہے، ورکنگ گارنٹی اور 3 دن چیک وارنٹی کے ساتھ، پیکنگ ویڈیو بھی بھیجی جاتی ہے۔",
+  "detailed_specs": [
+   [
+    "Model",
+    "YinPage Real 1 Pro"
+   ],
+   [
+    "Type",
+    "True Wireless Stereo (TWS) Earbuds"
+   ],
+   [
+    "Noise Cancellation",
+    "ANC + ENC for calls"
+   ],
+   [
+    "App",
+    "App connection support"
+   ],
+   [
+    "Warranty",
+    "3-Day Check Warranty"
+   ]
+  ],
+  "detailed_specs_ur": [
+   [
+    "ماڈل",
+    "YinPage Real 1 Pro"
+   ],
+   [
+    "قسم",
+    "ٹرو وائرلیس سٹیریو ایئربڈز"
+   ],
+   [
+    "شور کی کمی",
+    "ANC + کالز کے لیے ENC"
+   ],
+   [
+    "ایپ",
+    "ایپ کنکشن سپورٹ"
+   ],
+   [
+    "وارنٹی",
+    "3 دن چیک وارنٹی"
+   ]
+  ],
+  "image_file": "assets/43-yinpage-real1pro.jpg",
+  "images": [
+   "assets/43-yinpage-real1pro.jpg"
+  ]
+ },
+ {
   "id": 42,
   "name": "Formula Ready Baby Formula Kettle 1.3L",
   "price": 7500,
@@ -8,7 +189,9 @@
   "category": "Kitchen",
   "in_stock": true,
   "is_sample": false,
-  "specs": ["1.3L Glass • 24/7 Keep Warm"],
+  "specs": [
+   "1.3L Glass • 24/7 Keep Warm"
+  ],
   "tagline": "Perfect Formula Temperature, Har Waqt",
   "tagline_ur": "درست درجہ حرارت، ہر وقت تیار",
   "description": "1.3 litre glass baby formula kettle with touch control base. Water ko formula ke liye munasib temperature par garam aur warm rakhta hai, taake raat ko bhi bottle jaldi tayyar ho jaye.",
