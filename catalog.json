@@ -1,5 +1,122 @@
 [
   {
+    "id": 70,
+    "name": "Heavy Duty Gloves Black Tan Leather Palm Velcro",
+    "price": 1000,
+    "old_price": 1800,
+    "lot_tag": "Imported Lot",
+    "category": "Fashion",
+    "in_stock": true,
+    "is_sample": false,
+    "specs": [
+      "Black fabric back • Tan leather palm • Velcro wrist strap"
+    ],
+    "tagline": "Mazboot Pakar, Har Kaam",
+    "tagline_ur": "مضبوط پکڑ، ہر کام",
+    "description": "Heavy duty gloves kala kapra back aur tan leather palm ke saath — mazboot pakar, hifazat aur velcro wrist strap se tight fit. Bike, workshop, baghbani aur rozana ke sakht kaam ke liye behtareen.",
+    "description_ur": "ہیوی ڈیوٹی دستانے کالے کپڑے کی پشت اور ٹین چمڑے کی ہتھیلی کے ساتھ — مضبوط پکڑ، حفاظت اور ویلکرو کلائی پٹی سے سخت فٹ۔ بائیک، ورکشاپ، باغبانی اور روزانہ کے سخت کام کے لیے بہترین۔",
+    "highlights": [
+      "Tan leather palm — mazboot aur dairpa pakar",
+      "Reinforced palm stitching, sakht kaam ke liye",
+      "Black breathable fabric back, haath garam nahi hota",
+      "Velcro wrist strap — apne size par tight karein",
+      "Bike riding, workshop, baghbani aur loading ke liye",
+      "3-day check warranty, packing video ke saath"
+    ],
+    "highlights_ur": [
+      "ٹین چمڑے کی ہتھیلی — مضبوط اور دیرپا پکڑ",
+      "مضبوط ہتھیلی سلائی، سخت کام کے لیے",
+      "کالی ہوا دار کپڑے کی پشت، ہاتھ گرم نہیں ہوتا",
+      "ویلکرو کلائی پٹی — اپنے سائز پر سخت کریں",
+      "بائیک، ورکشاپ، باغبانی اور لوڈنگ کے لیے",
+      "3 دن چیک وارنٹی، پیکنگ ویڈیو کے ساتھ"
+    ],
+    "full_description": "Ye heavy duty gloves un logon ke liye hain jin ke haath roz sakht kaam mein lagte hain. Hatheli par tan leather hai jo auzaar, handle aur wazan par mazboot pakar deta hai, aur reinforced stitching hatheli ko jaldi ghisne nahi deti. Upar kala breathable fabric hai jis se haath mein hawa guzarti hai aur paseena kam hota hai. Kalai par velcro strap hai — jitna tight chahiye utna bandh lein, glove phisalta nahi. Bike riding, workshop, baghbani, loading aur ghar ke sakht kaam sab ke liye mufeed. Imported lot product hai, working guarantee aur 3-day check warranty ke saath, packing video bhi bheji jati hai.",
+    "full_description_ur": "یہ ہیوی ڈیوٹی دستانے ان لوگوں کے لیے ہیں جن کے ہاتھ روز سخت کام میں لگتے ہیں۔ ہتھیلی پر ٹین چمڑا ہے جو اوزار، ہینڈل اور وزن پر مضبوط پکڑ دیتا ہے، اور مضبوط سلائی ہتھیلی کو جلدی گھسنے نہیں دیتی۔ اوپر کالا ہوا دار کپڑا ہے جس سے ہاتھ میں ہوا گزرتی ہے اور پسینہ کم ہوتا ہے۔ کلائی پر ویلکرو پٹی ہے — جتنا سخت چاہیے اتنا باندھ لیں، دستانہ پھسلتا نہیں۔ بائیک، ورکشاپ، باغبانی، لوڈنگ اور گھر کے سخت کام سب کے لیے مفید۔ درآمدی لاٹ کی چیز ہے، ورکنگ گارنٹی اور 3 دن چیک وارنٹی کے ساتھ، پیکنگ ویڈیو بھی بھیجی جاتی ہے۔",
+    "detailed_specs": [
+      "Type: Heavy duty work gloves (pair)",
+      "Palm: Tan leather with reinforced stitching",
+      "Back: Black breathable fabric",
+      "Closure: Velcro wrist strap, adjustable",
+      "Colour: Black and tan",
+      "Use: Bike, workshop, gardening, loading, daily heavy work"
+    ],
+    "detailed_specs_ur": [
+      "قسم: ہیوی ڈیوٹی ورک دستانے (جوڑا)",
+      "ہتھیلی: ٹین چمڑا، مضبوط سلائی کے ساتھ",
+      "پشت: کالا ہوا دار کپڑا",
+      "بندش: ویلکرو کلائی پٹی، قابلِ ترتیب",
+      "رنگ: کالا اور ٹین",
+      "استعمال: بائیک، ورکشاپ، باغبانی، لوڈنگ، روزانہ سخت کام"
+    ],
+    "images": [
+      "assets/70-heavy-duty-gloves-1.jpg",
+      "assets/70-heavy-duty-gloves-2.jpg",
+      "assets/70-heavy-duty-gloves-3.jpg"
+    ],
+    "image_file": "assets/70-heavy-duty-gloves-1.jpg"
+  },
+  {
+    "id": 69,
+    "name": "New Nova Electric Lint Remover NLR-208 Plug-In",
+    "price": 1400,
+    "old_price": 2200,
+    "lot_tag": "Imported Lot",
+    "category": "Home",
+    "in_stock": true,
+    "is_sample": false,
+    "specs": [
+      "Plug-in AC 220V • 2W • Rotary sharp blades • Lint collector"
+    ],
+    "tagline": "Kapre Phir Naye Jaise",
+    "tagline_ur": "کپڑے پھر نئے جیسے",
+    "description": "New Nova NLR-208 electric lint remover — sweater, hoodie aur shawl ke burr (lint) saaf karke kapron ko naya jaisa look de. Plug-in hai, battery ki fikar nahi, rotary sharp blades tezi se lint kaat-te hain aur shaffaf collector mein jama ho jata hai.",
+    "description_ur": "نیو نووا NLR-208 الیکٹرک لنٹ ریموور — سویٹر، ہوڈی اور شال کے بُر صاف کرکے کپڑوں کو نیا جیسا انداز دے۔ پلگ اِن ہے، بیٹری کی فکر نہیں، گھومنے والے تیز بلیڈ تیزی سے بُر کاٹتے ہیں اور شفاف خانے میں جمع ہو جاتا ہے۔",
+    "highlights": [
+      "Sweater, hoodie, shawl aur kambal ke burr saaf kare",
+      "Plug-in AC 220V — battery charge karne ki zaroorat nahi",
+      "Rotary sharp blades, metal jaali ke peeche mehfooz",
+      "Shaffaf lint collector — bhar jaye to khaali kar dein",
+      "Halka aur pakarne mein asan, safed/laal rang",
+      "3-day check warranty, packing video ke saath"
+    ],
+    "highlights_ur": [
+      "سویٹر، ہوڈی، شال اور کمبل کے بُر صاف کرے",
+      "پلگ اِن AC 220V — بیٹری چارج کرنے کی ضرورت نہیں",
+      "گھومنے والے تیز بلیڈ، دھاتی جالی کے پیچھے محفوظ",
+      "شفاف بُر خانہ — بھر جائے تو خالی کر دیں",
+      "ہلکا اور پکڑنے میں آسان، سفید/سرخ رنگ",
+      "3 دن چیک وارنٹی، پیکنگ ویڈیو کے ساتھ"
+    ],
+    "full_description": "Sardiyon mein sweater aur hoodie par burr par jana aam baat hai, kapra purana lagne lagta hai. New Nova NLR-208 lint remover isi ka hal hai: plug lagayein, switch on karein aur halke haath se kapre par ghumayein — rotary sharp blades burr kaat kar shaffaf collector mein jama kar dete hain. Ye plug-in model hai (AC 220V, 2W), is liye battery khatam hone ya charge karne ki fikar nahi, poori almari ek hi baithak mein saaf ho sakti hai. Metal jaali blades ko dhakti hai taake kapra na kate. Collector bhar jaye to khol kar khaali kar dein. Sweater, hoodie, shawl, kambal aur sofa ke kapre ke liye behtareen. Working guarantee aur 3-day check warranty ke saath, packing video bhi bheji jati hai.",
+    "full_description_ur": "سردیوں میں سویٹر اور ہوڈی پر بُر پڑ جانا عام بات ہے، کپڑا پرانا لگنے لگتا ہے۔ نیو نووا NLR-208 لنٹ ریموور اسی کا حل ہے: پلگ لگائیں، سوئچ آن کریں اور ہلکے ہاتھ سے کپڑے پر گھمائیں — گھومنے والے تیز بلیڈ بُر کاٹ کر شفاف خانے میں جمع کر دیتے ہیں۔ یہ پلگ اِن ماڈل ہے (AC 220V، 2W)، اس لیے بیٹری ختم ہونے یا چارج کرنے کی فکر نہیں، پوری الماری ایک ہی نشست میں صاف ہو سکتی ہے۔ دھاتی جالی بلیڈ کو ڈھکتی ہے تاکہ کپڑا نہ کٹے۔ خانہ بھر جائے تو کھول کر خالی کر دیں۔ سویٹر، ہوڈی، شال، کمبل اور صوفے کے کپڑے کے لیے بہترین۔ ورکنگ گارنٹی اور 3 دن چیک وارنٹی کے ساتھ، پیکنگ ویڈیو بھی بھیجی جاتی ہے۔",
+    "detailed_specs": [
+      "Brand/Model: New Nova NLR-208",
+      "Type: Electric lint remover (fabric shaver)",
+      "Power: Plug-in AC 220V, 50Hz, 2W",
+      "Blades: Rotary sharp blades with metal mesh guard",
+      "Collector: Transparent removable lint container",
+      "Colour: White with red stripe",
+      "Use: Sweater, hoodie, shawl, blanket, sofa fabric"
+    ],
+    "detailed_specs_ur": [
+      "برانڈ/ماڈل: نیو نووا NLR-208",
+      "قسم: الیکٹرک لنٹ ریموور (کپڑا شیور)",
+      "طاقت: پلگ اِن AC 220V، 50Hz، 2W",
+      "بلیڈ: گھومنے والے تیز بلیڈ، دھاتی جالی کے ساتھ",
+      "خانہ: شفاف، اترنے والا بُر خانہ",
+      "رنگ: سفید، سرخ پٹی کے ساتھ",
+      "استعمال: سویٹر، ہوڈی، شال، کمبل، صوفے کا کپڑا"
+    ],
+    "images": [
+      "assets/69-nova-lint-remover-web-1.jpg",
+      "assets/69-nova-lint-remover-1.jpg",
+      "assets/69-nova-lint-remover-2.jpg",
+      "assets/69-nova-lint-remover-3.jpg"
+    ],
+    "image_file": "assets/69-nova-lint-remover-web-1.jpg"
+  },
+  {
     "id": 68,
     "name": "Metal Train Engine Toy Sound Pull-Back Efteling Green Locomotive",
     "price": 950,
