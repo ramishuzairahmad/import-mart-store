@@ -6,6 +6,7 @@
 <title>Import Mart — Imported Lots, Aadhi Qeemat Par</title>
 <meta name="description" content="Import Mart Pakistan — Amazon USA, Hong Kong aur China ke imported lots, working guarantee ke saath. WhatsApp par order karein." />
 <link rel="icon" href="data:," />
+<script>try{if(localStorage.getItem('im-theme')==='light')document.documentElement.dataset.theme='light'}catch(e){}</script>
 <link rel="preload" href="catalog.json" as="fetch" crossorigin />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -435,6 +436,33 @@
   .btn-black{background:#d4af37;color:#1a1405}
   .toast{background:#1f1a10;color:#ffd75e;border:1px solid #d4af37}
   .pm-detail-btn,.pm-price .off,.cart-count{color:#1a1405}
+
+  /* ---------- black / white theme toggle (default: black + golden) ---------- */
+  .theme-toggle{width:28px;height:28px;flex:0 0 28px;border:1.5px solid var(--line);border-radius:50%;background:linear-gradient(90deg,#111 50%,#fff 50%);display:grid;place-items:center;padding:0}
+  .theme-toggle span{width:13px;height:13px;border-radius:50%;background:linear-gradient(90deg,#fff 50%,#111 50%);border:1.5px solid var(--gold);display:block}
+  .theme-toggle:active{transform:scale(.94)}
+  html[data-theme="light"]{--bg:#ffffff;--surface:#ffffff;--text:#17130a;--muted:#5f5747;--line:#e7dcc0;--line2:#f6efdc;--navy:#17130a;--green:#15803d;--green-dark:#15803d;--shadow:0 14px 34px rgba(160,120,20,.16);--shadow-lg:0 22px 48px rgba(160,120,20,.22)}
+  html[data-theme="light"] body{background:radial-gradient(900px 500px at 50% -100px,rgba(212,175,55,.16),transparent 60%),linear-gradient(180deg,#ffffff 0%,#fffaf0 55%,#ffffff 100%)}
+  html[data-theme="light"] .site-header,html[data-theme="light"] .lang-toggle,html[data-theme="light"] .take-card,html[data-theme="light"] .bottom-nav,html[data-theme="light"] .drawer,html[data-theme="light"] .drawer-foot,html[data-theme="light"] .footer,html[data-theme="light"] .faq-item,html[data-theme="light"] .recent-card,html[data-theme="light"] .pm-mini-btn,html[data-theme="light"] .pm-close,html[data-theme="light"] .modal-card{background:#ffffff}
+  html[data-theme="light"] .search-input{background-color:#ffffff;color:var(--text)}
+  html[data-theme="light"] .p-photo,html[data-theme="light"] .pm-img{background:#f6efdc}
+  html[data-theme="light"] .p-tagline{background:linear-gradient(90deg,#fff3cf,#ffedb5);color:#7a5b00}
+  html[data-theme="light"] .shimmer{background:linear-gradient(100deg,#f3ead2 40%,#fff6da 50%,#f3ead2 60%);background-size:220% 100%}
+  html[data-theme="light"] .suggest-row:hover{background:#fff8e6}
+  html[data-theme="light"] .pm-highlights{background:linear-gradient(135deg,#fff8e6,#ffffff);border-color:#e7dcc0}
+  html[data-theme="light"] .pm-price-banner{background:linear-gradient(120deg,#fff3cf,#ffffff 45%,#eafaf0)}
+  html[data-theme="light"] .pm-full{background:linear-gradient(180deg,#ffffff,#fffaf0)}
+  html[data-theme="light"] .pm-spec-table tbody tr:nth-child(even){background:#fffaf0}
+  html[data-theme="light"] .search-chip{background:#fff8e6}
+  html[data-theme="light"] .intro-sub{color:#7a5b00}
+  html[data-theme="light"] .brand .bag{background:linear-gradient(140deg,#17130a,#7a5b00)}
+  html[data-theme="light"] .toast{background:#17130a;color:#ffd75e}
+  html[data-theme="light"] .p-now,html[data-theme="light"] .pm-price .now{text-shadow:none}
+  @media(max-width:560px){
+    .head-actions{gap:4px}
+    .theme-toggle{width:24px;height:24px;flex-basis:24px}
+    .theme-toggle span{width:12px;height:12px}
+  }
 </style>
 </head>
 <body>
@@ -455,6 +483,7 @@
         <button type="button" id="langEn" aria-pressed="true">EN</button>
         <button type="button" id="langUr" aria-pressed="false">اردو</button>
       </div>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Black / White theme" aria-pressed="false" title="Black / White"><span aria-hidden="true"></span></button>
       <button class="icon-btn" id="openSearch" type="button" aria-label="Search products"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>
       <button class="icon-btn" id="openCart" type="button" aria-label="Open shopping cart" aria-haspopup="dialog" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 4h2l2 12h10l2-8H6"/><circle cx="9" cy="20" r="1"/><circle cx="17" cy="20" r="1"/></svg><span class="cart-count" id="cartCount">0</span></button>
     </div>
@@ -605,6 +634,9 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
+  <script>
+  (function(){var b=document.getElementById('themeToggle');function sync(){var light=document.documentElement.dataset.theme==='light';b.setAttribute('aria-pressed',light?'true':'false')}sync();b.addEventListener('click',function(){var light=document.documentElement.dataset.theme==='light';if(light){delete document.documentElement.dataset.theme}else{document.documentElement.dataset.theme='light'}try{localStorage.setItem('im-theme',light?'black':'light')}catch(e){}sync()})})();
+  </script>
   <script src="app.js"></script>
 </body>
 </html>
