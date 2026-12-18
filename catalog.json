@@ -1,5 +1,513 @@
 [
  {
+  "id": 55,
+  "name": "Tonino Lamborghini TL89 Surge Bluetooth Speaker",
+  "price": 18000,
+  "old_price": 27000,
+  "lot_tag": "Imported Lot",
+  "category": "Electronics",
+  "in_stock": true,
+  "is_sample": false,
+  "specs": [
+   "20W • Bluetooth 5.3 • Nappa Leather • 18K Gold Logo"
+  ],
+  "tagline": "Luxury Sound, Lamborghini Style",
+  "tagline_ur": "لگژری ساؤنڈ، لیمبورگینی اسٹائل",
+  "description": "Tonino Lamborghini TL89 Surge portable Bluetooth speaker, premium nappa leather body, 18-karat gold-plated logo, 20W powerful sound. Gift aur shauqeen logon ke liye khaas cheez.",
+  "description_ur": "Tonino Lamborghini TL89 Surge پورٹیبل بلوٹوتھ اسپیکر، پریمیم نیپا لیدر باڈی، 18 قیراط سونے کا لوگو، 20W طاقتور ساؤنڈ۔ تحفے اور شوقین لوگوں کے لیے خاص چیز۔",
+  "highlights": [
+   "Premium nappa leather body",
+   "18-karat gold-plated logo",
+   "20W powerful, saaf sound",
+   "Bluetooth 5.3, tez aur stable connection",
+   "Luxury gift box ke saath",
+   "Daftar, ghar aur car ke liye shandar",
+   "3-day check warranty, packing video ke saath"
+  ],
+  "highlights_ur": [
+   "پریمیم نیپا لیدر باڈی",
+   "18 قیراط سونے کا لوگو",
+   "20W طاقتور، صاف ساؤنڈ",
+   "بلوٹوتھ 5.3، تیز اور مستحکم کنکشن",
+   "لگژری گفٹ باکس کے ساتھ",
+   "دفتر، گھر اور کار کے لیے شاندار",
+   "3 دن چیک وارنٹی، پیکنگ ویڈیو کے ساتھ"
+  ],
+  "full_description": "Tonino Lamborghini TL89 Surge sirf speaker nahi, ek luxury showpiece hai. Body premium nappa leather mein lipti hai, samne 18-karat gold-plated Lamborghini logo aur sunahri kinari hai jo dekhne walay ko foran mutasir karti hai. 20W ka sound chhoti body ke hisaab se bohat powerful aur saaf hai, bass gehra aur awaz bhari hui. Bluetooth 5.3 se phone foran jud jata hai aur connection stable rehta hai. Luxury gift box ke saath aata hai, is liye kisi khaas ko tohfa dene ke liye is se behtar cheez mushkil hai. Daftar ki table, ghar ke drawing room ya car mein — jahan rakhein, nazar wahin jayegi. Imported lot product hai, working guarantee aur 3-day check warranty ke saath, packing video bhi bheji jati hai.",
+  "full_description_ur": "Tonino Lamborghini TL89 Surge صرف اسپیکر نہیں، ایک لگژری شو پیس ہے۔ باڈی پریمیم نیپا لیدر میں لپٹی ہے، سامنے 18 قیراط سونے کا لیمبورگینی لوگو اور سنہری کنارہ ہے۔ 20W کا ساؤنڈ چھوٹی باڈی کے حساب سے بہت طاقتور اور صاف ہے، باس گہرا اور آواز بھری ہوئی۔ بلوٹوتھ 5.3 سے فون فوراً جڑ جاتا ہے اور کنکشن مستحکم رہتا ہے۔ لگژری گفٹ باکس کے ساتھ آتا ہے، اس لیے کسی خاص کو تحفہ دینے کے لیے بہترین ہے۔ درآمدی لاٹ کی مصنوعہ ہے، ورکنگ گارنٹی اور 3 دن چیک وارنٹی کے ساتھ، پیکنگ ویڈیو بھی بھیجی جاتی ہے۔",
+  "detailed_specs": [
+   [
+    "Brand / Model",
+    "Tonino Lamborghini TL89 Surge"
+   ],
+   [
+    "Power",
+    "20W"
+   ],
+   [
+    "Bluetooth",
+    "5.3"
+   ],
+   [
+    "Body",
+    "Premium nappa leather"
+   ],
+   [
+    "Logo",
+    "18-karat gold-plated"
+   ],
+   [
+    "Box",
+    "Luxury gift box"
+   ],
+   [
+    "Warranty",
+    "3-Day Check Warranty"
+   ]
+  ],
+  "detailed_specs_ur": [
+   [
+    "برانڈ / ماڈل",
+    "Tonino Lamborghini TL89 Surge"
+   ],
+   [
+    "طاقت",
+    "20W"
+   ],
+   [
+    "بلوٹوتھ",
+    "5.3"
+   ],
+   [
+    "باڈی",
+    "پریمیم نیپا لیدر"
+   ],
+   [
+    "لوگو",
+    "18 قیراط سونے کا"
+   ],
+   [
+    "باکس",
+    "لگژری گفٹ باکس"
+   ],
+   [
+    "وارنٹی",
+    "3 دن چیک وارنٹی"
+   ]
+  ],
+  "images": [
+   "assets/55-lamborghini-speaker-web-1.jpg",
+   "assets/55-lamborghini-speaker-1.jpg"
+  ],
+  "image_file": "assets/55-lamborghini-speaker-web-1.jpg"
+ },
+ {
+  "id": 54,
+  "name": "MPOW MX1 True Wireless Earbuds 4 Mics BH480A",
+  "price": 3500,
+  "old_price": 8000,
+  "lot_tag": "Imported Lot",
+  "category": "Electronics",
+  "in_stock": true,
+  "is_sample": false,
+  "specs": [
+   "4 Mics • 35 Hours • Wireless Charging Case • IPX8"
+  ],
+  "tagline": "Saaf Call, Lambi Battery",
+  "tagline_ur": "صاف کال، لمبی بیٹری",
+  "description": "MPOW MX1 true wireless earbuds model BH480A, 4 microphones noise cancellation, kul 35 ghante playtime, wireless charging case aur IPX8 waterproof. Call aur music dono ke liye behtareen.",
+  "description_ur": "MPOW MX1 ٹرو وائرلیس ایئربڈز ماڈل BH480A، 4 مائیکروفون نوائز کینسلیشن، کل 35 گھنٹے پلے ٹائم، وائرلیس چارجنگ کیس اور IPX8 واٹر پروف۔ کال اور میوزک دونوں کے لیے بہترین۔",
+  "highlights": [
+   "4 mics, call mein awaz saaf",
+   "Kul 35 ghante playtime case ke saath",
+   "Wireless + USB-C charging",
+   "IPX8 waterproof, paseena aur barish se mehfooz",
+   "10mm driver, saaf aur gehra sound",
+   "Halke aur aramdeh, der tak pehnein",
+   "3-day check warranty, packing video ke saath"
+  ],
+  "highlights_ur": [
+   "4 مائیک، کال میں آواز صاف",
+   "کل 35 گھنٹے پلے ٹائم کیس کے ساتھ",
+   "وائرلیس + USB-C چارجنگ",
+   "IPX8 واٹر پروف، پسینے اور بارش سے محفوظ",
+   "10mm ڈرائیور، صاف اور گہرا ساؤنڈ",
+   "ہلکے اور آرام دہ، دیر تک پہنیں",
+   "3 دن چیک وارنٹی، پیکنگ ویڈیو کے ساتھ"
+  ],
+  "full_description": "MPOW MX1 un logon ke liye hain jin ki calls zyada hoti hain. Har earbud mein 2, kul 4 microphones hain jo aas paas ka shor kam karke aap ki awaz saaf pohchate hain — bazaar, daftar ya safar, doosri taraf awaz wazeh jati hai. Earbuds ek dafa charge par takreeban 5 ghante chalte hain aur case mila kar kul 35 ghante playtime milta hai. Case wireless charging pad par bhi charge ho jata hai aur USB-C se bhi. 10mm driver ka sound saaf aur bass gehra hai. IPX8 waterproof hone ki wajah se paseena ya halki barish ki fikar nahi. Model BH480A hai, box par saaf likha hai. Imported lot product hai, working guarantee aur 3-day check warranty ke saath, packing video bhi bheji jati hai.",
+  "full_description_ur": "MPOW MX1 ان لوگوں کے لیے ہیں جن کی کالز زیادہ ہوتی ہیں۔ ہر ایئربڈ میں 2، کل 4 مائیکروفون ہیں جو آس پاس کا شور کم کر کے آپ کی آواز صاف پہنچاتے ہیں۔ ایئربڈز ایک دفعہ چارج پر تقریباً 5 گھنٹے چلتے ہیں اور کیس ملا کر کل 35 گھنٹے پلے ٹائم ملتا ہے۔ کیس وائرلیس چارجنگ پیڈ پر بھی چارج ہو جاتا ہے اور USB-C سے بھی۔ 10mm ڈرائیور کا ساؤنڈ صاف اور باس گہرا ہے۔ IPX8 واٹر پروف ہونے کی وجہ سے پسینے یا ہلکی بارش کی فکر نہیں۔ ماڈل BH480A ہے۔ درآمدی لاٹ کی مصنوعہ ہے، ورکنگ گارنٹی اور 3 دن چیک وارنٹی کے ساتھ، پیکنگ ویڈیو بھی بھیجی جاتی ہے۔",
+  "detailed_specs": [
+   [
+    "Brand / Model",
+    "MPOW MX1 (BH480A)"
+   ],
+   [
+    "Microphones",
+    "4 mics noise cancellation"
+   ],
+   [
+    "Playtime",
+    "About 5 hours + case, total 35 hours"
+   ],
+   [
+    "Charging",
+    "Wireless + USB-C"
+   ],
+   [
+    "Driver",
+    "10mm"
+   ],
+   [
+    "Waterproof",
+    "IPX8"
+   ],
+   [
+    "Warranty",
+    "3-Day Check Warranty"
+   ]
+  ],
+  "detailed_specs_ur": [
+   [
+    "برانڈ / ماڈل",
+    "MPOW MX1 (BH480A)"
+   ],
+   [
+    "مائیکروفون",
+    "4 مائیک نوائز کینسلیشن"
+   ],
+   [
+    "پلے ٹائم",
+    "تقریباً 5 گھنٹے + کیس، کل 35 گھنٹے"
+   ],
+   [
+    "چارجنگ",
+    "وائرلیس + USB-C"
+   ],
+   [
+    "ڈرائیور",
+    "10mm"
+   ],
+   [
+    "واٹر پروف",
+    "IPX8"
+   ],
+   [
+    "وارنٹی",
+    "3 دن چیک وارنٹی"
+   ]
+  ],
+  "images": [
+   "assets/54-mpow-mx1-web-1.jpg",
+   "assets/54-mpow-mx1-1.jpg"
+  ],
+  "image_file": "assets/54-mpow-mx1-web-1.jpg"
+ },
+ {
+  "id": 53,
+  "name": "Timber Ridge 6 Person Camping Tunnel Tent",
+  "price": 26500,
+  "old_price": 38000,
+  "lot_tag": "Imported Lot",
+  "category": "Outdoor",
+  "in_stock": true,
+  "is_sample": false,
+  "specs": [
+   "6 Person • Tunnel Tent • Vestibule Porch • Blue"
+  ],
+  "tagline": "Poori Family, Ek Tent",
+  "tagline_ur": "پوری فیملی، ایک ٹینٹ",
+  "description": "Timber Ridge 6 person camping tunnel tent, neelay aur grey rang mein, samne vestibule porch ke saath. Family camping, paharon aur jheel kinare ke liye bara aur aramdeh tent.",
+  "description_ur": "Timber Ridge 6 افراد والا کیمپنگ ٹنل ٹینٹ، نیلے اور سرمئی رنگ میں، سامنے پورچ کے ساتھ۔ فیملی کیمپنگ، پہاڑوں اور جھیل کنارے کے لیے بڑا اور آرام دہ ٹینٹ۔",
+  "highlights": [
+   "6 afraad ki gunjaish",
+   "Tunnel design, hawa ka guzar acha",
+   "Samne vestibule porch, saaman aur baithne ki jagah",
+   "Mesh darwaza, machhar bahar hawa andar",
+   "Family camping ke liye bara size",
+   "Carry karna aasan, bag mein band",
+   "3-day check warranty, packing video ke saath"
+  ],
+  "highlights_ur": [
+   "6 افراد کی گنجائش",
+   "ٹنل ڈیزائن، ہوا کا گزر اچھا",
+   "سامنے پورچ، سامان اور بیٹھنے کی جگہ",
+   "میش دروازہ، مچھر باہر ہوا اندر",
+   "فیملی کیمپنگ کے لیے بڑا سائز",
+   "لے جانا آسان، بیگ میں بند",
+   "3 دن چیک وارنٹی، پیکنگ ویڈیو کے ساتھ"
+  ],
+  "full_description": "Timber Ridge ka ye 6 person tunnel tent poori family ke camping safar ke liye banaya gaya hai. Tunnel design ki wajah se andar jagah khuli milti hai aur hawa ka guzar bhi acha rehta hai, garmi mein ghutan nahi hoti. Samne vestibule porch hai jahan jootay, bag aur camping saaman rakha ja sakta hai, aur barish ya dhoop mein baithne ki chhaon bhi mil jati hai. Mesh wala darwaza machharon ko bahar rakhta hai aur hawa andar aane deta hai. Neela aur grey rang paharon aur janglon mein bohat khubsurat lagta hai, photos bhi shandar aati hain. Tent band karke bag mein rakhna aasan hai, car ki diggi mein aaram se aa jata hai. Imported lot product hai, working guarantee aur 3-day check warranty ke saath, packing video bhi bheji jati hai.",
+  "full_description_ur": "Timber Ridge کا یہ 6 افراد والا ٹنل ٹینٹ پوری فیملی کے کیمپنگ سفر کے لیے بنایا گیا ہے۔ ٹنل ڈیزائن کی وجہ سے اندر جگہ کھلی ملتی ہے اور ہوا کا گزر بھی اچھا رہتا ہے۔ سامنے پورچ ہے جہاں جوتے، بیگ اور کیمپنگ سامان رکھا جا سکتا ہے، اور بارش یا دھوپ میں بیٹھنے کی چھاؤں بھی مل جاتی ہے۔ میش والا دروازہ مچھروں کو باہر رکھتا ہے اور ہوا اندر آنے دیتا ہے۔ نیلا اور سرمئی رنگ پہاڑوں میں بہت خوبصورت لگتا ہے۔ ٹینٹ بند کر کے بیگ میں رکھنا آسان ہے۔ درآمدی لاٹ کی مصنوعہ ہے، ورکنگ گارنٹی اور 3 دن چیک وارنٹی کے ساتھ، پیکنگ ویڈیو بھی بھیجی جاتی ہے۔",
+  "detailed_specs": [
+   [
+    "Brand",
+    "Timber Ridge"
+   ],
+   [
+    "Capacity",
+    "6 person"
+   ],
+   [
+    "Type",
+    "Tunnel tent with vestibule porch"
+   ],
+   [
+    "Colour",
+    "Blue / grey"
+   ],
+   [
+    "Door",
+    "Mesh door"
+   ],
+   [
+    "Use",
+    "Family camping"
+   ],
+   [
+    "Warranty",
+    "3-Day Check Warranty"
+   ]
+  ],
+  "detailed_specs_ur": [
+   [
+    "برانڈ",
+    "Timber Ridge"
+   ],
+   [
+    "گنجائش",
+    "6 افراد"
+   ],
+   [
+    "قسم",
+    "ٹنل ٹینٹ، پورچ کے ساتھ"
+   ],
+   [
+    "رنگ",
+    "نیلا / سرمئی"
+   ],
+   [
+    "دروازہ",
+    "میش دروازہ"
+   ],
+   [
+    "استعمال",
+    "فیملی کیمپنگ"
+   ],
+   [
+    "وارنٹی",
+    "3 دن چیک وارنٹی"
+   ]
+  ],
+  "images": [
+   "assets/53-timber-ridge-tent-web-1.jpg",
+   "assets/53-timber-ridge-tent-1.jpg"
+  ],
+  "image_file": "assets/53-timber-ridge-tent-web-1.jpg"
+ },
+ {
+  "id": 52,
+  "name": "Yctze Soy Milk Maker Automatic High Speed Blender",
+  "price": 9000,
+  "old_price": 14000,
+  "lot_tag": "Imported Lot",
+  "category": "Home",
+  "in_stock": true,
+  "is_sample": false,
+  "specs": [
+   "800ml • Soy Milk / Juice / Soup • US Plug 110V"
+  ],
+  "tagline": "Ghar Par Taza Soy Milk",
+  "tagline_ur": "گھر پر تازہ سویا ملک",
+  "description": "Yctze automatic soy milk maker aur high speed blender, creamy white rang, rose-gold handle. Soy milk, juice, soup aur baby food ghar par banayein. Zaroori note: ye US plug 110V hai, Pakistan 220V par chalane ke liye transformer lazmi chahiye, seedha plug na lagayein.",
+  "description_ur": "Yctze آٹومیٹک سویا ملک میکر اور ہائی اسپیڈ بلینڈر، کریمی سفید رنگ، روز گولڈ ہینڈل۔ سویا ملک، جوس، سوپ اور بیبی فوڈ گھر پر بنائیں۔ ضروری نوٹ: یہ US پلگ 110V ہے، پاکستان 220V پر چلانے کے لیے ٹرانسفارمر لازمی چاہیے، سیدھا پلگ نہ لگائیں۔",
+  "highlights": [
+   "Automatic soy milk, baghair chhane",
+   "Juice, soup aur baby food modes",
+   "Touch panel, aasan istemal",
+   "Measuring cup aur cleaning brush saath",
+   "Khubsurat creamy white design",
+   "Note: 110V US plug, transformer lazmi",
+   "3-day check warranty, packing video ke saath"
+  ],
+  "highlights_ur": [
+   "آٹومیٹک سویا ملک، بغیر چھانے",
+   "جوس، سوپ اور بیبی فوڈ موڈز",
+   "ٹچ پینل، آسان استعمال",
+   "ماپنے والا کپ اور صفائی برش ساتھ",
+   "خوبصورت کریمی سفید ڈیزائن",
+   "نوٹ: 110V US پلگ، ٹرانسفارمر لازمی",
+   "3 دن چیک وارنٹی، پیکنگ ویڈیو کے ساتھ"
+  ],
+  "full_description": "Yctze Soy Milk Maker un logon ke liye hai jo ghar par taza aur saaf soy milk, badam ya oat milk banana chahte hain. Sirf soya bean aur pani daalein, mode chunein, machine khud pees kar garam karke tayyar kar deti hai — chhanne ki mehnat nahi. Isi machine se juice, soup, daliya aur baby food bhi ban jata hai, touch panel par har mode saaf likha hai. Saath measuring cup aur cleaning brush milta hai. Creamy white rang aur rose-gold handle kitchen mein bohat khubsurat lagta hai. Sab se zaroori baat: ye imported US model hai, plug 110V ka hai. Pakistan ki 220V bijli par seedha lagane se machine jal sakti hai, is liye pehle munasib transformer lazmi lagayein. Imported lot product hai, working guarantee aur 3-day check warranty ke saath, packing video bhi bheji jati hai.",
+  "full_description_ur": "Yctze سویا ملک میکر ان لوگوں کے لیے ہے جو گھر پر تازہ اور صاف سویا ملک، بادام یا اوٹ ملک بنانا چاہتے ہیں۔ صرف سویا بین اور پانی ڈالیں، موڈ چنیں، مشین خود پیس کر گرم کر کے تیار کر دیتی ہے — چھاننے کی محنت نہیں۔ اسی مشین سے جوس، سوپ اور بیبی فوڈ بھی بن جاتا ہے۔ ساتھ ماپنے والا کپ اور صفائی برش ملتا ہے۔ سب سے ضروری بات: یہ درآمدی US ماڈل ہے، پلگ 110V کا ہے۔ پاکستان کی 220V بجلی پر سیدھا لگانے سے مشین جل سکتی ہے، اس لیے پہلے مناسب ٹرانسفارمر لازمی لگائیں۔ درآمدی لاٹ کی مصنوعہ ہے، ورکنگ گارنٹی اور 3 دن چیک وارنٹی کے ساتھ، پیکنگ ویڈیو بھی بھیجی جاتی ہے۔",
+  "detailed_specs": [
+   [
+    "Brand",
+    "Yctze"
+   ],
+   [
+    "Capacity",
+    "About 800ml"
+   ],
+   [
+    "Functions",
+    "Soy milk, juice, soup, baby food, clean"
+   ],
+   [
+    "Control",
+    "Touch panel"
+   ],
+   [
+    "Voltage",
+    "110V US plug — transformer required for 220V"
+   ],
+   [
+    "In Box",
+    "Maker, measuring cup, cleaning brush"
+   ],
+   [
+    "Warranty",
+    "3-Day Check Warranty"
+   ]
+  ],
+  "detailed_specs_ur": [
+   [
+    "برانڈ",
+    "Yctze"
+   ],
+   [
+    "گنجائش",
+    "تقریباً 800ml"
+   ],
+   [
+    "کام",
+    "سویا ملک، جوس، سوپ، بیبی فوڈ"
+   ],
+   [
+    "کنٹرول",
+    "ٹچ پینل"
+   ],
+   [
+    "وولٹیج",
+    "110V US پلگ — 220V کے لیے ٹرانسفارمر لازمی"
+   ],
+   [
+    "ڈبے میں",
+    "مشین، ماپنے والا کپ، صفائی برش"
+   ],
+   [
+    "وارنٹی",
+    "3 دن چیک وارنٹی"
+   ]
+  ],
+  "images": [
+   "assets/52-soy-milk-maker-1.jpg"
+  ],
+  "image_file": "assets/52-soy-milk-maker-1.jpg"
+ },
+ {
+  "id": 51,
+  "name": "Adjustable Background Support Stand 6.5x10ft Backdrop Crossbar Kit",
+  "price": 6500,
+  "old_price": 10500,
+  "lot_tag": "Imported Lot",
+  "category": "Electronics",
+  "in_stock": true,
+  "is_sample": false,
+  "specs": [
+   "6.5 x 10 ft • 2 Tripod Stands • 4 Clips • Carry Bag"
+  ],
+  "tagline": "Studio Background, Ghar Par",
+  "tagline_ur": "اسٹوڈیو بیک گراؤنڈ، گھر پر",
+  "description": "Adjustable backdrop support stand 6.5x10ft, 2 tripod stands, crossbar sections, 4 spring clips aur carry bag ke saath. Photo, video, YouTube aur online selling ke liye saaf professional background banayein. Backdrop kapra shamil nahi.",
+  "description_ur": "ایڈجسٹ ایبل بیک ڈراپ اسٹینڈ 6.5x10 فٹ، 2 ٹرائی پوڈ اسٹینڈ، کراس بار، 4 کلپس اور کیری بیگ کے ساتھ۔ فوٹو، ویڈیو اور آن لائن سیلنگ کے لیے صاف پروفیشنل بیک گراؤنڈ بنائیں۔ بیک ڈراپ کپڑا شامل نہیں۔",
+  "highlights": [
+   "6.5 ft ooncha, 10 ft chaura frame",
+   "Height aur width dono adjustable",
+   "2 mazboot tripod stands",
+   "4 spring clips kapra pakarne ke liye",
+   "Carry bag, kahin bhi le jayein",
+   "YouTube, TikTok, product photos ke liye behtareen",
+   "3-day check warranty, packing video ke saath"
+  ],
+  "highlights_ur": [
+   "6.5 فٹ اونچا، 10 فٹ چوڑا فریم",
+   "اونچائی اور چوڑائی دونوں ایڈجسٹ ایبل",
+   "2 مضبوط ٹرائی پوڈ اسٹینڈ",
+   "4 اسپرنگ کلپس کپڑا پکڑنے کے لیے",
+   "کیری بیگ، کہیں بھی لے جائیں",
+   "یوٹیوب، ٹک ٹاک اور پروڈکٹ فوٹوز کے لیے بہترین",
+   "3 دن چیک وارنٹی، پیکنگ ویڈیو کے ساتھ"
+  ],
+  "full_description": "Ye adjustable background support stand aap ke ghar ko chhota sa studio bana deta hai. Frame 6.5 feet ooncha aur 10 feet tak chaura ho jata hai, is liye bara backdrop kapra, green screen ya parda aasani se lag jata hai. Do tripod stands mazbooti se khare rehte hain aur crossbar sections jod kar width apni zaroorat ke mutabiq kam zyada ki ja sakti hai. Saath 4 spring clips hain jo kapray ko kas kar pakarte hain taake background mein silwatein nazar na aayein. Kaam khatm ho to poora kit carry bag mein band karke rakh dein. YouTubers, TikTok creators, online sellers aur photographers ke liye ye roz ka kaam hai. Note: backdrop kapra is kit mein shamil nahi, sirf stand kit hai. Imported lot product hai, working guarantee aur 3-day check warranty ke saath, packing video bhi bheji jati hai.",
+  "full_description_ur": "یہ ایڈجسٹ ایبل بیک گراؤنڈ سپورٹ اسٹینڈ آپ کے گھر کو چھوٹا سا اسٹوڈیو بنا دیتا ہے۔ فریم 6.5 فٹ اونچا اور 10 فٹ تک چوڑا ہو جاتا ہے، اس لیے بڑا بیک ڈراپ کپڑا یا گرین اسکرین آسانی سے لگ جاتی ہے۔ دو ٹرائی پوڈ اسٹینڈ مضبوطی سے کھڑے رہتے ہیں اور کراس بار جوڑ کر چوڑائی ضرورت کے مطابق کم زیادہ کی جا سکتی ہے۔ ساتھ 4 اسپرنگ کلپس کپڑے کو کس کر پکڑتے ہیں تاکہ سلوٹیں نظر نہ آئیں۔ کام ختم ہو تو پورا کٹ کیری بیگ میں بند کر کے رکھ دیں۔ نوٹ: بیک ڈراپ کپڑا شامل نہیں، صرف اسٹینڈ کٹ ہے۔ درآمدی لاٹ کی مصنوعہ ہے، ورکنگ گارنٹی اور 3 دن چیک وارنٹی کے ساتھ، پیکنگ ویڈیو بھی بھیجی جاتی ہے۔",
+  "detailed_specs": [
+   [
+    "Size",
+    "6.5 x 10 ft (198 x 300 cm)"
+   ],
+   [
+    "Stands",
+    "2 tripod stands"
+   ],
+   [
+    "Crossbar",
+    "Adjustable sections"
+   ],
+   [
+    "Clips",
+    "4 spring clips"
+   ],
+   [
+    "Bag",
+    "Carry bag included"
+   ],
+   [
+    "Note",
+    "Backdrop fabric not included"
+   ],
+   [
+    "Warranty",
+    "3-Day Check Warranty"
+   ]
+  ],
+  "detailed_specs_ur": [
+   [
+    "سائز",
+    "6.5 x 10 فٹ"
+   ],
+   [
+    "اسٹینڈ",
+    "2 ٹرائی پوڈ"
+   ],
+   [
+    "کراس بار",
+    "ایڈجسٹ ایبل"
+   ],
+   [
+    "کلپس",
+    "4 اسپرنگ کلپس"
+   ],
+   [
+    "بیگ",
+    "کیری بیگ شامل"
+   ],
+   [
+    "نوٹ",
+    "بیک ڈراپ کپڑا شامل نہیں"
+   ],
+   [
+    "وارنٹی",
+    "3 دن چیک وارنٹی"
+   ]
+  ],
+  "images": [
+   "assets/51-backdrop-stand-1.jpg"
+  ],
+  "image_file": "assets/51-backdrop-stand-1.jpg"
+ },
+ {
   "id": 50,
   "name": "NSG F8 Water Heating Rod 2000W",
   "price": 800,
