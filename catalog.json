@@ -1,5 +1,98 @@
 [
  {
+  "id": 50,
+  "name": "NSG F8 Water Heating Rod 2000W",
+  "price": 800,
+  "old_price": 1400,
+  "lot_tag": "Imported Lot",
+  "category": "Home",
+  "in_stock": true,
+  "is_sample": false,
+  "specs": [
+   "2000W • 220V • Shockproof Handle"
+  ],
+  "tagline": "Sardi Mein Garam Pani Foran",
+  "tagline_ur": "سردی میں گرم پانی فوراً",
+  "description": "NSG F8 water heating rod 2000W 220V, stainless steel coil aur shockproof handle ke saath. Balti ka pani jaldi garam karein, sardi ke mausam ke liye behtareen.",
+  "description_ur": "NSG F8 واٹر ہیٹنگ راڈ 2000W 220V، اسٹین لیس اسٹیل کوائل اور شاک پروف ہینڈل کے ساتھ۔ بالٹی کا پانی جلدی گرم کریں، سردی کے موسم کے لیے بہترین۔",
+  "highlights": [
+   "2000W taqat, pani jaldi garam",
+   "Stainless steel coil, zang se mehfooz",
+   "Shockproof handle, mehfooz pakar",
+   "220V, aam ghar ke plug par chale",
+   "Nahane, dhone aur bartan ke garam pani ke liye",
+   "3-day check warranty, packing video ke saath"
+  ],
+  "highlights_ur": [
+   "2000W طاقت، پانی جلدی گرم",
+   "اسٹین لیس اسٹیل کوائل، زنگ سے محفوظ",
+   "شاک پروف ہینڈل، محفوظ پکڑ",
+   "220V، عام گھر کے پلگ پر چلے",
+   "نہانے، دھونے اور برتن کے گرم پانی کے لیے",
+   "3 دن چیک وارنٹی، پیکنگ ویڈیو کے ساتھ"
+  ],
+  "full_description": "NSG F8 Water Heating Rod sardi mein garam pani ka sab se aasan hal hai. 2000W ki taqat se balti bhar pani kuch hi minutes mein garam ho jata hai — nahane, kapray dhone ya bartan saaf karne ke liye geyser ka intezar khatm. Stainless steel coil zang nahi pakarti aur lambe arsay tak chalti hai, jabke shockproof handle pakarne mein mehfooz hai. 220V par chalta hai, yani aam ghar ke plug mein lag jata hai. Mehfooz istemal ke liye hamesha rod ko pehle pani mein poora duboyein, phir plug lagayein, aur garam pani se nikalne se pehle plug band kar dein. Ye F9 model se alag, halka aur sasta model hai — roz ke istemal ke liye behtareen. Imported lot product hai, working guarantee aur 3-day check warranty ke saath, packing video bhi bheji jati hai.",
+  "full_description_ur": "NSG F8 واٹر ہیٹنگ راڈ سردی میں گرم پانی کا سب سے آسان حل ہے۔ 2000W کی طاقت سے بالٹی بھر پانی کچھ ہی منٹوں میں گرم ہو جاتا ہے — نہانے، کپڑے دھونے یا برتن صاف کرنے کے لیے گیزر کا انتظار ختم۔ اسٹین لیس اسٹیل کوائل زنگ نہیں پکڑتی اور لمبے عرصے تک چلتی ہے، جبکہ شاک پروف ہینڈل پکڑنے میں محفوظ ہے۔ 220V پر چلتا ہے، یعنی عام گھر کے پلگ میں لگ جاتا ہے۔ محفوظ استعمال کے لیے ہمیشہ راڈ کو پہلے پانی میں پورا ڈبوئیں، پھر پلگ لگائیں، اور گرم پانی سے نکالنے سے پہلے پلگ بند کر دیں۔ یہ F9 ماڈل سے الگ، ہلکا اور سستا ماڈل ہے — روز کے استعمال کے لیے بہترین۔ درآمدی لاٹ کی مصنوعہ ہے، ورکنگ گارنٹی اور 3 دن چیک وارنٹی کے ساتھ، پیکنگ ویڈیو بھی بھیجی جاتی ہے۔",
+  "detailed_specs": [
+   [
+    "Model",
+    "NSG F8"
+   ],
+   [
+    "Power",
+    "2000W, 220V"
+   ],
+   [
+    "Coil",
+    "Stainless steel"
+   ],
+   [
+    "Handle",
+    "Shockproof"
+   ],
+   [
+    "Use",
+    "Immersion water heating"
+   ],
+   [
+    "Warranty",
+    "3-Day Check Warranty"
+   ]
+  ],
+  "detailed_specs_ur": [
+   [
+    "ماڈل",
+    "NSG F8"
+   ],
+   [
+    "طاقت",
+    "2000W، 220V"
+   ],
+   [
+    "کوائل",
+    "اسٹین لیس اسٹیل"
+   ],
+   [
+    "ہینڈل",
+    "شاک پروف"
+   ],
+   [
+    "استعمال",
+    "پانی گرم کرنا"
+   ],
+   [
+    "وارنٹی",
+    "3 دن چیک وارنٹی"
+   ]
+  ],
+  "images": [
+   "assets/50-nsg-f8-heating-rod-web-1.jpg",
+   "assets/50-nsg-f8-heating-rod-web-2.jpg",
+   "assets/50-nsg-f8-heating-rod-web-3.jpg"
+  ],
+  "image_file": "assets/50-nsg-f8-heating-rod-web-1.jpg"
+ },
+ {
   "id": 49,
   "name": "Romoss 22.5W 20000mAh Power Bank Built-in Cables",
   "price": 4800,
