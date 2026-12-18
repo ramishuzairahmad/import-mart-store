@@ -16,22 +16,22 @@
      Colors / radii / shadows live here; change once, applies everywhere.
      ============================================================ */
   :root{
-    --bg:#f8f6ff; --surface:#ffffff; --text:#16122b; --muted:#6f6a85;
-    --line:#eae6f7; --line2:#f1edfb;
-    --navy:#172554; --gold:#d4a017; --gold-2:#f5c542;
-    --green:#0a9d4d; --green-dark:#0b5c33; --wa:#20bd5d;
-    --pink:#ec2c8c; --purple:#7c3aed; --orange:#ff7a18; --red:#f43f5e;
-    --grad-sale:linear-gradient(115deg,#4c1d95,#7c3aed 30%,#ec2c8c 62%,#ff7a18);
-    --grad-badge:linear-gradient(120deg,#f43f5e,#ff7a18);
-    --grad-btn:linear-gradient(120deg,#7c3aed,#ec2c8c);
+    --bg:#fdf6ec; --surface:#ffffff; --text:#1b1035; --muted:#6d6486;
+    --line:#f0e2cf; --line2:#faf0dd;
+    --navy:#1e1b4b; --gold:#c98a04; --gold-2:#ffc93c;
+    --green:#059669; --green-dark:#065f46; --wa:#20bd5d;
+    --pink:#e11d78; --purple:#6d28d9; --orange:#f97316; --red:#e11d48;
+    --grad-sale:linear-gradient(115deg,#312e81,#6d28d9 28%,#e11d78 58%,#f97316 84%,#ffc93c);
+    --grad-badge:linear-gradient(120deg,#e11d48,#f97316 70%,#ffc93c);
+    --grad-btn:linear-gradient(120deg,#6d28d9,#e11d78 65%,#f97316);
     --radius:18px; --radius-sm:12px;
-    --shadow:0 14px 34px rgba(76,29,149,.14);
-    --shadow-lg:0 22px 48px rgba(76,29,149,.22);
+    --shadow:0 14px 34px rgba(109,40,217,.16);
+    --shadow-lg:0 22px 48px rgba(225,29,120,.24);
     --header-h:56px;
   }
   *{box-sizing:border-box}
   html{scroll-behavior:smooth;scrollbar-gutter:stable;scroll-padding-top:calc(var(--header-h) + 58px)}
-  body{margin:0;background:var(--bg);color:var(--text);font-family:'Inter',system-ui,sans-serif;font-size:15.5px;line-height:1.55;overflow-x:hidden}
+  body{margin:0;background:linear-gradient(180deg,#fdf6ec 0%,#fdf2f8 34%,#f5f3ff 68%,#fdf6ec 100%);color:var(--text);font-family:'Inter',system-ui,sans-serif;font-size:15.5px;line-height:1.55;overflow-x:hidden}
   html[dir="rtl"] body{font-family:'Noto Naskh Arabic','Inter',system-ui,sans-serif}
   a{color:inherit;text-decoration:none}
   button{font:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
@@ -79,7 +79,7 @@
 
   /* ---------- takeaway strip: animated, tap expands description ---------- */
   .take-wrap{margin-top:9px}
-  .take-strip{position:relative;display:flex;align-items:center;gap:9px;width:100%;min-height:46px;padding:9px 14px;border:0;border-radius:14px;overflow:hidden;color:#fff;text-align:start;font-weight:800;font-size:13.5px;line-height:1.35;background:linear-gradient(100deg,#b45309,#ff7a18 35%,#ec2c8c 70%,#7c3aed);background-size:220% 100%;animation:gradSlide 6s linear infinite;box-shadow:0 10px 24px rgba(236,44,140,.35);-webkit-tap-highlight-color:transparent}
+  .take-strip{position:relative;display:flex;align-items:center;gap:9px;width:100%;min-height:46px;padding:9px 14px;border:0;border-radius:14px;overflow:hidden;color:#fff;text-align:start;font-weight:800;font-size:13.5px;line-height:1.35;background:linear-gradient(100deg,#b45309,#f97316 32%,#e11d78 66%,#6d28d9);background-size:220% 100%;animation:gradSlide 6s linear infinite;box-shadow:0 10px 24px rgba(236,44,140,.35);-webkit-tap-highlight-color:transparent}
   .take-strip::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:45%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.4),transparent);transform:skewX(-18deg);animation:waShine 3.6s ease-in-out infinite;pointer-events:none}
   .take-strip:active{filter:brightness(.94)}
   .take-strip .take-ic{flex:0 0 22px;width:22px;height:22px;animation:takeBounce 1.8s ease-in-out infinite}
