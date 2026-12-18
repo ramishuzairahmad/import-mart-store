@@ -1,5 +1,400 @@
 [
  {
+  "id": 64,
+  "name": "Scalp Oil Applicator Comb",
+  "price": 600,
+  "old_price": 1200,
+  "lot_tag": "Imported Lot",
+  "category": "Beauty",
+  "in_stock": true,
+  "is_sample": false,
+  "specs": [
+   "Transparent refillable reservoir • Metal-tip teeth • Dropper ke saath"
+  ],
+  "tagline": "Tel Seedha Jaron Tak",
+  "tagline_ur": "تیل سیدھا جڑوں تک",
+  "description": "Shafaaf oil applicator kanghi — andar tel bhar kar kanghi ke daanton se seedha sar ki jild par tel lagayein, baghair giraye aur baghair haathon ko tel lagaye. Ye tel lagane wali kanghi hai, koi machine nahi.",
+  "description_ur": "شفاف آئل ایپلیکیٹر کنگھی — اندر تیل بھر کر کنگھی کے دانتوں سے سیدھا سر کی جلد پر تیل لگائیں، بغیر گرائے اور بغیر ہاتھوں کو تیل لگائے۔ یہ تیل لگانے والی کنگھی ہے، کوئی مشین نہیں۔",
+  "highlights": [
+   "Shafaaf body, tel ki miqdar nazar aati hai",
+   "Metal-tip daant tel seedha jaron tak pohanchate hain",
+   "Dropper se bharna aasan",
+   "Tel/serum dono ke liye",
+   "Haath gande kiye baghair oiling",
+   "3-day check warranty, packing video ke saath"
+  ],
+  "highlights_ur": [
+   "شفاف باڈی، تیل کی مقدار نظر آتی ہے",
+   "میٹل ٹپ دانت تیل سیدھا جڑوں تک پہنچاتے ہیں",
+   "ڈراپر سے بھرنا آسان",
+   "تیل/سیرم دونوں کے لیے",
+   "ہاتھ گندے کیے بغیر آئلنگ",
+   "3 دن چیک وارنٹی، پیکنگ ویڈیو کے ساتھ"
+  ],
+  "full_description": "Ye kanghi aam kanghi se mukhtalif hai: is ke andar chhota sa khana (reservoir) hai jis mein aap apna hair oil ya serum dropper se bharte hain. Phir kanghi pherne se tel daanton ke metal siron se seedha sar ki jild par lagta hai — na tel girta hai, na haath gande hote hain, aur har jagah barabar lagta hai. Note: tel shamil nahi, apna tel istemal karein. Istemal ke baad dho lein taake daant band na hon.",
+  "full_description_ur": "یہ کنگھی عام کنگھی سے مختلف ہے: اس کے اندر چھوٹا سا خانہ ہے جس میں آپ اپنا ہیئر آئل یا سیرم ڈراپر سے بھرتے ہیں۔ پھر کنگھی پھیرنے سے تیل دانتوں کے میٹل سروں سے سیدھا سر کی جلد پر لگتا ہے — نہ تیل گرتا ہے، نہ ہاتھ گندے ہوتے ہیں۔ نوٹ: تیل شامل نہیں، اپنا تیل استعمال کریں۔",
+  "detailed_specs": [
+   "Type: Scalp oil applicator comb",
+   "Body: Transparent refillable",
+   "Teeth: Metal-tip applicator teeth",
+   "Saath: Dropper",
+   "Tel shamil nahi"
+  ],
+  "detailed_specs_ur": [
+   "قسم: اسکیلپ آئل ایپلیکیٹر کنگھی",
+   "باڈی: شفاف، دوبارہ بھرنے والی",
+   "دانت: میٹل ٹپ ایپلیکیٹر",
+   "ساتھ: ڈراپر",
+   "تیل شامل نہیں"
+  ],
+  "images": [
+   "assets/64-oil-applicator-comb-web-1.jpg"
+  ],
+  "image_file": "assets/64-oil-applicator-comb-web-1.jpg"
+ },
+ {
+  "id": 63,
+  "name": "Soothing Massage Gel Jar",
+  "price": 850,
+  "old_price": 1400,
+  "lot_tag": "Imported Lot",
+  "category": "Beauty",
+  "in_stock": true,
+  "is_sample": false,
+  "specs": [
+   "Massage gel jar • Sirf bahari istemal ke liye"
+  ],
+  "tagline": "Naram Massage, Pur-Sukoon Ehsaas",
+  "tagline_ur": "نرم مساج، پرسکون احساس",
+  "description": "Massage gel ka jar — thodi si gel le kar jism par naram haathon se massage karein. Sirf bahari istemal ke liye hai.",
+  "description_ur": "مساج جیل کا جار — تھوڑی سی جیل لے کر جسم پر نرم ہاتھوں سے مساج کریں۔ صرف بیرونی استعمال کے لیے ہے۔",
+  "highlights": [
+   "Gel form, lagana aur phailana aasan",
+   "Jar pack, ghar par rakhne ke liye munasib",
+   "Sirf bahari istemal ke liye",
+   "Aankhon aur zakhmi jild se bachayein",
+   "3-day check warranty, packing video ke saath"
+  ],
+  "highlights_ur": [
+   "جیل فارم، لگانا اور پھیلانا آسان",
+   "جار پیک، گھر پر رکھنے کے لیے مناسب",
+   "صرف بیرونی استعمال کے لیے",
+   "آنکھوں اور زخمی جلد سے بچائیں",
+   "3 دن چیک وارنٹی، پیکنگ ویڈیو کے ساتھ"
+  ],
+  "full_description": "Ye ek massage gel hai jo jar mein aati hai. Thodi si gel unglion par le kar matlooba jagah par naram, gol harkat mein massage karein jab tak jild mein jazb na ho jaye. Ye sirf bahari istemal ke liye hai — aankhon, munh aur zakhmi jild par na lagayein. Agar jalan ya kharish ho to istemal rok dein. Ye koi dawa nahi hai.",
+  "full_description_ur": "یہ ایک مساج جیل ہے جو جار میں آتی ہے۔ تھوڑی سی جیل انگلیوں پر لے کر مطلوبہ جگہ پر نرم، گول حرکت میں مساج کریں۔ یہ صرف بیرونی استعمال کے لیے ہے — آنکھوں، منہ اور زخمی جلد پر نہ لگائیں۔ اگر جلن یا خارش ہو تو استعمال روک دیں۔ یہ کوئی دوا نہیں ہے۔",
+  "detailed_specs": [
+   "Type: Soothing massage gel",
+   "Pack: Jar",
+   "Istemal: Sirf bahari (external use only)"
+  ],
+  "detailed_specs_ur": [
+   "قسم: سوتھنگ مساج جیل",
+   "پیک: جار",
+   "استعمال: صرف بیرونی"
+  ],
+  "images": [
+   "assets/63-massage-gel-1.jpg"
+  ],
+  "image_file": "assets/63-massage-gel-1.jpg"
+ },
+ {
+  "id": 62,
+  "name": "Winter Beanie Cap + Neck Warmer Set Fleece",
+  "price": 600,
+  "old_price": 1200,
+  "lot_tag": "Imported Lot",
+  "category": "Fashion",
+  "in_stock": true,
+  "is_sample": false,
+  "specs": [
+   "2-piece set • Knit cap + neck warmer • Fleece lining"
+  ],
+  "tagline": "Sardi Mein Garam Set",
+  "tagline_ur": "سردی میں گرم سیٹ",
+  "description": "Sardiyon ka 2-piece set: buni hui beanie cap aur saath neck warmer, andar naram fleece lining. Sar, kaan aur gardan teeno garam rahen — bike, subah ki sair aur safar ke liye behtareen.",
+  "description_ur": "سردیوں کا 2 پیس سیٹ: بنی ہوئی بینی کیپ اور ساتھ نیک وارمر، اندر نرم فلیس لائننگ۔ سر، کان اور گردن تینوں گرم رہیں — بائیک، صبح کی سیر اور سفر کے لیے بہترین۔",
+  "highlights": [
+   "Cap + neck warmer, mukammal set",
+   "Andar naram fleece lining",
+   "Stretchable knit, aksar size par fit",
+   "Mard aur khawateen dono ke liye",
+   "Bike aur safar ke liye munasib",
+   "3-day check warranty, packing video ke saath"
+  ],
+  "highlights_ur": [
+   "کیپ + نیک وارمر، مکمل سیٹ",
+   "اندر نرم فلیس لائننگ",
+   "اسٹریچ ایبل نٹ، اکثر سائز پر فٹ",
+   "مرد اور خواتین دونوں کے لیے",
+   "بائیک اور سفر کے لیے مناسب",
+   "3 دن چیک وارنٹی، پیکنگ ویڈیو کے ساتھ"
+  ],
+  "full_description": "Sardi mein sab se zyada thand sar, kaanon aur gardan se lagti hai — ye set teeno ko dhankta hai. Beanie cap ki buni hui bahari teh hawa rokti hai aur andar ki fleece lining garam rakhti hai. Neck warmer gardan ke gird lapait kar munh tak bhi khaincha ja sakta hai. Rang order par confirm kar lein.",
+  "full_description_ur": "سردی میں سب سے زیادہ ٹھنڈ سر، کانوں اور گردن سے لگتی ہے — یہ سیٹ تینوں کو ڈھانکتا ہے۔ بینی کیپ کی بنی ہوئی بیرونی تہہ ہوا روکتی ہے اور اندر کی فلیس لائننگ گرم رکھتی ہے۔ نیک وارمر گردن کے گرد لپیٹ کر منہ تک بھی کھینچا جا سکتا ہے۔ رنگ آرڈر پر کنفرم کر لیں۔",
+  "detailed_specs": [
+   "Set: 1 beanie cap + 1 neck warmer",
+   "Material: Knit with fleece lining",
+   "Fit: Stretchable, unisex"
+  ],
+  "detailed_specs_ur": [
+   "سیٹ: 1 بینی کیپ + 1 نیک وارمر",
+   "مٹیریل: نٹ فلیس لائننگ کے ساتھ",
+   "فٹ: اسٹریچ ایبل، یونیسیکس"
+  ],
+  "images": [
+   "assets/62-beanie-neck-warmer-web-1.jpg"
+  ],
+  "image_file": "assets/62-beanie-neck-warmer-web-1.jpg"
+ },
+ {
+  "id": 61,
+  "name": "Sank Magic Practice Copybook Set 4 Books",
+  "price": 850,
+  "old_price": 1400,
+  "lot_tag": "Imported Lot",
+  "category": "Kids",
+  "in_stock": true,
+  "is_sample": false,
+  "specs": [
+   "4 books: Alphabet, Number, Math, Drawing • Ages 3+"
+  ],
+  "tagline": "Likhna Seekho, Baar Baar",
+  "tagline_ur": "لکھنا سیکھو، بار بار",
+  "description": "Bachon ke liye Sank Magic practice copybook set — 4 kitabein (Alphabet, Number, Math, Drawing). Ubhre hue huroof par pen pherne se likhna aasan, aur siyahi kuch waqt baad khud mit jati hai taake wohi page baar baar istemal ho.",
+  "description_ur": "بچوں کے لیے Sank Magic پریکٹس کاپی بک سیٹ — 4 کتابیں (Alphabet، Number، Math، Drawing)۔ ابھرے ہوئے حروف پر پین پھیرنے سے لکھنا آسان، اور سیاہی کچھ وقت بعد خود مٹ جاتی ہے تاکہ وہی صفحہ بار بار استعمال ہو۔",
+  "highlights": [
+   "4 kitabein: Alphabet, Number, Math, Drawing",
+   "Ubhre hue (grooved) huroof, pen sahi raste par chalta hai",
+   "Siyahi khud mit jati hai, page dobara istemal",
+   "3 saal se baray bachon ke liye",
+   "Ghar par mashq ke liye behtareen",
+   "3-day check warranty, packing video ke saath"
+  ],
+  "highlights_ur": [
+   "4 کتابیں: Alphabet، Number، Math، Drawing",
+   "ابھرے ہوئے حروف، پین صحیح راستے پر چلتا ہے",
+   "سیاہی خود مٹ جاتی ہے، صفحہ دوبارہ استعمال",
+   "3 سال سے بڑے بچوں کے لیے",
+   "گھر پر مشق کے لیے بہترین",
+   "3 دن چیک وارنٹی، پیکنگ ویڈیو کے ساتھ"
+  ],
+  "full_description": "Sank Magic set bachon ki likhai ki mashq ke liye hai. Har page par huroof aur adad ubhre hue (grooved) bane hain, is liye pen khud sahi raste par chalta hai aur bacha sahi shakl seekhta hai. Magic pen ki siyahi kuch waqt baad khud ghayab ho jati hai, to wohi page agle din phir mashq ke liye tayyar. Set mein aam tor par magic pen aur refills bhi hote hain — order par confirm kar lein ke pack mein kya kya shamil hai.",
+  "full_description_ur": "Sank Magic سیٹ بچوں کی لکھائی کی مشق کے لیے ہے۔ ہر صفحے پر حروف اور اعداد ابھرے ہوئے بنے ہیں، اس لیے پین خود صحیح راستے پر چلتا ہے اور بچہ صحیح شکل سیکھتا ہے۔ میجک پین کی سیاہی کچھ وقت بعد خود غائب ہو جاتی ہے، تو وہی صفحہ اگلے دن پھر مشق کے لیے تیار۔ سیٹ میں عام طور پر میجک پین اور ریفلز بھی ہوتے ہیں — آرڈر پر کنفرم کر لیں۔",
+  "detailed_specs": [
+   "Books: 4 (Alphabet, Number, Math, Drawing)",
+   "Age: 3+ saal",
+   "Pages: Grooved, reusable"
+  ],
+  "detailed_specs_ur": [
+   "کتابیں: 4 (Alphabet، Number، Math، Drawing)",
+   "عمر: 3+ سال",
+   "صفحات: ابھرے ہوئے، دوبارہ استعمال کے قابل"
+  ],
+  "images": [
+   "assets/61-sank-magic-copybook-web-1.jpg"
+  ],
+  "image_file": "assets/61-sank-magic-copybook-web-1.jpg"
+ },
+ {
+  "id": 60,
+  "name": "Kitchen Tap Water Filter Shower Extender",
+  "price": 250,
+  "old_price": 600,
+  "lot_tag": "Imported Lot",
+  "category": "Home",
+  "in_stock": true,
+  "is_sample": false,
+  "specs": [
+   "Turquoise/white • Flexible shower head • Tap par lagta hai"
+  ],
+  "tagline": "Nal Bane Shower",
+  "tagline_ur": "نل بنے شاور",
+  "description": "Kitchen ke nal par lagne wala flexible shower extender — pani shower ki tarah phail kar aata hai, bartan dhona aur sabzi dhona aasan, chheentein bhi kam. Turquoise aur safed rang.",
+  "description_ur": "کچن کے نل پر لگنے والا فلیکسیبل شاور ایکسٹینڈر — پانی شاور کی طرح پھیل کر آتا ہے، برتن دھونا اور سبزی دھونا آسان، چھینٹے بھی کم۔ فیروزی اور سفید رنگ۔",
+  "highlights": [
+   "Flexible gardan, jidhar chahen mor dein",
+   "Shower jaisa phaila hua pani",
+   "Chheentein kam, sink saaf",
+   "Aam kitchen nal par lag jata hai",
+   "Note: ye peene ke pani ka filter nahi hai",
+   "3-day check warranty, packing video ke saath"
+  ],
+  "highlights_ur": [
+   "فلیکسیبل گردن، جدھر چاہیں موڑ دیں",
+   "شاور جیسا پھیلا ہوا پانی",
+   "چھینٹے کم، سنک صاف",
+   "عام کچن نل پر لگ جاتا ہے",
+   "نوٹ: یہ پینے کے پانی کا فلٹر نہیں ہے",
+   "3 دن چیک وارنٹی، پیکنگ ویڈیو کے ساتھ"
+  ],
+  "full_description": "Ye chhota sa extender kitchen ke nal ke munh par kas kar lag jata hai. Is ki flexible gardan ko aap sink ke kisi bhi kone ki taraf mor sakte hain, aur pani ek dhaar ki bajaye shower ki tarah phail kar aata hai — bartan, sabzi aur phal dhone mein aasani hoti hai aur chheentein bhi kam parte hain. Saaf note: ye peene ke pani ko saaf karne wala filter nahi hai, sirf pani ka rukh aur phailao badalta hai.",
+  "full_description_ur": "یہ چھوٹا سا ایکسٹینڈر کچن کے نل کے منہ پر کس کر لگ جاتا ہے۔ اس کی فلیکسیبل گردن کو آپ سنک کے کسی بھی کونے کی طرف موڑ سکتے ہیں، اور پانی ایک دھار کی بجائے شاور کی طرح پھیل کر آتا ہے — برتن، سبزی اور پھل دھونے میں آسانی ہوتی ہے۔ صاف نوٹ: یہ پینے کے پانی کو صاف کرنے والا فلٹر نہیں ہے۔",
+  "detailed_specs": [
+   "Rang: Turquoise/white",
+   "Type: Flexible tap shower extender",
+   "Fit: Aam kitchen tap"
+  ],
+  "detailed_specs_ur": [
+   "رنگ: فیروزی/سفید",
+   "قسم: فلیکسیبل ٹیپ شاور ایکسٹینڈر",
+   "فٹ: عام کچن ٹیپ"
+  ],
+  "images": [
+   "assets/60-tap-filter-shower-web-1.jpg"
+  ],
+  "image_file": "assets/60-tap-filter-shower-web-1.jpg"
+ },
+ {
+  "id": 59,
+  "name": "Electric Arc BBQ Lighter USB Type-C Rechargeable",
+  "price": 400,
+  "old_price": 900,
+  "lot_tag": "Imported Lot",
+  "category": "Home",
+  "in_stock": true,
+  "is_sample": false,
+  "specs": [
+   "Flexible long neck • Metal body • USB Type-C charging"
+  ],
+  "tagline": "Baghair Aag, Foran Jalaye",
+  "tagline_ur": "بغیر آگ، فوراً جلائے",
+  "description": "Electric arc BBQ lighter — gas ya machis ke baghair, button dabate hi electric arc se chulha, BBQ aur mombatti jalayein. Lambi flexible gardan, metal body, USB Type-C se charge hota hai.",
+  "description_ur": "الیکٹرک آرک BBQ لائٹر — گیس یا ماچس کے بغیر، بٹن دباتے ہی الیکٹرک آرک سے چولہا، BBQ اور موم بتی جلائیں۔ لمبی فلیکسیبل گردن، میٹل باڈی، USB Type-C سے چارج ہوتا ہے۔",
+  "highlights": [
+   "Flameless electric arc, hawa mein bhi chalta hai",
+   "Lambi flexible gardan, haath aag se door",
+   "USB Type-C rechargeable, cable saath",
+   "Metal body, mazboot",
+   "Chulha, BBQ, mombatti sab ke liye",
+   "3-day check warranty, packing video ke saath"
+  ],
+  "highlights_ur": [
+   "فلیم لیس الیکٹرک آرک، ہوا میں بھی چلتا ہے",
+   "لمبی فلیکسیبل گردن، ہاتھ آگ سے دور",
+   "USB Type-C ریچارج ایبل، کیبل ساتھ",
+   "میٹل باڈی، مضبوط",
+   "چولہا، BBQ، موم بتی سب کے لیے",
+   "3 دن چیک وارنٹی، پیکنگ ویڈیو کے ساتھ"
+  ],
+  "full_description": "Ye lighter gas se nahi, bijli ke arc se jalata hai — is liye na gas khatam honay ki fikar, na hawa se bujhne ka dar. Lambi flexible gardan ko mor kar gehre chulhe ya BBQ ke andar tak pohanchayein, haath aag se door rehta hai. Battery khatam ho to USB Type-C cable se charge kar lein, bilkul mobile ki tarah. Rang order par confirm kar lein.",
+  "full_description_ur": "یہ لائٹر گیس سے نہیں، بجلی کے آرک سے جلاتا ہے — اس لیے نہ گیس ختم ہونے کی فکر، نہ ہوا سے بجھنے کا ڈر۔ لمبی فلیکسیبل گردن کو موڑ کر گہرے چولہے یا BBQ کے اندر تک پہنچائیں، ہاتھ آگ سے دور رہتا ہے۔ بیٹری ختم ہو تو USB Type-C کیبل سے چارج کر لیں۔ رنگ آرڈر پر کنفرم کر لیں۔",
+  "detailed_specs": [
+   "Type: Electric arc lighter",
+   "Charging: USB Type-C",
+   "Neck: Flexible long",
+   "Body: Metal"
+  ],
+  "detailed_specs_ur": [
+   "قسم: الیکٹرک آرک لائٹر",
+   "چارجنگ: USB Type-C",
+   "گردن: فلیکسیبل لمبی",
+   "باڈی: میٹل"
+  ],
+  "images": [
+   "assets/59-arc-bbq-lighter-web-1.jpg"
+  ],
+  "image_file": "assets/59-arc-bbq-lighter-web-1.jpg"
+ },
+ {
+  "id": 58,
+  "name": "High Pressure Water Spray Nozzle Black/Gold Metal",
+  "price": 500,
+  "old_price": 1200,
+  "lot_tag": "Imported Lot",
+  "category": "Home",
+  "in_stock": true,
+  "is_sample": false,
+  "specs": [
+   "GAOYASHUIQIANG • Metal body • Car wash/garden hose"
+  ],
+  "tagline": "Zor Dar Pani Ki Dhaar",
+  "tagline_ur": "زور دار پانی کی دھار",
+  "description": "GAOYASHUIQIANG high pressure water spray nozzle, kala aur sunehra metal body. Aam hose pipe par lagayein aur gaari, bike, farsh aur bagh ki safai zor dar dhaar se karein. Nozzle ghumane se dhaar bareek ya phaili hui ho jati hai.",
+  "description_ur": "GAOYASHUIQIANG ہائی پریشر واٹر اسپرے نوزل، کالا اور سنہرا میٹل باڈی۔ عام ہوز پائپ پر لگائیں اور گاڑی، بائیک، فرش اور باغ کی صفائی زور دار دھار سے کریں۔ نوزل گھمانے سے دھار باریک یا پھیلی ہوئی ہو جاتی ہے۔",
+  "highlights": [
+   "Metal body, mazboot aur dairpa",
+   "Adjustable dhaar: bareek jet se phaila spray",
+   "Gaari, bike, farsh, bagh sab ke liye",
+   "Aam hose pipe par lag jata hai",
+   "Note: pressure pani ke apne zor par hai, nozzle dhaar ko markaz karta hai",
+   "3-day check warranty, packing video ke saath"
+  ],
+  "highlights_ur": [
+   "میٹل باڈی، مضبوط اور دیرپا",
+   "ایڈجسٹ ایبل دھار: باریک جیٹ سے پھیلا اسپرے",
+   "گاڑی، بائیک، فرش، باغ سب کے لیے",
+   "عام ہوز پائپ پر لگ جاتا ہے",
+   "نوٹ: پریشر پانی کے اپنے زور پر ہے، نوزل دھار کو مرکوز کرتا ہے",
+   "3 دن چیک وارنٹی، پیکنگ ویڈیو کے ساتھ"
+  ],
+  "full_description": "Ye nozzle aap ke aam hose pipe ke siray par lagta hai aur pani ko ek zor dar, markaz dhaar mein badal deta hai. Nozzle ko ghumayein to dhaar kabhi bareek jet ban jati hai (mitti utarne ke liye) aur kabhi phaila hua spray (podon ko pani dene ke liye). Kala metal body aur sunehre hisse isay mazboot aur khubsurat banate hain. Saaf note: ye khud pressure nahi banata, pani ka zor aap ke nal/tanki ke pressure par hai.",
+  "full_description_ur": "یہ نوزل آپ کے عام ہوز پائپ کے سرے پر لگتا ہے اور پانی کو ایک زور دار، مرکوز دھار میں بدل دیتا ہے۔ نوزل کو گھمائیں تو دھار کبھی باریک جیٹ بن جاتی ہے اور کبھی پھیلا ہوا اسپرے۔ کالا میٹل باڈی اور سنہرے حصے اسے مضبوط اور خوبصورت بناتے ہیں۔ صاف نوٹ: یہ خود پریشر نہیں بناتا، پانی کا زور آپ کے نل/ٹینکی کے پریشر پر ہے۔",
+  "detailed_specs": [
+   "Brand: GAOYASHUIQIANG",
+   "Material: Metal, black/gold",
+   "Use: Car wash, garden hose, safai"
+  ],
+  "detailed_specs_ur": [
+   "برانڈ: GAOYASHUIQIANG",
+   "مٹیریل: میٹل، کالا/سنہرا",
+   "استعمال: کار واش، گارڈن ہوز، صفائی"
+  ],
+  "images": [
+   "assets/58-spray-nozzle-web-1.jpg"
+  ],
+  "image_file": "assets/58-spray-nozzle-web-1.jpg"
+ },
+ {
+  "id": 57,
+  "name": "Kiyome Kinoki Cleansing Detox Foot Pads 10 Pads",
+  "price": 500,
+  "old_price": 1200,
+  "lot_tag": "Imported Lot",
+  "category": "Beauty",
+  "in_stock": true,
+  "is_sample": false,
+  "specs": [
+   "10 pads box • Raat ko paon par lagane wale pads"
+  ],
+  "tagline": "Raat Bhar Ke Foot Pads",
+  "tagline_ur": "رات بھر کے فٹ پیڈز",
+  "description": "Kiyome Kinoki cleansing foot pads, 10 pads ka box. Raat ko sone se pehle paon ke talway par chipkayein aur subah utar dein — raat bhar ke foot care routine ke liye.",
+  "description_ur": "Kiyome Kinoki کلینزنگ فٹ پیڈز، 10 پیڈز کا باکس۔ رات کو سونے سے پہلے پاؤں کے تلوے پر چپکائیں اور صبح اتار دیں — رات بھر کے فٹ کیئر روٹین کے لیے۔",
+  "highlights": [
+   "10 pads ka box",
+   "Chipkane wali adhesive sheets ke saath",
+   "Raat ko lagayein, subah utarein",
+   "Istamal aasan, ghar par foot care",
+   "3-day check warranty, packing video ke saath"
+  ],
+  "highlights_ur": [
+   "10 پیڈز کا باکس",
+   "چپکانے والی ایڈہیسو شیٹس کے ساتھ",
+   "رات کو لگائیں، صبح اتاریں",
+   "استعمال آسان، گھر پر فٹ کیئر",
+   "3 دن چیک وارنٹی، پیکنگ ویڈیو کے ساتھ"
+  ],
+  "full_description": "Kinoki foot pads raat ke foot care routine ke liye hain. Sone se pehle saaf, khushk paon ke talway par ek pad adhesive sheet se chipkayein, aur subah utar kar paon dho lein. Box mein 10 pads hain. Saaf note: ye personal care pads hain, koi dawa ya ilaaj nahi hain.",
+  "full_description_ur": "Kinoki فٹ پیڈز رات کے فٹ کیئر روٹین کے لیے ہیں۔ سونے سے پہلے صاف، خشک پاؤں کے تلوے پر ایک پیڈ ایڈہیسو شیٹ سے چپکائیں، اور صبح اتار کر پاؤں دھو لیں۔ باکس میں 10 پیڈز ہیں۔ صاف نوٹ: یہ پرسنل کیئر پیڈز ہیں، کوئی دوا یا علاج نہیں ہیں۔",
+  "detailed_specs": [
+   "Brand: Kiyome Kinoki",
+   "Quantity: 10 pads per box",
+   "Use: Raat ko paon par"
+  ],
+  "detailed_specs_ur": [
+   "برانڈ: Kiyome Kinoki",
+   "مقدار: 10 پیڈز فی باکس",
+   "استعمال: رات کو پاؤں پر"
+  ],
+  "images": [
+   "assets/57-kinoki-foot-pads-web-1.jpg",
+   "assets/57-kinoki-foot-pads-1.jpg"
+  ],
+  "image_file": "assets/57-kinoki-foot-pads-web-1.jpg"
+ },
+ {
   "id": 56,
   "name": "LED Neon Rope Light 5M IC RGB App + Remote",
   "price": 3350,
