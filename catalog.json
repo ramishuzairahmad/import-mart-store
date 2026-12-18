@@ -361,7 +361,7 @@
   },
   {
     "id": 63,
-    "name": "Soothing Massage Gel Jar",
+    "name": "Original Japanese Soothing Massage Gel",
     "price": 850,
     "old_price": 1400,
     "lot_tag": "Imported Lot",
@@ -369,35 +369,37 @@
     "in_stock": true,
     "is_sample": false,
     "specs": [
-      "Massage gel jar • Sirf bahari istemal ke liye"
+      "Original Japanese massage gel jar • Sirf bahari istemal ke liye"
     ],
-    "tagline": "Naram Massage, Pur-Sukoon Ehsaas",
-    "tagline_ur": "نرم مساج، پرسکون احساس",
-    "description": "Massage gel ka jar — thodi si gel le kar jism par naram haathon se massage karein. Sirf bahari istemal ke liye hai.",
-    "description_ur": "مساج جیل کا جار — تھوڑی سی جیل لے کر جسم پر نرم ہاتھوں سے مساج کریں۔ صرف بیرونی استعمال کے لیے ہے۔",
+    "tagline": "Original Japanese, Pur-Sukoon Massage",
+    "tagline_ur": "اصل جاپانی، پرسکون مساج",
+    "description": "Original Japanese soothing massage gel — imported lot ki khaas peshkash. Thodi si gel le kar jism par naram haathon se massage karein, pur-sukoon aur aaram-deh ehsaas ke liye. Sirf bahari istemal ke liye hai.",
+    "description_ur": "اصل جاپانی سوتھنگ مساج جیل — درآمدی لاٹ کی خاص پیشکش۔ تھوڑی سی جیل لے کر جسم پر نرم ہاتھوں سے مساج کریں، پرسکون اور آرام دہ احساس کے لیے۔ صرف بیرونی استعمال کے لیے ہے۔",
     "highlights": [
-      "Gel form, lagana aur phailana aasan",
+      "Original Japanese product, imported lot se",
       "Jar pack, ghar par rakhne ke liye munasib",
       "Sirf bahari istemal ke liye",
       "Aankhon aur zakhmi jild se bachayein",
       "3-day check warranty, packing video ke saath"
     ],
     "highlights_ur": [
-      "جیل فارم، لگانا اور پھیلانا آسان",
+      "اصل جاپانی پروڈکٹ، درآمدی لاٹ سے",
       "جار پیک، گھر پر رکھنے کے لیے مناسب",
       "صرف بیرونی استعمال کے لیے",
       "آنکھوں اور زخمی جلد سے بچائیں",
       "3 دن چیک وارنٹی، پیکنگ ویڈیو کے ساتھ"
     ],
-    "full_description": "Ye ek massage gel hai jo jar mein aati hai. Thodi si gel unglion par le kar matlooba jagah par naram, gol harkat mein massage karein jab tak jild mein jazb na ho jaye. Ye sirf bahari istemal ke liye hai — aankhon, munh aur zakhmi jild par na lagayein. Agar jalan ya kharish ho to istemal rok dein. Ye koi dawa nahi hai.",
-    "full_description_ur": "یہ ایک مساج جیل ہے جو جار میں آتی ہے۔ تھوڑی سی جیل انگلیوں پر لے کر مطلوبہ جگہ پر نرم، گول حرکت میں مساج کریں۔ یہ صرف بیرونی استعمال کے لیے ہے — آنکھوں، منہ اور زخمی جلد پر نہ لگائیں۔ اگر جلن یا خارش ہو تو استعمال روک دیں۔ یہ کوئی دوا نہیں ہے۔",
+    "full_description": "Ye Original Japanese soothing massage gel hai, jo imported lot mein aayi hai — Japan ki mashhoor quality aur naram, pur-sukoon massage experience ke liye khaas pasand ki jati hai. Jar se thodi si gel unglion par le kar matlooba jagah par naram, gol harkat mein massage karein jab tak jild mein jazb na ho jaye. Ye sirf bahari istemal ke liye hai — aankhon, munh aur zakhmi jild par na lagayein. Agar jalan ya kharish ho to istemal rok dein. Ye koi tibbi dawa nahi hai aur kisi bemari ke ilaaj ka dawa nahi karti.",
+    "full_description_ur": "یہ اصل جاپانی سوتھنگ مساج جیل ہے، جو درآمدی لاٹ میں آئی ہے — جاپان کی مشہور کوالٹی اور نرم، پرسکون مساج کے تجربے کے لیے خاص پسند کی جاتی ہے۔ جار سے تھوڑی سی جیل انگلیوں پر لے کر مطلوبہ جگہ پر نرم، گول حرکت میں مساج کریں یہاں تک کہ جلد میں جذب ہو جائے۔ یہ صرف بیرونی استعمال کے لیے ہے — آنکھوں، منہ اور زخمی جلد پر نہ لگائیں۔ اگر جلن یا خارش ہو تو استعمال روک دیں۔ یہ کوئی طبی دوا نہیں ہے اور کسی بیماری کے علاج کا دعویٰ نہیں کرتی۔",
     "detailed_specs": [
-      "Type: Soothing massage gel",
+      "Type: Original Japanese soothing massage gel",
+      "Origin: Japan (imported lot)",
       "Pack: Jar",
       "Istemal: Sirf bahari (external use only)"
     ],
     "detailed_specs_ur": [
-      "قسم: سوتھنگ مساج جیل",
+      "قسم: اصل جاپانی سوتھنگ مساج جیل",
+      "اصل: جاپان (درآمدی لاٹ)",
       "پیک: جار",
       "استعمال: صرف بیرونی"
     ],
