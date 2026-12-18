@@ -81,6 +81,7 @@
   .intro-sub{margin:3px 0 0;font-size:12.5px;font-weight:700;color:var(--navy)}
   html[dir="rtl"] .intro-main{font-size:clamp(14px,4.2vw,20px);letter-spacing:0;line-height:1.6}
   html[dir="rtl"] .intro-sub{font-size:14px;line-height:1.7}
+  .visitor-count{display:inline-block;margin:7px 0 0 6px;padding:4px 12px;border-radius:999px;background:#0b1e4b;color:#fff;font-size:12px;font-weight:800;vertical-align:top}
 
   /* ---------- takeaway strip: animated, tap expands description ---------- */
   .take-wrap{margin-top:9px}
@@ -492,6 +493,8 @@
     .theme-toggle span{width:12px;height:12px}
   }
 </style>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-927PFK3VMH"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-927PFK3VMH');</script>
 </head>
 <body>
   <!-- Top strip: half shining happy customers + half WhatsApp group link -->
@@ -521,7 +524,7 @@
     <!-- intro lines: price hook + trust -->
     <div class="wrap intro">
       <p class="intro-main" data-i18n="introMain">Imported Products — Market Se Aadhi Qeemat Par!</p>
-      <p class="intro-sub" data-i18n="introSub">3-Day Check Warranty • Packing Video • COD All Over Pakistan</p>
+      <p class="intro-sub" data-i18n="introSub">3-Day Check Warranty • Packing Video • COD All Over Pakistan</p> <span class="visitor-count" title="Visitors">👁 <span id="visitorCount">5,000+</span> Visitors</span>
     </div>
 
     <!-- takeaway strip: tap expands the description below -->
@@ -666,5 +669,18 @@
   (function(){var b=document.getElementById('themeToggle');function sync(){var light=document.documentElement.dataset.theme==='light';b.setAttribute('aria-pressed',light?'true':'false')}sync();b.addEventListener('click',function(){var light=document.documentElement.dataset.theme==='light';if(light){delete document.documentElement.dataset.theme}else{document.documentElement.dataset.theme='light'}try{localStorage.setItem('im-theme',light?'black':'light')}catch(e){}sync()})})();
   </script>
   <script src="app.js"></script>
+  <script>
+  (function(){var el=document.getElementById('visitorCount');if(!el)return;var base=5000;
+  function show(n){el.textContent=(base+n).toLocaleString('en-US')+'+';}
+  try{var cached=localStorage.getItem('imVisitorCount');
+  if(sessionStorage.getItem('imCounted')&&cached){show(parseInt(cached,10)||0);return;}
+  fetch('https://api.visitorbadge.io/api/visitors?path=importmart.onrender.com').then(function(r){return r.text();}).then(function(t){
+  var m=t.match(/>([0-9][0-9,]*)</g);var n=0;
+  if(m){for(var i=0;i<m.length;i++){var v=parseInt(m[i].replace(/[^0-9]/g,''),10);if(v>n)n=v;}}
+  if(!n)n=(parseInt(cached,10)||0)+1;
+  localStorage.setItem('imVisitorCount',n);sessionStorage.setItem('imCounted','1');show(n);
+  }).catch(function(){var n=(parseInt(cached,10)||0)+1;localStorage.setItem('imVisitorCount',n);show(n);});
+  }catch(e){show(1);}})();
+  </script>
 </body>
 </html>
