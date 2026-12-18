@@ -23,7 +23,38 @@
   // window.IMPORT_MART_ANALYTICS_ENDPOINT to override at runtime.
   var ANALYTICS_ENDPOINT = '';
 
+
+  /* Visitor hisaab (muft Abacus counter): roz ke counters, PKT date ke saath.
+     page_view = kul views, unique = roz ek dafa per device,
+     product_click = kul product open (+ per product), order_intent = order form se WhatsApp bheja. */
+  var COUNTER_NS = 'importmart-94b960f841ea';
+  function pktDate() {
+    try { return new Intl.DateTimeFormat('en-CA', {timeZone:'Asia/Karachi', year:'numeric', month:'2-digit', day:'2-digit'}).format(new Date()).replace(/-/g,''); }
+    catch (e) { var d=new Date(); return ''+d.getFullYear()+('0'+(d.getMonth()+1)).slice(-2)+('0'+d.getDate()).slice(-2); }
+  }
+  function hitCounter(key) {
+    try { fetch('https://abacus.jasoncameron.dev/hit/' + COUNTER_NS + '/' + key, {keepalive:true}).catch(function(){}); } catch (e) {}
+  }
+  function countEvent(event, data) {
+    var day = pktDate();
+    if (event === 'page_view') {
+      hitCounter('views-' + day);
+      try {
+        var k = 'visitor-counted-' + day;
+        if (!localStorage.getItem(k)) { localStorage.setItem(k, '1'); hitCounter('unique-' + day); }
+      } catch (e) { hitCounter('unique-' + day); }
+    } else if (event === 'product_click') {
+      hitCounter('products-' + day);
+      if (data && data.id != null) hitCounter('p' + data.id + '-' + day);
+    } else if (event === 'order_intent') {
+      hitCounter('orders-' + day);
+    } else if (event === 'whatsapp_group_click') {
+      hitCounter('group-' + day);
+    }
+  }
+
   function track(event, data) {
+    countEvent(event, data);
     var endpoint = (typeof window !== 'undefined' && window.IMPORT_MART_ANALYTICS_ENDPOINT) || ANALYTICS_ENDPOINT;
     if (!endpoint) return;
     try {
