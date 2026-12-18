@@ -238,7 +238,7 @@
   .checkout-form .cf-title{font-size:13px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--navy);margin:2px 0 0}
   .checkout-form input,.checkout-form textarea{width:100%;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;font:inherit;font-size:16px;background:#141414;color:var(--text)}
   .checkout-form input:focus,.checkout-form textarea:focus{outline:none;border-color:var(--purple);box-shadow:0 0 0 4px rgba(124,58,237,.14)}
-  .checkout-form input.cf-error,.checkout-form textarea.cf-error{border-color:#e05252;background:#1414147f7;animation:shake .35s}
+  .checkout-form input.cf-error,.checkout-form textarea.cf-error{border-color:#e05252;background:#2a1414;animation:shake .35s}
   @keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
   .checkout-form textarea{resize:vertical;min-height:56px}
   .cf-row{display:grid;grid-template-columns:1fr 1fr;gap:9px}
@@ -351,6 +351,30 @@
     .pm-img{min-height:0;aspect-ratio:4/3;max-height:320px}
     .pm-related .products{grid-template-columns:repeat(2,1fr)}
   }
+
+  /* ---------- contrast fixes: writing vs background opposite in both themes ---------- */
+  .cat-chip.active .n{color:rgba(26,20,5,.78)}
+  .sort-chip.active{color:#1a1405}
+  .p-icon-btn{color:#17130a}
+  .cod-line{color:#166534}
+  .p-cart-btn[disabled],.p-order-btn[disabled]{color:#ffffff}
+  .bottom-nav .on{color:var(--gold-2)}
+  .pm-body .crumb{color:#d8b4fe}
+  html[data-theme="light"] .cat-chip{background:#ffffff;color:#17130a;border-color:#d9c98f}
+  html[data-theme="light"] .cat-chip .n{color:#5f5747}
+  html[data-theme="light"] .cat-chip.active{background:var(--grad-btn);color:#1a1405;border-color:transparent}
+  html[data-theme="light"] .cat-chip.active .n{color:rgba(26,20,5,.78)}
+  html[data-theme="light"] .sort-chip{background:#fff8e6;border-color:#d9c98f;color:#6d28d9}
+  html[data-theme="light"] .sort-chip.active{background:#17130a;color:#ffd75e}
+  html[data-theme="light"] .qty button,html[data-theme="light"] .checkout-form input,html[data-theme="light"] .checkout-form textarea{background:#ffffff;color:#17130a}
+  html[data-theme="light"] .checkout-form input.cf-error,html[data-theme="light"] .checkout-form textarea.cf-error{background:#fff1f1;color:#17130a}
+  html[data-theme="light"] .pm-actions{background:#ffffff;box-shadow:0 -12px 24px rgba(160,120,20,.18)}
+  html[data-theme="light"] .pm-spec-table tbody tr:nth-child(odd){background:#fffaf0}
+  html[data-theme="light"] .search-chip.recent{background:#ffffff;color:#5f5747}
+  html[data-theme="light"] .bottom-nav .on{color:#6d28d9}
+  html[data-theme="light"] .pm-body .crumb{color:#6d28d9}
+  html[data-theme="light"] .p-old,html[data-theme="light"] .pm-price .old{color:#6b7280}
+  html[data-theme="light"] .product{border-color:#e7dcc0}
   @media(max-width:560px){
     .brand{font-size:16.5px;gap:6px}
     .brand .bag{width:31px;height:31px;flex-basis:31px}
