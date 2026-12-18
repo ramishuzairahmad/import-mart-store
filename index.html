@@ -76,6 +76,10 @@
   .intro-sub{margin:3px 0 0;font-size:12.5px;font-weight:700;color:var(--navy)}
   html[dir="rtl"] .intro-main{font-size:clamp(14px,4.2vw,20px);letter-spacing:0;line-height:1.6}
   html[dir="rtl"] .intro-sub{font-size:14px;line-height:1.7}
+  .trust-flash{display:inline-block;margin:7px 0 0;padding:4px 14px;border-radius:999px;background:linear-gradient(90deg,#b45309,#f97316,#e11d78);background-size:200% 100%;color:#fff;font-size:12px;font-weight:800;letter-spacing:.02em;box-shadow:0 4px 14px rgba(225,29,120,.35);animation:trustFlash 1.6s ease-in-out infinite}
+  @keyframes trustFlash{0%,100%{opacity:1;transform:scale(1);background-position:0 0}50%{opacity:.72;transform:scale(1.045);background-position:100% 0}}
+  @media(prefers-reduced-motion:reduce){.trust-flash{animation:none}}
+  html[dir="rtl"] .trust-flash{font-size:13.5px;line-height:1.7}
 
   /* ---------- takeaway strip: animated, tap expands description ---------- */
   .take-wrap{margin-top:9px}
@@ -453,6 +457,7 @@
     <div class="wrap intro">
       <p class="intro-main" data-i18n="introMain">Imported Products — Market Se Aadhi Qeemat Par!</p>
       <p class="intro-sub" data-i18n="introSub">3-Day Check Warranty • Packing Video • COD All Over Pakistan</p>
+      <p class="trust-flash" data-i18n="trustFlash">⭐ Since 2020 • More Than 7,000 Happy Customers ⭐</p>
     </div>
 
     <!-- takeaway strip: tap expands the description below -->
