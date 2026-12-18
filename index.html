@@ -81,7 +81,7 @@
   .intro-sub{margin:3px 0 0;font-size:12.5px;font-weight:700;color:var(--navy)}
   html[dir="rtl"] .intro-main{font-size:clamp(14px,4.2vw,20px);letter-spacing:0;line-height:1.6}
   html[dir="rtl"] .intro-sub{font-size:14px;line-height:1.7}
-  .visitor-count{position:absolute;top:6px;inset-inline-end:8px;padding:2px 8px;border-radius:999px;background:#0b1e4b;color:#fff;font-size:10px;font-weight:800}
+  .visitor-count{display:inline-flex;align-items:center;gap:3px;padding:2px 9px;border-radius:999px;background:linear-gradient(90deg,#fbbf24,#f59e0b);color:#0b1e4b;font-size:10.5px;font-weight:900;box-shadow:0 2px 8px rgba(0,0,0,.25);white-space:nowrap;flex:0 0 auto}
  .intro{position:relative}
  .trust-flash{display:inline-block;margin:5px 0 0;padding:3px 11px;border-radius:999px;background:linear-gradient(90deg,#b45309,#f97316,#e11d78);background-size:200% 100%;color:#fff;font-size:10.5px;font-weight:800;letter-spacing:.02em;box-shadow:0 4px 14px rgba(225,29,120,.35);animation:trustFlash 1.6s ease-in-out infinite}
  @keyframes trustFlash{0%,100%{opacity:1;transform:scale(1);background-position:0 0}50%{opacity:.72;transform:scale(1.045);background-position:100% 0}}
@@ -503,7 +503,7 @@
 </head>
 <body>
   <!-- Top strip: half shining happy customers + half WhatsApp group link -->
-  <div class="top-strip"><div class="happy-half"><span data-i18n="happyStrip">⭐ More Than 8000+ Happy Customers</span></div><a class="wa-strip" id="waStrip" href="https://chat.whatsapp.com/HKbPbd7my20LOsFFBkbXb0" target="_blank" rel="noopener" aria-label="Join our WhatsApp group"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a9.7 9.7 0 0 0-8.4 14.55L2 22l5.62-1.47A9.95 9.95 0 1 0 12 2Zm5.77 13.95c-.24.68-1.4 1.3-1.94 1.38-.5.08-1.14.12-1.84-.1-.42-.14-.97-.32-1.67-.62-2.94-1.27-4.86-4.23-5-4.42-.15-.2-1.2-1.6-1.2-3.04 0-1.45.75-2.16 1.02-2.45.27-.3.6-.37.8-.37h.57c.18 0 .42-.07.66.5.24.58.83 2.02.9 2.17.08.14.13.31.03.5-.1.2-.14.32-.29.5-.14.17-.3.39-.43.52-.14.15-.3.31-.13.6.17.3.76 1.25 1.63 2.03 1.12 1 2.06 1.31 2.36 1.46.29.14.46.12.63-.08.17-.2.73-.85.92-1.14.2-.3.4-.24.66-.15.27.1 1.7.8 2 .95.28.14.48.21.55.34.07.12.07.72-.17 1.4Z"/></svg><span data-i18n="waStrip">Join WhatsApp Group</span></a></div>
+  <div class="top-strip"><div class="happy-half"><span data-i18n="happyStrip">⭐ More Than 8000+ Happy Customers</span></div><a class="wa-strip" id="waStrip" href="https://chat.whatsapp.com/HKbPbd7my20LOsFFBkbXb0" target="_blank" rel="noopener" aria-label="Join our WhatsApp group"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a9.7 9.7 0 0 0-8.4 14.55L2 22l5.62-1.47A9.95 9.95 0 1 0 12 2Zm5.77 13.95c-.24.68-1.4 1.3-1.94 1.38-.5.08-1.14.12-1.84-.1-.42-.14-.97-.32-1.67-.62-2.94-1.27-4.86-4.23-5-4.42-.15-.2-1.2-1.6-1.2-3.04 0-1.45.75-2.16 1.02-2.45.27-.3.6-.37.8-.37h.57c.18 0 .42-.07.66.5.24.58.83 2.02.9 2.17.08.14.13.31.03.5-.1.2-.14.32-.29.5-.14.17-.3.39-.43.52-.14.15-.3.31-.13.6.17.3.76 1.25 1.63 2.03 1.12 1 2.06 1.31 2.36 1.46.29.14.46.12.63-.08.17-.2.73-.85.92-1.14.2-.3.4-.24.66-.15.27.1 1.7.8 2 .95.28.14.48.21.55.34.07.12.07.72-.17 1.4Z"/></svg><span data-i18n="waStrip">Join WhatsApp Group</span><span class="visitor-count" title="Visitors">👁 <span id="visitorCount">5,000+</span></span></a></div>
 
   <!-- slim header: logo + language + search + cart in ONE line -->
   <header class="site-header"><div class="wrap head">
@@ -531,7 +531,6 @@
       <p class="intro-main" data-i18n="introMain">Imported Products — Market Se Aadhi Qeemat Par!</p>
       <p class="intro-sub" data-i18n="introSub">3-Day Check Warranty • Packing Video • COD All Over Pakistan</p>
       <p class="trust-flash" data-i18n="trustFlash">⭐ Since 2020 • More Than 7,000 Happy Customers ⭐</p>
-      <span class="visitor-count" title="Visitors">👁 <span id="visitorCount">5,000+</span></span>
     </div>
 
     <!-- takeaway strip: tap expands the description below -->
