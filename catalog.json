@@ -1,5 +1,66 @@
 [
  {
+  "id": 81,
+  "name": "TOTAL Backpack Bag Brown Beige Front Zip",
+  "price": 800,
+  "old_price": 2000,
+  "lot_tag": "Imported Lot",
+  "category": "Bags & Travel",
+  "in_stock": true,
+  "is_sample": false,
+  "specs": [
+   "Brown/Beige • Front Zip Pocket • Bungee Cord • Side Mesh Pockets • Padded Straps"
+  ],
+  "tagline": "Rozana Safar Ka Saathi",
+  "tagline_ur": "روزانہ سفر کا ساتھی",
+  "description": "TOTAL Backpack Bag brown aur beige rang mein, samne zip pocket aur bungee cord, side par mesh pockets aur padded kandha straps — college, office aur rozana safar ke liye aaram dah.",
+  "description_ur": "TOTAL Backpack Bag بھورے اور beige رنگ میں، سامنے زپ جیب اور bungee cord، سائیڈ پر mesh جیبیں اور padded کندھا straps — کالج، دفتر اور روزانہ سفر کے لیے آرام دہ۔",
+  "highlights": [
+   "Brown/beige do rangon ka khubsurat design",
+   "Samne zip pocket chhoti cheezon ke liye",
+   "Bungee cord samne jacket ya extra cheez bandhne ke liye",
+   "Side mesh pockets bottle waghera ke liye",
+   "Padded straps kandhon par aaram dah",
+   "College, office aur safar ke liye munasib",
+   "3-day check warranty, packing video ke saath"
+  ],
+  "highlights_ur": [
+   "بھورے/beige دو رنگوں کا خوبصورت ڈیزائن",
+   "سامنے زپ جیب چھوٹی چیزوں کے لیے",
+   "Bungee cord سامنے جیکٹ یا اضافی چیز باندھنے کے لیے",
+   "سائیڈ mesh جیبیں بوتل وغیرہ کے لیے",
+   "Padded straps کندھوں پر آرام دہ",
+   "کالج، دفتر اور سفر کے لیے مناسب",
+   "3 دن چیک وارنٹی، پیکنگ ویڈیو کے ساتھ"
+  ],
+  "full_description": "TOTAL Backpack Bag brown aur beige rangon ke mel mein hai, jo rozana istemal mein bhi acha lagta hai. Samne zip wali pocket mobile, wallet aur chhoti cheezon ke liye hai, aur usi par bungee cord lagi hai jis se jacket ya halki extra cheez bandhi ja sakti hai. Dono side mesh pockets hain jin mein pani ki bottle ya chhatri aaram se aa jati hai. Kandha straps padded hain taake bag uthane mein kandhon par bojh kam mehsoos ho. Bara main hissa kitabein, kapde aur rozana ki cheezein rakhne ke kaam aata hai. College, university, office aur chhote safar ke liye ye bag bohat munasib hai. Imported lot product hai, 3-day check warranty aur packing video ke saath. Imported lot mein ye sirf Rs 800 mein hai.",
+  "full_description_ur": "TOTAL Backpack Bag بھورے اور beige رنگوں کے میل میں ہے، جو روزانہ استعمال میں بھی اچھا لگتا ہے۔ سامنے زپ والی جیب موبائل، بٹوے اور چھوٹی چیزوں کے لیے ہے، اور اسی پر bungee cord لگی ہے جس سے جیکٹ یا ہلکی اضافی چیز باندھی جا سکتی ہے۔ دونوں سائیڈ mesh جیبیں ہیں جن میں پانی کی بوتل یا چھتری آرام سے آ جاتی ہے۔ کندھا straps padded ہیں تاکہ بیگ اٹھانے میں کندھوں پر بوجھ کم محسوس ہو۔ بڑا main حصہ کتابیں، کپڑے اور روزانہ کی چیزیں رکھنے کے کام آتا ہے۔ کالج، یونیورسٹی، دفتر اور چھوٹے سفر کے لیے یہ بیگ بہت مناسب ہے۔ Imported lot product ہے، 3 دن چیک وارنٹی اور پیکنگ ویڈیو کے ساتھ۔ Imported lot میں یہ صرف 800 روپے میں ہے۔",
+  "detailed_specs": [
+   "Brand: TOTAL",
+   "Type: Backpack Bag",
+   "Colour: Brown / Beige",
+   "Front: Zip pocket with bungee cord",
+   "Sides: Mesh pockets",
+   "Straps: Padded shoulder straps",
+   "Warranty: 3-Day Check Warranty"
+  ],
+  "detailed_specs_ur": [
+   "برانڈ: TOTAL",
+   "قسم: Backpack Bag",
+   "رنگ: بھورا / Beige",
+   "سامنے: Bungee cord کے ساتھ زپ جیب",
+   "سائیڈ: Mesh جیبیں",
+   "Straps: Padded کندھا straps",
+   "وارنٹی: 3 دن چیک وارنٹی"
+  ],
+  "images": [
+   "assets/81-total-backpack-bag-1.jpg",
+   "assets/81-total-backpack-bag-2.jpg",
+   "assets/81-total-backpack-bag-3.jpg"
+  ],
+  "image_file": "assets/81-total-backpack-bag-1.jpg"
+ },
+ {
   "id": 80,
   "name": "Pisen 22.5W 20000mAh Handy Power Bank White Digital Display Built-in 3 Cables",
   "price": 3800,
