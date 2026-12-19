@@ -1,5 +1,64 @@
 [
  {
+  "id": 79,
+  "name": "Decor Items Deal Ribbon Bows and Patches",
+  "price": 700,
+  "old_price": 1500,
+  "lot_tag": "Imported Lot",
+  "category": "Home & Living",
+  "in_stock": true,
+  "is_sample": false,
+  "specs": [
+   "Ribbon roll + 2 butterfly bows + letter patch S + 3 quote patches • Kul deal Rs 700"
+  ],
+  "tagline": "Sajawat Ki Mukammal Deal",
+  "tagline_ur": "سجاوٹ کی مکمل ڈیل",
+  "description": "Decor Items Deal, kul set sirf Rs 700 mein: 1 green/gold decorative ribbon roll, Designs Plus ke 2 butterfly bows, TOMO letter patch S, aur 3 quote patches — Be a Nice Human, Donut Give Up aur Just For Fun. Gift packing, card, bag, kapre aur ghar ki sajawat ke liye.",
+  "description_ur": "Decor Items Deal، کل سیٹ صرف Rs 700 میں: 1 سبز/سنہری decorative ribbon roll، Designs Plus کے 2 butterfly bows، TOMO letter patch S، اور 3 quote patches — Be a Nice Human، Donut Give Up اور Just For Fun۔ گفٹ پیکنگ، کارڈ، بیگ، کپڑے اور گھر کی سجاوٹ کے لیے۔",
+  "highlights": [
+   "1 green/gold decorative ribbon roll, sunahri kinari aur kadhai jaisa design",
+   "Designs Plus 2 butterfly bows, pack mein 2 adad",
+   "TOMO letter patch: S",
+   "3 quote patches: Be a Nice Human, Donut Give Up, Just For Fun",
+   "Gift packing, card, bag, kapre aur sajawat ke liye",
+   "Kul deal sirf Rs 700, 3-day check warranty, packing video ke saath"
+  ],
+  "highlights_ur": [
+   "1 سبز/سنہری decorative ribbon roll، سنہری کنارہ اور کڑھائی جیسا ڈیزائن",
+   "Designs Plus 2 butterfly bows، پیک میں 2 عدد",
+   "TOMO letter patch: S",
+   "3 quote patches: Be a Nice Human، Donut Give Up، Just For Fun",
+   "گفٹ پیکنگ، کارڈ، بیگ، کپڑے اور سجاوٹ کے لیے",
+   "کل ڈیل صرف Rs 700، 3 دن چیک وارنٹی، پیکنگ ویڈیو کے ساتھ"
+  ],
+  "full_description": "Ye Decor Items Deal hai, kul set sirf Rs 700 mein, aur is mein har cheez wazeh ye hai: pehle 1 green/gold decorative ribbon roll, jis par sunahri kinari, sunahri bel-bootay aur chhote surkh nuqtay saaf nazar aa rahe hain; doosra Designs Plus ka pack jis mein 2 butterfly bows hain, safed/shaffaf paron aur chaandi jaisi taar wale design ke saath; teesra TOMO letter patch S; aur chautha 3 rang-birange quote patches jin par Be a Nice Human, Donut Give Up aur Just For Fun likha hai. Tasveerein yehi asal lot ki hain. Ye deal gift packing, greeting card, bag, kapre, scrapbook aur ghar ya mehfil ki sajawat ke liye bohat kaam ki hai. Ribbon ki lambai aur patches lagane ke tareeqay ka koi dawa nahi kiya jata, tasveer mein jo nazar aa raha hai yehi deal hai. Imported lot mein kul deal sirf Rs 700 mein hai.",
+  "full_description_ur": "یہ Decor Items Deal ہے، کل سیٹ صرف Rs 700 میں، اور اس میں ہر چیز واضح یہ ہے: پہلے 1 سبز/سنہری decorative ribbon roll، جس پر سنہری کنارہ، سنہری بیل بوٹے اور چھوٹے سرخ نقطے صاف نظر آ رہے ہیں؛ دوسرا Designs Plus کا پیک جس میں 2 butterfly bows ہیں، سفید/شفاف پروں اور چاندی جیسی تار والے ڈیزائن کے ساتھ؛ تیسرا TOMO letter patch S؛ اور چوتھا 3 رنگ برنگے quote patches جن پر Be a Nice Human، Donut Give Up اور Just For Fun لکھا ہے۔ تصویریں یہی اصل لاٹ کی ہیں۔ یہ ڈیل گفٹ پیکنگ، گریٹنگ کارڈ، بیگ، کپڑے، scrapbook اور گھر یا محفل کی سجاوٹ کے لیے بہت کام کی ہے۔ Ribbon کی لمبائی اور patches لگانے کے طریقے کا کوئی دعویٰ نہیں کیا جاتا، تصویر میں جو نظر آ رہا ہے یہی ڈیل ہے۔ امپورٹڈ لاٹ میں کل ڈیل صرف Rs 700 میں ہے۔",
+  "detailed_specs": [
+   "Deal mein: 1 green/gold decorative ribbon roll",
+   "Deal mein: Designs Plus 2 butterfly bows (pack of 2)",
+   "Deal mein: TOMO letter patch S (1 adad)",
+   "Deal mein: 3 quote patches — Be a Nice Human, Donut Give Up, Just For Fun",
+   "Kul qeemat: Rs 700 (poori deal)",
+   "Istimal: Gift packing, card, bag, kapre, sajawat",
+   "Warranty: 3-day check warranty"
+  ],
+  "detailed_specs_ur": [
+   "ڈیل میں: 1 سبز/سنہری decorative ribbon roll",
+   "ڈیل میں: Designs Plus 2 butterfly bows (pack of 2)",
+   "ڈیل میں: TOMO letter patch S (1 عدد)",
+   "ڈیل میں: 3 quote patches — Be a Nice Human، Donut Give Up، Just For Fun",
+   "کل قیمت: Rs 700 (پوری ڈیل)",
+   "استعمال: گفٹ پیکنگ، کارڈ، بیگ، کپڑے، سجاوٹ",
+   "وارنٹی: 3 دن چیک وارنٹی"
+  ],
+  "images": [
+   "assets/79-decor-items-deal-1.jpg",
+   "assets/79-decor-items-deal-2.jpg",
+   "assets/79-decor-items-deal-3.jpg"
+  ],
+  "image_file": "assets/79-decor-items-deal-1.jpg"
+ },
+ {
   "id": 78,
   "name": "Decor Tealight Candles 25 Pieces Multicolour",
   "price": 900,
