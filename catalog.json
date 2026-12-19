@@ -1,5 +1,64 @@
 [
  {
+  "id": 78,
+  "name": "Decor Tealight Candles 25 Pieces Multicolour",
+  "price": 900,
+  "old_price": 1800,
+  "lot_tag": "Imported Lot",
+  "category": "Home & Living",
+  "in_stock": true,
+  "is_sample": false,
+  "specs": [
+   "25 tealight candles • Red, White, Yellow, Silver, Brown • Metal cup"
+  ],
+  "tagline": "Rang Birangi Decor Roshni",
+  "tagline_ur": "رنگ برنگی ڈیکور روشنی",
+  "description": "Decor Tealight Candles, kul 25 pieces multicolour set — red, white, yellow, silver aur brown rang, metal cup ke saath. Ghar ki sajawat, dinner table, mehfil aur khaas mauqon par naram roshni ke liye. Kul 25 candles sirf Rs 900 mein.",
+  "description_ur": "Decor Tealight Candles، کل 25 pieces ملٹی کلر سیٹ — سرخ، سفید، پیلا، سلور اور براؤن رنگ، میٹل کپ کے ساتھ۔ گھر کی سجاوٹ، ڈنر ٹیبل، محفل اور خاص موقعوں پر نرم روشنی کے لیے۔ کل 25 candles صرف Rs 900 میں۔",
+  "highlights": [
+   "Kul 25 tealight candles, ek hi set mein",
+   "Paanch rang: red, white, yellow, silver, brown",
+   "Metal cup ke saath, holder mein rakh kar jalayein",
+   "Ghar ki sajawat, dinner aur mehfil ke liye",
+   "Aag se ehtiyaat: jalti candle akeli na chhoren",
+   "3-day check warranty, packing video ke saath"
+  ],
+  "highlights_ur": [
+   "کل 25 tealight candles، ایک ہی سیٹ میں",
+   "پانچ رنگ: سرخ، سفید، پیلا، سلور، براؤن",
+   "میٹل کپ کے ساتھ، ہولڈر میں رکھ کر جلائیں",
+   "گھر کی سجاوٹ، ڈنر اور محفل کے لیے",
+   "آگ سے احتیاط: جلتی candle اکیلی نہ چھوڑیں",
+   "3 دن چیک وارنٹی، پیکنگ ویڈیو کے ساتھ"
+  ],
+  "full_description": "Ye Decor Tealight Candles ka multicolour set hai, kul 25 pieces ek saath. Tasveeron mein red, white, yellow, silver aur brown rang ki chhoti gol candles metal cup mein saaf nazar aa rahi hain, yehi asal lot ki tasveerein hain. Ye ghar ki sajawat, dinner table, mehfil, salgirah aur khaas mauqon par naram, pur-sukoon roshni ke liye behtareen hain. Har candle ko garmi bardasht karne wale holder ya plate par rakh kar jalayein, parda, kapre aur kagaz se door rakhein, aur jalti hui candle ko kabhi akela na chhoren, bachon ki pohanch se bhi door rakhein. Khushbu ya jalne ke waqt ka koi dawa nahi kiya jata. Imported lot mein kul 25 pieces sirf Rs 900 mein hain.",
+  "full_description_ur": "یہ Decor Tealight Candles کا ملٹی کلر سیٹ ہے، کل 25 pieces ایک ساتھ۔ تصویروں میں سرخ، سفید، پیلا، سلور اور براؤن رنگ کی چھوٹی گول candles میٹل کپ میں صاف نظر آ رہی ہیں، یہی اصل لاٹ کی تصویریں ہیں۔ یہ گھر کی سجاوٹ، ڈنر ٹیبل، محفل، سالگرہ اور خاص موقعوں پر نرم، پرسکون روشنی کے لیے بہترین ہیں۔ ہر candle کو گرمی برداشت کرنے والے ہولڈر یا پلیٹ پر رکھ کر جلائیں، پردے، کپڑے اور کاغذ سے دور رکھیں، اور جلتی ہوئی candle کو کبھی اکیلا نہ چھوڑیں، بچوں کی پہنچ سے بھی دور رکھیں۔ خوشبو یا جلنے کے وقت کا کوئی دعویٰ نہیں کیا جاتا۔ امپورٹڈ لاٹ میں کل 25 pieces صرف Rs 900 میں ہیں۔",
+  "detailed_specs": [
+   "Type: Decor tealight candles",
+   "Quantity: 25 pieces (kul set)",
+   "Rang: Red, White, Yellow, Silver, Brown",
+   "Cup: Metal cup",
+   "Istimal: Ghar ki sajawat, dinner, mehfil",
+   "Note: Jalti candle akeli na chhoren, holder par jalayein",
+   "Warranty: 3-day check warranty"
+  ],
+  "detailed_specs_ur": [
+   "قسم: ڈیکور tealight candles",
+   "تعداد: 25 pieces (کل سیٹ)",
+   "رنگ: سرخ، سفید، پیلا، سلور، براؤن",
+   "کپ: میٹل کپ",
+   "استعمال: گھر کی سجاوٹ، ڈنر، محفل",
+   "نوٹ: جلتی candle اکیلی نہ چھوڑیں، ہولڈر پر جلائیں",
+   "وارنٹی: 3 دن چیک وارنٹی"
+  ],
+  "images": [
+   "assets/78-decor-tealight-candles-25-pieces-1.jpg",
+   "assets/78-decor-tealight-candles-25-pieces-2.jpg",
+   "assets/78-decor-tealight-candles-25-pieces-3.jpg"
+  ],
+  "image_file": "assets/78-decor-tealight-candles-25-pieces-1.jpg"
+ },
+ {
   "id": 77,
   "name": "Ultra-Soft Micro-Nano Toothbrush 0.01mm 12000 Bristles Original Imported",
   "price": 250,
