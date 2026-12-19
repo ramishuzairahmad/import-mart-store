@@ -1,5 +1,62 @@
 [
  {
+  "id": 77,
+  "name": "Ultra-Soft Micro-Nano Toothbrush 0.01mm 12000 Bristles Original Imported",
+  "price": 250,
+  "old_price": 700,
+  "lot_tag": "Imported Lot",
+  "category": "Health & Care",
+  "in_stock": true,
+  "is_sample": false,
+  "specs": [
+   "0.01mm ultra-fine bristles • 12000 bristles • Green, White, Black, Pink"
+  ],
+  "tagline": "Naram Micro-Nano Bristles",
+  "tagline_ur": "نرم مائیکرو نینو برسٹلز",
+  "description": "Ultra-Soft Micro-Nano Toothbrush, original imported. 0.01mm bareek aur naram 12000 bristles ke saath rozana munh ki safai ke liye. Chaar rang dastiyab hain: green, white, black aur pink. Kisi ilaaj ya guaranteed result ka dawa nahi kiya jata.",
+  "description_ur": "Ultra-Soft Micro-Nano Toothbrush، اصل امپورٹڈ۔ 0.01mm باریک اور نرم 12000 برسٹلز کے ساتھ روزانہ منہ کی صفائی کے لیے۔ چار رنگ دستیاب ہیں: سبز، سفید، کالا اور گلابی۔ کسی علاج یا یقینی نتیجے کا دعویٰ نہیں کیا جاتا۔",
+  "highlights": [
+   "Original imported micro-nano toothbrush",
+   "0.01mm ultra-fine, naram bristles",
+   "12000 ghane bristles",
+   "Chaar rang: green, white, black, pink",
+   "Rozana istemal ke liye halka aur aasan",
+   "3-day check warranty, packing video ke saath"
+  ],
+  "highlights_ur": [
+   "اصل امپورٹڈ مائیکرو نینو ٹوتھ برش",
+   "0.01mm باریک، نرم برسٹلز",
+   "12000 گھنے برسٹلز",
+   "چار رنگ: سبز، سفید، کالا، گلابی",
+   "روزانہ استعمال کے لیے ہلکا اور آسان",
+   "3 دن چیک وارنٹی، پیکنگ ویڈیو کے ساتھ"
+  ],
+  "full_description": "Ye Ultra-Soft Micro-Nano Toothbrush hai, original imported. Is ke bristles 0.01mm bareek aur bohat naram hain, kul 12000 ghane bristles brush head par lage hain jo rozana daanton aur masoodhon ki naram safai ke liye banaye gaye hain. Handle halka aur pakarne mein aasan hai. Chaar rang dastiyab hain: green, white, black aur pink, order karte waqt apna rang bata dein. Saaf note: ye rozana safai ka brush hai, kisi bemari ke ilaaj, daant safed karne ya guaranteed result ka koi dawa nahi kiya jata. Brush har 3 mahine mein badalna behtar rehta hai. Imported lot mein ye sirf Rs 250 mein hai.",
+  "full_description_ur": "یہ Ultra-Soft Micro-Nano Toothbrush ہے، اصل امپورٹڈ۔ اس کے برسٹلز 0.01mm باریک اور بہت نرم ہیں، کل 12000 گھنے برسٹلز برش ہیڈ پر لگے ہیں جو روزانہ دانتوں اور مسوڑھوں کی نرم صفائی کے لیے بنائے گئے ہیں۔ ہینڈل ہلکا اور پکڑنے میں آسان ہے۔ چار رنگ دستیاب ہیں: سبز، سفید، کالا اور گلابی، آرڈر کرتے وقت اپنا رنگ بتا دیں۔ صاف نوٹ: یہ روزانہ صفائی کا برش ہے، کسی بیماری کے علاج، دانت سفید کرنے یا یقینی نتیجے کا کوئی دعویٰ نہیں کیا جاتا۔ برش ہر 3 مہینے میں بدلنا بہتر رہتا ہے۔ امپورٹڈ لاٹ میں یہ صرف 250 روپے میں ہے۔",
+  "detailed_specs": [
+   "Type: Ultra-soft micro-nano toothbrush",
+   "Bristles: 12000, 0.01mm ultra-fine",
+   "Rang: Green, White, Black, Pink",
+   "Istimal: Rozana daanton ki naram safai",
+   "Note: Ilaaj ya guaranteed result ka dawa nahi",
+   "Warranty: 3-day check warranty"
+  ],
+  "detailed_specs_ur": [
+   "قسم: الٹرا سوفٹ مائیکرو نینو ٹوتھ برش",
+   "برسٹلز: 12000، 0.01mm باریک",
+   "رنگ: سبز، سفید، کالا، گلابی",
+   "استعمال: روزانہ دانتوں کی نرم صفائی",
+   "نوٹ: علاج یا یقینی نتیجے کا دعویٰ نہیں",
+   "وارنٹی: 3 دن چیک وارنٹی"
+  ],
+  "images": [
+   "assets/77-ultra-soft-micro-nano-toothbrush-1.jpg",
+   "assets/77-ultra-soft-micro-nano-toothbrush-2.jpg",
+   "assets/77-ultra-soft-micro-nano-toothbrush-3.jpg"
+  ],
+  "image_file": "assets/77-ultra-soft-micro-nano-toothbrush-1.jpg"
+ },
+ {
   "id": 76,
   "name": "Sadoer Dragon Blood Anti-Aging Face Cream Original Imported",
   "price": 850,
