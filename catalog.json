@@ -1,5 +1,65 @@
 [
  {
+  "id": 84,
+  "name": "Klipsch T5 True Wireless Earbuds Bluetooth Charging Case",
+  "price": 3000,
+  "old_price": 8000,
+  "lot_tag": "Imported Lot",
+  "category": "Electronics",
+  "in_stock": true,
+  "is_sample": false,
+  "specs": [
+   "Bluetooth True Wireless • Charging Case • 8+24 Hours"
+  ],
+  "tagline": "Premium Sound, Klipsch Style",
+  "tagline_ur": "پریمیم ساؤنڈ، کلپش اسٹائل",
+  "description": "Klipsch T5 True Wireless earbuds premium metal charging case ke sath. Box par 8+24 hours battery aur Bluetooth wazeh likha hai — music aur calls ke liye khubsurat, professional design.",
+  "description_ur": "کلپش ٹی 5 ٹرو وائرلیس ایئربڈز پریمیم میٹل چارجنگ کیس کے ساتھ۔ باکس پر 8+24 گھنٹے بیٹری اور بلوٹوتھ واضح لکھا ہے — موسیقی اور کالز کے لیے خوبصورت، پروفیشنل ڈیزائن۔",
+  "highlights": [
+   "Klipsch T5 True Wireless earbuds",
+   "Premium metal charging case",
+   "Box par 8+24 hours battery",
+   "Bluetooth wireless connection",
+   "Khubsurat copper-black design",
+   "3-day check warranty, packing video ke sath"
+  ],
+  "highlights_ur": [
+   "کلپش ٹی 5 ٹرو وائرلیس ایئربڈز",
+   "پریمیم میٹل چارجنگ کیس",
+   "باکس پر 8+24 گھنٹے بیٹری",
+   "بلوٹوتھ وائرلیس کنکشن",
+   "خوبصورت کاپر بلیک ڈیزائن",
+   "3 دن چیک وارنٹی، پیکنگ ویڈیو کے ساتھ"
+  ],
+  "full_description": "Klipsch T5 True Wireless earbuds mashhoor American audio brand Klipsch ki premium peshkash hain. Earbuds khubsurat copper-black design mein hain aur sath mazboot metal charging case hai jo dekhne mein bohat professional lagta hai. Box par 8+24 hours battery aur Bluetooth wazeh likha hai, yani earbuds aur case mila kar lamba playtime. Music, calls, safar aur rozmarra istemal ke liye behtareen. Imported lot product hai, 3-day check warranty aur packing video ke sath. Sirf Rs 3,000 mein, market Rs 8,000.",
+  "full_description_ur": "کلپش ٹی 5 ٹرو وائرلیس ایئربڈز مشہور امریکی آڈیو برانڈ کلپش کی پریمیم پیشکش ہیں۔ ایئربڈز خوبصورت کاپر بلیک ڈیزائن میں ہیں اور ساتھ مضبوط میٹل چارجنگ کیس ہے۔ باکس پر 8+24 گھنٹے بیٹری اور بلوٹوتھ واضح لکھا ہے۔ موسیقی، کالز اور سفر کے لیے بہترین۔ درآمدی لاٹ پروڈکٹ ہے، 3 دن چیک وارنٹی اور پیکنگ ویڈیو کے ساتھ۔ صرف 3,000 روپے میں۔",
+  "detailed_specs": [
+   "Brand: Klipsch",
+   "Model: T5 True Wireless",
+   "Connection: Bluetooth",
+   "Battery: 8+24 Hours (box par likha)",
+   "Case: Metal Charging Case",
+   "Warranty: 3-Day Check Warranty"
+  ],
+  "detailed_specs_ur": [
+   "برانڈ: کلپش",
+   "ماڈل: ٹی 5 ٹرو وائرلیس",
+   "کنکشن: بلوٹوتھ",
+   "بیٹری: 8+24 گھنٹے (باکس پر لکھا)",
+   "کیس: میٹل چارجنگ کیس",
+   "وارنٹی: 3 دن چیک وارنٹی"
+  ],
+  "images": [
+   "assets/84-klipsch-t5-earbuds-1.jpg",
+   "assets/84-klipsch-t5-earbuds-2.jpg",
+   "assets/84-klipsch-t5-earbuds-3.jpg",
+   "assets/84-klipsch-t5-earbuds-4.jpg",
+   "assets/84-klipsch-t5-earbuds-5.jpg",
+   "assets/84-klipsch-t5-earbuds-6.jpg"
+  ],
+  "image_file": "assets/84-klipsch-t5-earbuds-1.jpg"
+ },
+ {
   "id": 83,
   "name": "Five Star Geometry Math Set Metal Tin Box",
   "price": 650,
