@@ -1,5 +1,65 @@
 [
  {
+  "id": 82,
+  "name": "Girls Backpack Sage Green Clear Pocket",
+  "price": 2600,
+  "old_price": 4500,
+  "lot_tag": "Imported Lot",
+  "category": "Bags & Travel",
+  "in_stock": true,
+  "is_sample": false,
+  "specs": [
+   "Sage Green • Clear Front Pockets • Buckle Flap Pocket • Zip Pockets • Side Pocket"
+  ],
+  "tagline": "Khubsurat Sage Green Style",
+  "tagline_ur": "خوبصورت سیج گرین اسٹائل",
+  "description": "Girls backpack khubsurat sage green rang mein, samne clear pockets, buckle flap pocket aur zip pockets ke sath — school, college aur rozana safar ke liye stylish aur aaram dah.",
+  "description_ur": "گرلز بیگ خوبصورت سیج گرین رنگ میں، سامنے کلیئر جیبیں، بکل فلیپ جیب اور زپ جیبوں کے ساتھ — اسکول، کالج اور روزانہ سفر کے لیے اسٹائلش اور آرام دہ۔",
+  "highlights": [
+   "Khubsurat sage green rang",
+   "Samne 2 clear pockets, cheezein sajane ke liye",
+   "Buckle flap pocket mehfooz bandish ke sath",
+   "Zip pockets mobile aur chhoti cheezon ke liye",
+   "Side pocket bottle waghera ke liye",
+   "School, college aur safar ke liye munasib",
+   "3-day check warranty, packing video ke sath"
+  ],
+  "highlights_ur": [
+   "خوبصورت سیج گرین رنگ",
+   "سامنے 2 کلیئر جیبیں",
+   "بکل فلیپ جیب محفوظ بندش کے ساتھ",
+   "زپ جیبیں موبائل اور چھوٹی چیزوں کے لیے",
+   "سائیڈ جیب بوتل وغیرہ کے لیے",
+   "اسکول، کالج اور سفر کے لیے مناسب",
+   "3 دن چیک وارنٹی، پیکنگ ویڈیو کے ساتھ"
+  ],
+  "full_description": "Girls Backpack sage green rang mein bohat khubsurat aur stylish hai. Samne do clear pockets hain jin mein pasandeeda cheezein, cards ya sajawat rakhi ja sakti hai. Ek buckle flap pocket hai jo cheezon ko mehfooz rakhti hai, aur zip pockets mobile, wallet aur chhoti cheezon ke liye hain. Side pocket mein bottle aaram se aa jati hai. Bara main hissa kitabein, copyan aur rozana ki cheezein rakhne ke kaam aata hai. School, college, university aur chhote safar ke liye ye bag bohat munasib hai. Imported lot product hai, 3-day check warranty aur packing video ke sath. Sirf Rs 2,600 mein.",
+  "full_description_ur": "گرلز بیگ سیج گرین رنگ میں بہت خوبصورت اور اسٹائلش ہے۔ سامنے دو کلیئر جیبیں ہیں، ایک بکل فلیپ جیب اور زپ جیبیں موبائل وغیرہ کے لیے ہیں۔ سائیڈ جیب میں بوتل آ جاتی ہے۔ بڑا حصہ کتابیں اور روزانہ کی چیزیں رکھنے کے لیے ہے۔ اسکول، کالج اور سفر کے لیے مناسب ہے۔ 3 دن چیک وارنٹی اور پیکنگ ویڈیو کے ساتھ، صرف 2,600 روپے میں۔",
+  "detailed_specs": [
+   "Type: Girls Backpack",
+   "Colour: Sage Green",
+   "Front: 2 clear pockets + buckle flap pocket",
+   "Pockets: Zip pockets, side pocket",
+   "Warranty: 3-Day Check Warranty"
+  ],
+  "detailed_specs_ur": [
+   "قسم: گرلز بیگ",
+   "رنگ: سیج گرین",
+   "سامنے: 2 کلیئر جیبیں + بکل فلیپ جیب",
+   "جیبیں: زپ جیبیں، سائیڈ جیب",
+   "وارنٹی: 3 دن چیک وارنٹی"
+  ],
+  "images": [
+   "assets/82-girls-backpack-sage-green-1.jpg",
+   "assets/82-girls-backpack-sage-green-2.jpg",
+   "assets/82-girls-backpack-sage-green-3.jpg",
+   "assets/82-girls-backpack-sage-green-4.jpg",
+   "assets/82-girls-backpack-sage-green-5.jpg",
+   "assets/82-girls-backpack-sage-green-6.jpg"
+  ],
+  "image_file": "assets/82-girls-backpack-sage-green-1.jpg"
+ },
+ {
   "id": 81,
   "name": "TOTAL Backpack Bag Brown Beige Front Zip",
   "price": 800,
