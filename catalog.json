@@ -1,5 +1,63 @@
 [
  {
+  "id": 83,
+  "name": "Five Star Geometry Math Set Metal Tin Box",
+  "price": 650,
+  "old_price": 1200,
+  "lot_tag": "Imported Lot",
+  "category": "Kids",
+  "in_stock": true,
+  "is_sample": false,
+  "specs": [
+   "Metal Tin Box • Compass • Set Squares • Ruler • Sharpener"
+  ],
+  "tagline": "School Ke Liye Mukammal Set",
+  "tagline_ur": "اسکول کے لیے مکمل سیٹ",
+  "description": "Five Star geometry math set mazboot metal tin box mein — compass, neelay set squares, ruler aur sharpener ke sath. School, college aur geometry ke kaam ke liye mukammal set.",
+  "description_ur": "فائیو اسٹار جیومیٹری میتھ سیٹ مضبوط میٹل ٹن باکس میں — کمپاس، نیلے سیٹ اسکوائرز، رولر اور شارپنر کے ساتھ۔ اسکول، کالج اور جیومیٹری کے کام کے لیے مکمل سیٹ۔",
+  "highlights": [
+   "Five Star Math Set, metal tin box",
+   "Compass aur divider shamil",
+   "Neelay set squares aur ruler",
+   "Sharpener bhi set mein",
+   "School aur college ke liye munasib",
+   "3-day check warranty, packing video ke sath"
+  ],
+  "highlights_ur": [
+   "فائیو اسٹار میتھ سیٹ، میٹل ٹن باکس",
+   "کمپاس اور ڈیوائیڈر شامل",
+   "نیلے سیٹ اسکوائرز اور رولر",
+   "شارپنر بھی سیٹ میں",
+   "اسکول اور کالج کے لیے مناسب",
+   "3 دن چیک وارنٹی، پیکنگ ویڈیو کے ساتھ"
+  ],
+  "full_description": "Five Star Geometry Math Set mazboot metal tin box mein aata hai, jis par Math Set wazeh likha hai. Box ke andar compass, divider, neelay rang ke set squares, ruler, sharpener aur geometry ke zaroori auzaar tarteeb se rakhe hain. School ke bachon, college students aur drawing/geometry ke kaam ke liye ye mukammal set bohat kaam ka hai. Metal box ki wajah se tamam cheezein mehfooz rehti hain aur bag mein aasani se rakhi ja sakti hain. Imported lot product hai, 3-day check warranty aur packing video ke sath. Sirf Rs 650 mein.",
+  "full_description_ur": "فائیو اسٹار جیومیٹری میتھ سیٹ مضبوط میٹل ٹن باکس میں آتا ہے۔ باکس کے اندر کمپاس، ڈیوائیڈر، نیلے رنگ کے سیٹ اسکوائرز، رولر، شارپنر اور جیومیٹری کے ضروری اوزار ترتیب سے رکھے ہیں۔ اسکول کے بچوں، کالج کے طلبہ اور ڈرائنگ کے کام کے لیے یہ مکمل سیٹ بہت کام کا ہے۔ میٹل باکس کی وجہ سے تمام چیزیں محفوظ رہتی ہیں۔ 3 دن چیک وارنٹی اور پیکنگ ویڈیو کے ساتھ، صرف 650 روپے میں۔",
+  "detailed_specs": [
+   "Brand: Five Star",
+   "Type: Geometry Math Set",
+   "Box: Metal Tin",
+   "Includes: Compass, Set Squares, Ruler, Sharpener",
+   "Warranty: 3-Day Check Warranty"
+  ],
+  "detailed_specs_ur": [
+   "برانڈ: فائیو اسٹار",
+   "قسم: جیومیٹری میتھ سیٹ",
+   "باکس: میٹل ٹن",
+   "شامل: کمپاس، سیٹ اسکوائرز، رولر، شارپنر",
+   "وارنٹی: 3 دن چیک وارنٹی"
+  ],
+  "images": [
+   "assets/83-five-star-geometry-set-1.jpg",
+   "assets/83-five-star-geometry-set-2.jpg",
+   "assets/83-five-star-geometry-set-3.jpg",
+   "assets/83-five-star-geometry-set-4.jpg",
+   "assets/83-five-star-geometry-set-5.jpg",
+   "assets/83-five-star-geometry-set-6.jpg"
+  ],
+  "image_file": "assets/83-five-star-geometry-set-1.jpg"
+ },
+ {
   "id": 82,
   "name": "Girls Backpack Sage Green Clear Pocket",
   "price": 2600,
