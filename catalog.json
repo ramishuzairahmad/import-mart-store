@@ -1,5 +1,67 @@
 [
  {
+  "id": 85,
+  "name": "Dyson Supersonic Hair Dryer Iron/Fuchsia Flyaway Attachment",
+  "price": 7000,
+  "old_price": 95000,
+  "lot_tag": "Imported Lot",
+  "category": "Beauty",
+  "in_stock": true,
+  "is_sample": false,
+  "specs": [
+   "Iron/Fuchsia • Flyaway Attachment • Intelligent Heat Control"
+  ],
+  "tagline": "Fast Drying, Smooth Finish",
+  "tagline_ur": "تیز ڈرائینگ، اسموتھ فنش",
+  "description": "Dyson Supersonic Hair Dryer Iron/Fuchsia khubsurat design ke sath — flyaway attachment smooth, shiny finish ke liye, intelligent heat control aur magnetic attachments.",
+  "description_ur": "ڈائسن سپرسونک ہیئر ڈرائر آئرن/فوشیا خوبصورت ڈیزائن کے ساتھ — فلائی اوے اٹیچمنٹ اسموتھ، چمکدار فنش کے لیے، انٹیلیجنٹ ہیٹ کنٹرول اور میگنیٹک اٹیچمنٹس۔",
+  "highlights": [
+   "Dyson Supersonic Iron/Fuchsia design",
+   "Flyaway attachment smooth finish ke liye",
+   "Intelligent heat control",
+   "Magnetic styling attachments",
+   "3 speed aur 4 heat settings, cold shot",
+   "3-day check warranty, packing video ke sath"
+  ],
+  "highlights_ur": [
+   "ڈائسن سپرسونک آئرن/فوشیا ڈیزائن",
+   "فلائی اوے اٹیچمنٹ اسموتھ فنش کے لیے",
+   "انٹیلیجنٹ ہیٹ کنٹرول",
+   "میگنیٹک اسٹائلنگ اٹیچمنٹس",
+   "3 اسپیڈ اور 4 ہیٹ سیٹنگز، کولڈ شاٹ",
+   "3 دن چیک وارنٹی، پیکنگ ویڈیو کے ساتھ"
+  ],
+  "full_description": "Dyson Supersonic Hair Dryer Iron/Fuchsia premium hair styling ke liye mashhoor design hai. Flyaway attachment flyaways ko longer hair ke neeche chhupa kar smooth, shiny finish deta hai. Intelligent heat control airflow temperature measure kar ke extreme heat se bachane mein madad karta hai. Magnetic attachments asaani se lagte aur rotate hote hain. 3 precise speed settings, 4 heat settings aur cold shot styling set karne ke liye. Imported lot product hai, 3-day check warranty aur packing video ke sath. Sirf Rs 7,000 mein.",
+  "full_description_ur": "ڈائسن سپرسونک ہیئر ڈرائر آئرن/فوشیا پریمیم ہیئر اسٹائلنگ کے لیے مشہور ڈیزائن ہے۔ فلائی اوے اٹیچمنٹ فلائی اویز کو لمبے بالوں کے نیچے چھپا کر اسموتھ، چمکدار فنش دیتا ہے۔ انٹیلیجنٹ ہیٹ کنٹرول اور میگنیٹک اٹیچمنٹس کے ساتھ۔ درآمدی لاٹ پروڈکٹ ہے، 3 دن چیک وارنٹی اور پیکنگ ویڈیو کے ساتھ۔ صرف 7,000 روپے میں۔",
+  "detailed_specs": [
+   "Brand: Dyson",
+   "Model: Supersonic Hair Dryer",
+   "Colour: Iron/Fuchsia",
+   "Attachment: Flyaway Attachment",
+   "Settings: 3 Speed, 4 Heat, Cold Shot",
+   "Heat Control: Intelligent",
+   "Warranty: 3-Day Check Warranty"
+  ],
+  "detailed_specs_ur": [
+   "برانڈ: ڈائسن",
+   "ماڈل: سپرسونک ہیئر ڈرائر",
+   "رنگ: آئرن/فوشیا",
+   "اٹیچمنٹ: فلائی اوے اٹیچمنٹ",
+   "سیٹنگز: 3 اسپیڈ، 4 ہیٹ، کولڈ شاٹ",
+   "وارنٹی: 3 دن چیک وارنٹی"
+  ],
+  "images": [
+   "assets/85-dyson-supersonic-1.jpg",
+   "assets/85-dyson-supersonic-2.jpg",
+   "assets/85-dyson-supersonic-3.jpg",
+   "assets/85-dyson-supersonic-4.jpg",
+   "assets/85-dyson-supersonic-5.jpg",
+   "assets/85-dyson-supersonic-6.jpg",
+   "assets/85-dyson-supersonic-7.jpg"
+  ],
+  "image_file": "assets/85-dyson-supersonic-1.jpg"
+ },
+ {
   "id": 84,
   "name": "Klipsch T5 True Wireless Earbuds Bluetooth Charging Case",
   "price": 3000,
