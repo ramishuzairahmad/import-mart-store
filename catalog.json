@@ -1,5 +1,62 @@
 [
  {
+  "id": 86,
+  "name": "Hoodie Black White Splash Print White Hood Kangaroo Pocket 3XL",
+  "price": 1850,
+  "old_price": 3500,
+  "lot_tag": "Imported Lot",
+  "category": "Fashion",
+  "in_stock": true,
+  "is_sample": false,
+  "specs": [
+   "3XL Only • Black/White Splash • Kangaroo Pocket"
+  ],
+  "tagline": "Bold Splash, Cozy Hood",
+  "tagline_ur": "بولڈ اسپلیش، آرام دہ ہڈ",
+  "description": "Black aur white splash print hoodie, safed hood aur drawstrings, samne kangaroo pocket — sirf 3XL size available hai.",
+  "description_ur": "سیاہ اور سفید اسپلیش پرنٹ ہڈی، سفید ہڈ اور ڈرا اسٹرنگز، سامنے کینگرو پاکٹ — صرف 3XL سائز دستیاب ہے۔",
+  "highlights": [
+   "Black/white splash print design",
+   "White hood with drawstrings",
+   "Front kangaroo pocket",
+   "Ribbed cuffs aur hem",
+   "Size: 3XL only",
+   "3-day check warranty, packing video ke sath"
+  ],
+  "highlights_ur": [
+   "سیاہ/سفید اسپلیش پرنٹ ڈیزائن",
+   "ڈرا اسٹرنگز کے ساتھ سفید ہڈ",
+   "سامنے کینگرو پاکٹ",
+   "ربڈ کفس اور ہیم",
+   "سائز: صرف 3XL",
+   "3 دن چیک وارنٹی، پیکنگ ویڈیو کے ساتھ"
+  ],
+  "full_description": "Hoodie Black White Splash Print khubsurat bold look ke sath hai — oopar black splash design, neeche white, safed hood aur drawstrings. Samne bari kangaroo pocket hath garam rakhne aur chhoti cheezein rakhne ke liye, ribbed cuffs aur hem neat fit dete hain. Sirf 3XL size available hai, order se pehle size confirm kar lein. Imported lot product hai, 3-day check warranty aur packing video ke sath. Sirf Rs 1,850 mein.",
+  "full_description_ur": "سیاہ سفید اسپلیش پرنٹ ہڈی خوبصورت بولڈ لک کے ساتھ ہے — اوپر سیاہ اسپلیش ڈیزائن، نیچے سفید، سفید ہڈ اور ڈرا اسٹرنگز۔ سامنے بڑی کینگرو پاکٹ، ربڈ کفس اور ہیم۔ صرف 3XL سائز دستیاب ہے، آرڈر سے پہلے سائز کی تصدیق کر لیں۔ درآمدی لاٹ پروڈکٹ ہے، 3 دن چیک وارنٹی اور پیکنگ ویڈیو کے ساتھ۔ صرف 1,850 روپے میں۔",
+  "detailed_specs": [
+   "Product: Hoodie",
+   "Colour: Black / White Splash Print",
+   "Hood: White, Drawstrings",
+   "Pocket: Front Kangaroo Pocket",
+   "Size: 3XL Only",
+   "Cuffs/Hem: Ribbed",
+   "Warranty: 3-Day Check Warranty"
+  ],
+  "detailed_specs_ur": [
+   "پروڈکٹ: ہڈی",
+   "رنگ: سیاہ / سفید اسپلیش پرنٹ",
+   "ہڈ: سفید، ڈرا اسٹرنگز",
+   "پاکٹ: سامنے کینگرو پاکٹ",
+   "سائز: صرف 3XL",
+   "کفس/ہیم: ربڈ",
+   "وارنٹی: 3 دن چیک وارنٹی"
+  ],
+  "images": [
+   "assets/86-hoodie-3xl-1.jpg"
+  ],
+  "image_file": "assets/86-hoodie-3xl-1.jpg"
+ },
+ {
   "id": 85,
   "name": "Dyson Supersonic Hair Dryer Iron/Fuchsia Flyaway Attachment",
   "price": 7000,
