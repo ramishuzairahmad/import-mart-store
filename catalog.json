@@ -1,5 +1,64 @@
 [
   {
+    "id": 89,
+    "name": "Shirt Blue Yellow Check Flannel XL Only",
+    "price": 1950,
+    "old_price": 3900,
+    "lot_tag": "Imported Lot",
+    "category": "Fashion",
+    "in_stock": true,
+    "is_sample": false,
+    "specs": [
+      "XL Only • Blue/Yellow Check • Flannel",
+      "Long Sleeves • Chest Pocket"
+    ],
+    "tagline": "Classic Check, Cozy Flannel",
+    "tagline_ur": "کلاسک چیک، آرام دہ فلینل",
+    "description": "Blue aur yellow check flannel shirt, sirf XL size mein. Collar, button front, lambi aasteen aur seenay par pocket ke saath — sard mausam aur rozana casual pehnaway ke liye khubsurat check design.",
+    "description_ur": "نیلے اور پیلے چیک والی فلینل شرٹ، صرف XL سائز میں۔ کالر، بٹن فرنٹ، لمبی آستین اور سینے پر پاکٹ کے ساتھ — سرد موسم اور روزانہ کیژول پہناوے کے لیے خوبصورت چیک ڈیزائن۔",
+    "highlights": [
+      "Blue/yellow bara check design, tasveer wala exact piece",
+      "Sirf XL size available hai",
+      "Collar aur button front style",
+      "Seenay par ek pocket",
+      "Lambi aasteen, sard mausam ke liye munasib",
+      "3-day check warranty, packing video ke saath"
+    ],
+    "highlights_ur": [
+      "نیلا/پیلا بڑا چیک ڈیزائن، تصویر والا exact پیس",
+      "صرف XL سائز دستیاب ہے",
+      "کالر اور بٹن فرنٹ اسٹائل",
+      "سینے پر ایک پاکٹ",
+      "لمبی آستین، سرد موسم کے لیے مناسب",
+      "3 دن چیک وارنٹی، پیکنگ ویڈیو کے ساتھ"
+    ],
+    "full_description": "Ye blue aur yellow check flannel shirt hai jo sirf XL size mein available hai. Tasveer mein saaf nazar aane wala bara check pattern, collar, safed buttonon wala front, seenay par pocket aur lambi aasteen is ka classic casual look banate hain. Jeans ya trouser ke saath sard mausam mein aaram-deh pehnaway ke liye munasib hai. Note: sirf XL size hai, doosra size ya rang available nahi. Order se pehle apna size confirm kar lein. Rang roshni aur screen ki wajah se tasveer se mamuli mukhtalif lag sakta hai. Dhulai ke liye halka detergent istemal karein aur ulta kar ke sukhayein taake rang aur check design dair tak theek rahe.",
+    "full_description_ur": "یہ نیلے اور پیلے چیک والی فلینل شرٹ ہے جو صرف XL سائز میں دستیاب ہے۔ تصویر میں صاف نظر آنے والا بڑا چیک پیٹرن، کالر، سفید بٹنوں والا فرنٹ، سینے پر پاکٹ اور لمبی آستین اس کا کلاسک کیژول لک بناتے ہیں۔ جینز یا ٹراؤزر کے ساتھ سرد موسم میں آرام دہ پہناوے کے لیے مناسب ہے۔ نوٹ: صرف XL سائز ہے، دوسرا سائز یا رنگ دستیاب نہیں۔ آرڈر سے پہلے اپنا سائز کنفرم کر لیں۔ رنگ روشنی اور اسکرین کی وجہ سے تصویر سے معمولی مختلف لگ سکتا ہے۔ دھلائی کے لیے ہلکا ڈیٹرجنٹ استعمال کریں اور الٹا کر کے سکھائیں تاکہ رنگ اور چیک ڈیزائن دیر تک ٹھیک رہے۔",
+    "detailed_specs": [
+      "Product: Check Flannel Shirt",
+      "Colour: Blue and yellow check",
+      "Size: XL only",
+      "Style: Collar, button front",
+      "Sleeves: Long sleeves",
+      "Pocket: One chest pocket"
+    ],
+    "detailed_specs_ur": [
+      "پروڈکٹ: چیک فلینل شرٹ",
+      "رنگ: نیلا اور پیلا چیک",
+      "سائز: صرف XL",
+      "اسٹائل: کالر، بٹن فرنٹ",
+      "آستین: لمبی آستین",
+      "پاکٹ: سینے پر ایک پاکٹ"
+    ],
+    "images": [
+      "assets/89-shirt-xl-check-1.jpg",
+      "assets/89-shirt-xl-check-2.jpg",
+      "assets/89-shirt-xl-check-3.jpg",
+      "assets/89-shirt-xl-check-4.jpg"
+    ],
+    "image_file": "assets/89-shirt-xl-check-1.jpg"
+  },
+  {
     "id": 88,
     "name": "Handheld Ball Massager 5 Metal Roller Balls",
     "price": 700,
