@@ -1,0 +1,20 @@
+/* Import Mart transitions: existing elements only, transform/opacity only. */
+.im-magnetic{transition:transform .25s cubic-bezier(.22,1,.36,1)!important;transform:translate(var(--im-mx,0),var(--im-my,0))}
+.im-magnetic:active{transform:translate(var(--im-mx,0),var(--im-my,0)) scale(.97)}
+.im-tabs{position:relative}
+.im-tabs::after{content:"";position:absolute;left:0;top:0;width:var(--im-pill-w,0);height:var(--im-pill-h,0);border-radius:999px;box-shadow:inset 0 0 0 2px rgba(217,119,6,.55);pointer-events:none;opacity:var(--im-pill-o,0);transform:translate(var(--im-pill-x,0),var(--im-pill-y,0));transition:transform .38s cubic-bezier(.22,1,.36,1),width .38s cubic-bezier(.22,1,.36,1),height .38s,opacity .2s;z-index:2}
+.im-tabs>button{transition:background-color .3s,color .3s,transform .25s cubic-bezier(.22,1,.36,1)}
+.im-search-expand{transform-origin:right center;animation:imSearch .38s cubic-bezier(.22,1,.36,1) both}
+@keyframes imSearch{from{opacity:0;transform:scaleX(.72)}to{opacity:1;transform:scaleX(1)}}
+.im-enter{animation:imEnter .42s cubic-bezier(.22,1,.36,1) both;animation-delay:var(--im-delay,0ms)}
+@keyframes imEnter{from{opacity:0;transform:translateY(10px) scale(.985)}to{opacity:1;transform:none}}
+.im-origin{transform-origin:var(--im-ox,50%) var(--im-oy,0);animation:imOrigin .32s cubic-bezier(.22,1,.36,1) both}
+@keyframes imOrigin{from{opacity:0;transform:scale(.96) translateY(6px)}to{opacity:1;transform:none}}
+article.im-tilt{transition:transform .22s cubic-bezier(.22,1,.36,1);transform:perspective(900px) rotateX(var(--im-rx,0deg)) rotateY(var(--im-ry,0deg)) translateY(var(--im-ty,0));will-change:transform}
+.im-heart{position:relative;overflow:visible!important}
+.im-heart.im-liquid{animation:imLiquid .62s cubic-bezier(.22,1,.36,1)}
+.im-heart.im-liquid::after{content:"";position:absolute;inset:2px;border-radius:999px;border:2px solid rgba(225,29,72,.65);pointer-events:none;animation:imRipple .62s ease-out both}
+@keyframes imLiquid{0%{transform:scale(1)}30%{transform:scale(1.28,.82)}55%{transform:scale(.88,1.18)}75%{transform:scale(1.08,.96)}100%{transform:scale(1)}}
+@keyframes imRipple{from{opacity:.9;transform:scale(.7)}to{opacity:0;transform:scale(1.9)}}
+@media(hover:none){button,a{-webkit-tap-highlight-color:transparent}}
+@media(prefers-reduced-motion:reduce){.im-magnetic,.im-tabs::after,.im-tabs>button,article.im-tilt{transition:none!important}.im-search-expand,.im-enter,.im-origin,.im-heart.im-liquid,.im-heart.im-liquid::after{animation:none!important}}
