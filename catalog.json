@@ -1,5 +1,71 @@
 [
  {
+  "id": 97,
+  "name": "ASDA Air Compressor 12V 150 PSI Car Tyre Inflator",
+  "price": 4000,
+  "old_price": 4999,
+  "lot_tag": "Imported Lot",
+  "category": "Tools",
+  "in_stock": true,
+  "is_sample": false,
+  "specs": [
+   "12V Car Socket • Up to 150 PSI",
+   "3m Power Cord • Pressure Gauge"
+  ],
+  "tagline": "150 PSI, 12V Car Socket",
+  "tagline_ur": "150 پی ایس آئی، 12 وولٹ کار ساکٹ",
+  "description": "ASDA Air Compressor car ke tyre mein hawa bharne ke liye compact aur mazboot saathi hai. Yeh standard 12V car power socket se chalta hai, pressure gauge 150 PSI tak measure karta hai, 3 metre lambi power cord aur 45cm air hose ke sath aata hai. Handy on/off switch se istemal asaan hai — safar mein emergency ke liye gaari mein lazmi rakhein.",
+  "description_ur": "ایسڈا ایئر کمپریسر کار کے ٹائر میں ہوا بھرنے کے لیے کمپیکٹ اور مضبوط ساتھی ہے۔ یہ معیاری 12 وولٹ کار پاور ساکٹ سے چلتا ہے، پریشر گیج 150 پی ایس آئی تک ناپتا ہے، 3 میٹر لمبی پاور کورڈ اور 45 سینٹی میٹر ایئر ہوز کے ساتھ آتا ہے۔ آسان آن/آف سوئچ سے استعمال آسان ہے — سفر میں ایمرجنسی کے لیے گاڑی میں لازمی رکھیں۔",
+  "highlights": [
+   "Pressure gauge 150 PSI tak measure karta hai",
+   "Standard 12V car power socket se chalta hai",
+   "3 metre lambi power cord — charon tyre tak asani se pahunche",
+   "45cm air hose, mazboot braided pipe",
+   "Handy on/off switch, istemal mein asaan",
+   "Compact size — gaari ki diggi mein asani se rakhein",
+   "3-day check warranty, packing video ke sath"
+  ],
+  "highlights_ur": [
+   "پریشر گیج 150 پی ایس آئی تک ناپتا ہے",
+   "معیاری 12 وولٹ کار پاور ساکٹ سے چلتا ہے",
+   "3 میٹر لمبی پاور کورڈ — چاروں ٹائر تک آسانی سے پہنچے",
+   "45 سینٹی میٹر ایئر ہوز، مضبوط بریڈڈ پائپ",
+   "آسان آن/آف سوئچ، استعمال میں آسان",
+   "کمپیکٹ سائز — گاڑی کی ڈگی میں آسانی سے رکھیں",
+   "3 دن چیک وارنٹی، پیکنگ ویڈیو کے ساتھ"
+  ],
+  "full_description": "ASDA Air Compressor un drivers ke liye hai jo safar mein tyre ki hawa kam honay par pareshan nahi hona chahte. Compressor ko gaari ke standard 12V power socket mein lagayein, air hose tyre valve par lagayein aur on/off switch dabayein — pressure gauge par PSI saaf nazar aata hai jo 150 PSI tak measure karta hai. 3 metre lambi power cord ki wajah se compressor charon tyron tak asani se pahunch jata hai aur 45cm air hose valve tak rasai asaan banati hai. Compact aur halka design diggi ya seat ke neeche rakhne ke liye behtareen hai. Note: 150 PSI gauge ki zyada se zyada reading hai, tyre mein hawa hamesha gaari ki recommended PSI ke mutabiq bharein. Imported lot hai, box par ASDA branding saaf hai.",
+  "full_description_ur": "ایسڈا ایئر کمپریسر ان ڈرائیوروں کے لیے ہے جو سفر میں ٹائر کی ہوا کم ہونے پر پریشان نہیں ہونا چاہتے۔ کمپریسر کو گاڑی کے معیاری 12 وولٹ پاور ساکٹ میں لگائیں، ایئر ہوز ٹائر والو پر لگائیں اور آن/آف سوئچ دبائیں — پریشر گیج پر پی ایس آئی صاف نظر آتا ہے جو 150 پی ایس آئی تک ناپتا ہے۔ 3 میٹر لمبی پاور کورڈ کی وجہ سے کمپریسر چاروں ٹائروں تک آسانی سے پہنچ جاتا ہے اور 45 سینٹی میٹر ایئر ہوز والو تک رسائی آسان بناتی ہے۔ کمپیکٹ اور ہلکا ڈیزائن ڈگی یا سیٹ کے نیچے رکھنے کے لیے بہترین ہے۔ نوٹ: 150 پی ایس آئی گیج کی زیادہ سے زیادہ ریڈنگ ہے، ٹائر میں ہوا ہمیشہ گاڑی کی تجویز کردہ پی ایس آئی کے مطابق بھریں۔ امپورٹڈ لاٹ ہے، باکس پر ایسڈا برانڈنگ صاف ہے۔",
+  "detailed_specs": [
+   "Brand: ASDA",
+   "Type: 12V car air compressor / tyre inflator",
+   "Pressure gauge: measures up to 150 PSI",
+   "Power: standard 12V car power socket",
+   "Power cord: 3 metres",
+   "Air hose: 45cm",
+   "Switch: handy on/off switch",
+   "Colour: Black",
+   "Warranty: 3-day check warranty"
+  ],
+  "detailed_specs_ur": [
+   "برانڈ: ایسڈا",
+   "قسم: 12 وولٹ کار ایئر کمپریسر / ٹائر انفلیٹر",
+   "پریشر گیج: 150 پی ایس آئی تک ناپتا ہے",
+   "پاور: معیاری 12 وولٹ کار پاور ساکٹ",
+   "پاور کورڈ: 3 میٹر",
+   "ایئر ہوز: 45 سینٹی میٹر",
+   "سوئچ: آسان آن/آف سوئچ",
+   "رنگ: کالا",
+   "وارنٹی: 3 دن چیک وارنٹی"
+  ],
+  "images": [
+   "assets/97-asda-air-compressor-1.jpg",
+   "assets/97-asda-air-compressor-2.jpg",
+   "assets/97-asda-air-compressor-3.jpg"
+  ],
+  "image_file": "assets/97-asda-air-compressor-1.jpg"
+ },
+ {
   "id": 96,
   "name": "J2 Wireless Earphone Turquoise Bluetooth 5.3 LED Display Deep Bass",
   "price": 1650,
