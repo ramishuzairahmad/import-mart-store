@@ -1,5 +1,99 @@
 [
  {
+  "id": 98,
+  "name": "KTX-1998 Wireless Speaker Orange LED Light Bluetooth",
+  "price": 1800,
+  "old_price": 2999,
+  "lot_tag": "Imported Lot",
+  "category": "Electronics",
+  "in_stock": true,
+  "is_sample": false,
+  "specs": [
+   "Wireless Bluetooth Speaker",
+   "LED Light • Portable Design"
+  ],
+  "tagline": "LED Light, Portable Wireless Sound",
+  "tagline_ur": "ایل ای ڈی لائٹ، پورٹیبل وائرلیس ساؤنڈ",
+  "description": "KTX-1998 Wireless Speaker narangi rang mein hai, jis par LED light jalti hai aur mahol khubsurat ban jata hai. Wireless connection se mobile ke sath asani se jurr jata hai, halka aur portable design hai — kamra, safar ya chhoti mehfil ke liye behtareen saathi.",
+  "description_ur": "کے ٹی ایکس 1998 وائرلیس اسپیکر نارنجی رنگ میں ہے، جس پر ایل ای ڈی لائٹ جلتی ہے اور ماحول خوبصورت بن جاتا ہے۔ وائرلیس کنکشن سے موبائل کے ساتھ آسانی سے جڑ جاتا ہے، ہلکا اور پورٹیبل ڈیزائن ہے — کمرہ، سفر یا چھوٹی محفل کے لیے بہترین ساتھی۔",
+  "highlights": [
+   "Wireless speaker, mobile se asani se connect",
+   "LED light jo music ke sath mahol banaye",
+   "Narangi rang, khubsurat diagonal grill design",
+   "Halka portable size, haath mein asani se pakrein",
+   "Kamra, safar aur chhoti mehfil ke liye behtareen",
+   "3-day check warranty, packing video ke sath"
+  ],
+  "highlights_ur": [
+   "وائرلیس اسپیکر، موبائل سے آسانی سے کنیکٹ",
+   "ایل ای ڈی لائٹ جو میوزک کے ساتھ ماحول بنائے",
+   "نارنجی رنگ، خوبصورت ڈیزائن",
+   "ہلکا پورٹیبل سائز",
+   "کمرہ، سفر اور چھوٹی محفل کے لیے بہترین",
+   "3 دن چیک وارنٹی، پیکنگ ویڈیو کے ساتھ"
+  ],
+  "full_description": "KTX-1998 Wireless Speaker un logon ke liye hai jo chhote size mein mazaydar awaz aur roshni dono chahte hain. Speaker ka narangi rang aur diagonal grill design dekhne mein khubsurat hai, aur LED light on honay par poora speaker roshan ho jata hai jo raat ke waqt khaas tor par dilkash lagta hai. Wireless connection ki wajah se taaron ki pareshaani nahi, mobile se connect karein aur apni pasandeeda awaz sunain. Halka aur portable honay ki wajah se isay kamray, gaari ya safar mein asani se le jaya ja sakta hai. Imported lot hai, model KTX-1998 box par saaf likha hai.",
+  "full_description_ur": "کے ٹی ایکس 1998 وائرلیس اسپیکر ان لوگوں کے لیے ہے جو چھوٹے سائز میں مزے دار آواز اور روشنی دونوں چاہتے ہیں۔ اسپیکر کا نارنجی رنگ اور ڈیزائن دیکھنے میں خوبصورت ہے، اور ایل ای ڈی لائٹ آن ہونے پر پورا اسپیکر روشن ہو جاتا ہے۔ وائرلیس کنکشن کی وجہ سے تاروں کی پریشانی نہیں، موبائل سے کنیکٹ کریں اور اپنی پسندیدہ آواز سنیں۔ ہلکا اور پورٹیبل ہونے کی وجہ سے اسے کمرے، گاڑی یا سفر میں آسانی سے لے جایا جا سکتا ہے۔ امپورٹڈ لاٹ ہے، ماڈل باکس پر صاف لکھا ہے۔",
+  "images": [
+   "assets/98-ktx1998-speaker-1.jpg",
+   "assets/98-ktx1998-speaker-2.jpg",
+   "assets/98-ktx1998-speaker-3.jpg"
+  ],
+  "detailed_specs": [
+   [
+    "Model",
+    "KTX-1998"
+   ],
+   [
+    "Type",
+    "Wireless Speaker"
+   ],
+   [
+    "Colour",
+    "Orange"
+   ],
+   [
+    "Light",
+    "LED Light"
+   ],
+   [
+    "Design",
+    "Portable, diagonal grill"
+   ],
+   [
+    "Use",
+    "Room, travel, small gathering"
+   ]
+  ],
+  "detailed_specs_ur": [
+   [
+    "ماڈل",
+    "KTX-1998"
+   ],
+   [
+    "قسم",
+    "وائرلیس اسپیکر"
+   ],
+   [
+    "رنگ",
+    "نارنجی"
+   ],
+   [
+    "لائٹ",
+    "ایل ای ڈی لائٹ"
+   ],
+   [
+    "ڈیزائن",
+    "پورٹیبل"
+   ],
+   [
+    "استعمال",
+    "کمرہ، سفر، چھوٹی محفل"
+   ]
+  ],
+  "image_file": "assets/98-ktx1998-speaker-1.jpg"
+ },
+ {
   "id": 97,
   "name": "ASDA Air Compressor 12V 150 PSI Car Tyre Inflator",
   "price": 4000,
