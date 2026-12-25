@@ -1,5 +1,208 @@
 [
  {
+  "id": 102,
+  "name": "QCF Diamond Blocks Elizabeth Tower Gift Series NO.9880 Building Blocks",
+  "price": 800,
+  "old_price": 1600,
+  "lot_tag": "Imported Lot",
+  "category": "Kids",
+  "in_stock": true,
+  "is_sample": false,
+  "specs": [
+   "Elizabeth Tower Model",
+   "Ages 6+"
+  ],
+  "tagline": "Build Elizabeth Tower",
+  "tagline_ur": "الیزبتھ ٹاور بنائیں",
+  "description": "QCF Diamond Blocks Gift Series ka Elizabeth Tower building blocks set, NO.9880. Chhote rang birange blocks jor kar London ke mashhoor Elizabeth Tower ka model khud banayein. Box par ages 6+ aur safe non-toxic likha hai. Bachon ke liye mazaydar gift aur ghar ki sajawat ke liye khoobsurat model.",
+  "description_ur": "کیو سی ایف ڈائمنڈ بلاکس گفٹ سیریز کا الیزبتھ ٹاور بلڈنگ بلاکس سیٹ، نمبر 9880۔ چھوٹے رنگ برنگے بلاکس جوڑ کر لندن کے مشہور الیزبتھ ٹاور کا ماڈل خود بنائیں۔ ڈبے پر عمر 6 سال سے اوپر اور محفوظ غیر زہریلا لکھا ہے۔ بچوں کے لیے مزیدار تحفہ اور گھر کی سجاوٹ کے لیے خوبصورت ماڈل۔",
+  "highlights": [
+   "QCF Diamond Blocks Gift Series",
+   "Elizabeth Tower model khud banayein",
+   "Model NO.9880",
+   "Ages 6+",
+   "Box par safe non-toxic likha hai",
+   "Gift ke liye behtareen",
+   "3-day check warranty, packing video ke sath"
+  ],
+  "highlights_ur": [
+   "کیو سی ایف ڈائمنڈ بلاکس گفٹ سیریز",
+   "الیزبتھ ٹاور ماڈل خود بنائیں",
+   "ماڈل نمبر 9880",
+   "عمر 6 سال سے اوپر",
+   "ڈبے پر محفوظ غیر زہریلا لکھا ہے",
+   "تحفے کے لیے بہترین",
+   "3 دن چیک وارنٹی، پیکنگ ویڈیو کے ساتھ"
+  ],
+  "full_description": "Ye QCF Diamond Blocks Gift Series ka Elizabeth Tower set hai, model NO.9880. Box ki tasveer mein bana hua model saaf nazar aa raha hai: peela clock tower, neeli chhat, sath wali building, hari base aur chhoti lal bus. Blocks jor kar yehi model tayyar hota hai, jo bachon ke khel ke sath sath table ya shelf ki sajawat bhi ban jata hai. Box par ages 6+ aur 100% safe non-toxic likha hai. Chhote blocks hain, is liye chhote bachon ko baron ki nigrani mein dein. Other websites: Rs. 1,600 — Import Mart: only Rs. 800!",
+  "full_description_ur": "یہ کیو سی ایف ڈائمنڈ بلاکس گفٹ سیریز کا الیزبتھ ٹاور سیٹ ہے، ماڈل نمبر 9880۔ ڈبے کی تصویر میں بنا ہوا ماڈل صاف نظر آ رہا ہے: پیلا کلاک ٹاور، نیلی چھت، ساتھ والی عمارت، ہری بنیاد اور چھوٹی لال بس۔ بلاکس جوڑ کر یہی ماڈل تیار ہوتا ہے، جو بچوں کے کھیل کے ساتھ ساتھ میز یا شیلف کی سجاوٹ بھی بن جاتا ہے۔ ڈبے پر عمر 6 سال سے اوپر اور محفوظ غیر زہریلا لکھا ہے۔ چھوٹے بلاکس ہیں، اس لیے چھوٹے بچوں کو بڑوں کی نگرانی میں دیں۔",
+  "images": [
+   "assets/102-qcf-diamond-blocks-1.jpg",
+   "assets/102-qcf-diamond-blocks-2.jpg",
+   "assets/102-qcf-diamond-blocks-3.jpg",
+   "assets/102-qcf-diamond-blocks-4.jpg",
+   "assets/102-qcf-diamond-blocks-5.jpg",
+   "assets/102-qcf-diamond-blocks-6.jpg",
+   "assets/102-qcf-diamond-blocks-7.jpg"
+  ],
+  "detailed_specs": [
+   "Brand: QCF Diamond Blocks",
+   "Series: Gift Series",
+   "Model: Elizabeth Tower, NO.9880",
+   "Age: 6+ (box par likha hai)",
+   "Safe non-toxic (box par likha hai)",
+   "Bana hua model box ki tasveer jaisa",
+   "Chhote blocks, baron ki nigrani mein istemal karein"
+  ],
+  "detailed_specs_ur": [
+   "برانڈ: کیو سی ایف ڈائمنڈ بلاکس",
+   "سیریز: گفٹ سیریز",
+   "ماڈل: الیزبتھ ٹاور، نمبر 9880",
+   "عمر: 6 سال سے اوپر (ڈبے پر لکھا ہے)",
+   "محفوظ غیر زہریلا (ڈبے پر لکھا ہے)",
+   "بنا ہوا ماڈل ڈبے کی تصویر جیسا",
+   "چھوٹے بلاکس، بڑوں کی نگرانی میں استعمال کریں"
+  ],
+  "image_file": "assets/102-qcf-diamond-blocks-1.jpg"
+ },
+ {
+  "id": 101,
+  "name": "Fuji Labs Sonique SQ306 Premium Noise Isolating Earphones Red Ear Hooks",
+  "price": 800,
+  "old_price": 4500,
+  "lot_tag": "Imported Lot",
+  "category": "Electronics",
+  "in_stock": true,
+  "is_sample": false,
+  "specs": [
+   "10mm Titanium Drivers",
+   "Red Ear Hooks, In-Line Mic"
+  ],
+  "tagline": "Premium Sound, Secure Fit",
+  "tagline_ur": "بہترین آواز، مضبوط فٹ",
+  "description": "Fuji Labs Sonique SQ306 premium noise isolating wired earphones, red ear hooks ke sath jo kaan par mazbooti se fit rehte hain. 10mm Titanium-22 alloy drivers, aluminum alloy shell, in-line microphone aur flat tangle-resistant cable. Music aur calls dono ke liye saaf awaaz, sirf Rs 800 mein.",
+  "description_ur": "فوجی لیبز سونیک SQ306 پریمیم نوائز آئسولیٹنگ وائرڈ ایئر فونز، سرخ ایئر ہکس کے ساتھ جو کان پر مضبوطی سے فٹ رہتے ہیں۔ 10 ملی میٹر ٹائٹینیم ڈرائیورز، ایلومینیم شیل، ان لائن مائیکروفون اور فلیٹ کیبل۔ موسیقی اور کالز دونوں کے لیے صاف آواز، صرف 800 روپے میں۔",
+  "highlights": [
+   "Fuji Labs Sonique SQ306 asal model",
+   "Red ear hooks, secure aur comfortable fit",
+   "10mm Titanium-22 alloy drivers",
+   "In-line microphone, calls ke liye",
+   "Flat tangle-resistant cable",
+   "Aluminum alloy shell, mazboot body",
+   "3-day check warranty, packing video ke sath"
+  ],
+  "highlights_ur": [
+   "فوجی لیبز سونیک SQ306 اصل ماڈل",
+   "سرخ ایئر ہکس، مضبوط اور آرام دہ فٹ",
+   "10 ملی میٹر ٹائٹینیم ڈرائیورز",
+   "ان لائن مائیکروفون، کالز کے لیے",
+   "فلیٹ کیبل، الجھنے سے محفوظ",
+   "ایلومینیم شیل، مضبوط باڈی",
+   "3 دن چیک وارنٹی، پیکنگ ویڈیو کے ساتھ"
+  ],
+  "full_description": "Fuji Labs Sonique SQ306 Premium Noise Isolating Earphones red ear hooks ke sath hain, jo chalte phirte bhi kaan par mazbooti se tikay rehte hain. Is ke 10mm drivers Titanium-22 alloy se treated hain, halke aur mazboot, saaf high-fidelity awaaz ke liye. Aluminum alloy shell stylish aur durable hai, in-line mic se calls asaani se answer karein, aur flat cable tangles se bachati hai. Box par Ti nishan ke sath asal packing mein hai, tasaveer mein wahi red-hook model dikhaya gaya hai. Other websites: Rs. 4,500 — Import Mart: only Rs. 800!",
+  "full_description_ur": "فوجی لیبز سونیک SQ306 پریمیم نوائز آئسولیٹنگ ایئر فونز سرخ ایئر ہکس کے ساتھ ہیں، جو چلتے پھرتے بھی کان پر مضبوطی سے ٹکے رہتے ہیں۔ اس کے 10 ملی میٹر ڈرائیورز ٹائٹینیم الائے سے بنے ہیں، ہلکے اور مضبوط، صاف آواز کے لیے۔ ایلومینیم شیل خوبصورت اور پائیدار ہے، ان لائن مائیک سے کالز آسانی سے سنیں، اور فلیٹ کیبل الجھنے سے بچاتی ہے۔ اصل ڈبہ پیکنگ میں ہے، تصاویر میں وہی سرخ ہک والا ماڈل دکھایا گیا ہے۔",
+  "images": [
+   "assets/101-fuji-sq306-1.jpg",
+   "assets/101-fuji-sq306-2.jpg",
+   "assets/101-fuji-sq306-3.jpg",
+   "assets/101-fuji-sq306-4.jpg",
+   "assets/101-fuji-sq306-5.jpg",
+   "assets/101-fuji-sq306-6.jpg"
+  ],
+  "detailed_specs": [
+   "Brand: Fuji Labs",
+   "Model: Sonique SQ306",
+   "Type: Premium noise isolating wired earphones",
+   "Colour: Red ear hooks, silver/black housing",
+   "Driver: 10mm, Titanium-22 alloy treated",
+   "Shell: High-strength aluminum alloy, brush effect",
+   "Microphone: In-line mic for calls",
+   "Cable: Flat, tangle-resistant",
+   "Fit: Ear hooks for secure comfortable fit",
+   "Sound: Clear vocal, full treble, dynamic sound stage"
+  ],
+  "detailed_specs_ur": [
+   "برانڈ: فوجی لیبز",
+   "ماڈل: سونیک SQ306",
+   "قسم: پریمیم نوائز آئسولیٹنگ وائرڈ ایئر فونز",
+   "رنگ: سرخ ایئر ہکس، سلور اور کالا ہاؤسنگ",
+   "ڈرائیور: 10 ملی میٹر ٹائٹینیم الائے",
+   "شیل: مضبوط ایلومینیم الائے",
+   "مائیکروفون: ان لائن مائیک، کالز کے لیے",
+   "کیبل: فلیٹ، الجھنے سے محفوظ",
+   "فٹ: ایئر ہکس کے ساتھ مضبوط فٹ",
+   "آواز: صاف ووکل، مکمل ٹریبل"
+  ],
+  "image_file": "assets/101-fuji-sq306-1.jpg"
+ },
+ {
+  "id": 100,
+  "name": "Facial Soap Deal 4 Soaps Rice Glutathione Niacinamide Vitamin C",
+  "price": 400,
+  "old_price": 1250,
+  "lot_tag": "Imported Lot",
+  "category": "Beauty & Care",
+  "in_stock": true,
+  "is_sample": false,
+  "specs": [
+   "4 Facial Soaps, One Deal",
+   "Daily Face Cleansing"
+  ],
+  "tagline": "4 Soaps, One Deal",
+  "tagline_ur": "4 صابن، ایک ڈیل",
+  "description": "Char mukhtalif facial soaps ki ek deal, sab sirf Rs 400 mein: BIOAQUA Rice Extract Facial Soap; Glutathione Facial Soap; The Ordinary Niacinamide 10% + Zinc 1% Facial Soap; Kojic Acid Collagen Vitamin-C Facial Soap. Rozana munh ki safai ke liye ghar ke har fard ke liye mukhtalif choice ek hi deal mein.",
+  "description_ur": "چار مختلف فیشل صابنوں کی ایک ڈیل، سب صرف 400 روپے میں: بائیو ایکوا رائس ایکسٹریکٹ فیشل صابن؛ گلوٹاتھایون فیشل صابن؛ دی آرڈینری نیاسینامائیڈ 10 فیصد + زنک 1 فیصد فیشل صابن؛ کوجک ایسڈ کولاجن وٹامن سی فیشل صابن۔ روزانہ منہ کی صفائی کے لیے ایک ہی ڈیل میں مختلف انتخاب۔",
+  "highlights": [
+   "Charon soaps ek deal mein, sirf Rs 400",
+   "BIOAQUA Rice Extract Facial Soap",
+   "Glutathione Facial Soap",
+   "The Ordinary Niacinamide 10% + Zinc 1% Facial Soap",
+   "Kojic Acid Collagen Vitamin-C Facial Soap",
+   "Rozana face cleansing ke liye",
+   "3-day check warranty, packing video ke sath"
+  ],
+  "highlights_ur": [
+   "چاروں صابن ایک ڈیل میں، صرف 400 روپے",
+   "بائیو ایکوا رائس ایکسٹریکٹ فیشل صابن",
+   "گلوٹاتھایون فیشل صابن",
+   "دی آرڈینری نیاسینامائیڈ 10 فیصد + زنک 1 فیصد فیشل صابن",
+   "کوجک ایسڈ کولاجن وٹامن سی فیشل صابن",
+   "روزانہ منہ کی صفائی کے لیے",
+   "3 دن چیک وارنٹی، پیکنگ ویڈیو کے ساتھ"
+  ],
+  "full_description": "Ye 4 facial soaps ki deal hai jis mein char mukhtalif soaps shamil hain: BIOAQUA Rice Extract Facial Soap, Glutathione Facial Soap, The Ordinary Niacinamide 10% + Zinc 1% Facial Soap aur Kojic Acid Collagen Vitamin-C Facial Soap. Har soap apni asal box packing mein hai, tasaveer mein wahi boxes dikhaye gaye hain jo bheje jayenge. Rozana subah shaam munh dhone ke liye istemal karein; pehli martaba istemal se pehle chhota sa patch test kar lein aur aankhon se bachayein. Koi tibbi ya rang gora karne ka dawa nahi kiya jata, ye sirf rozana safai ke soaps hain. Other websites: Rs. 1,250 — Import Mart: only Rs. 400!",
+  "full_description_ur": "یہ 4 فیشل صابنوں کی ڈیل ہے جس میں چار مختلف صابن شامل ہیں: بائیو ایکوا رائس ایکسٹریکٹ، گلوٹاتھایون، دی آرڈینری نیاسینامائیڈ 10 فیصد + زنک 1 فیصد اور کوجک ایسڈ کولاجن وٹامن سی فیشل صابن۔ ہر صابن اپنی اصل ڈبہ پیکنگ میں ہے، تصاویر میں وہی ڈبے دکھائے گئے ہیں جو بھیجے جائیں گے۔ روزانہ صبح شام منہ دھونے کے لیے استعمال کریں؛ پہلی مرتبہ استعمال سے پہلے چھوٹا سا پیچ ٹیسٹ کر لیں اور آنکھوں سے بچائیں۔ کوئی طبی دعویٰ نہیں کیا جاتا، یہ صرف روزانہ صفائی کے صابن ہیں۔",
+  "images": [
+   "assets/100-soap-deal-0.jpg",
+   "assets/100-soap-deal-1.jpg",
+   "assets/100-soap-deal-2.jpg",
+   "assets/100-soap-deal-3.jpg",
+   "assets/100-soap-deal-4.jpg"
+  ],
+  "detailed_specs": [
+   "Deal mein kul 4 facial soaps",
+   "1. BIOAQUA Rice Extract Facial Soap",
+   "2. Glutathione Facial Soap",
+   "3. The Ordinary Niacinamide 10% + Zinc 1% Facial Soap",
+   "4. Kojic Acid Collagen Vitamin-C Facial Soap",
+   "Har soap asal box packing mein",
+   "Istemal: rozana face cleansing",
+   "Pehle patch test karein, aankhon se bachayein"
+  ],
+  "detailed_specs_ur": [
+   "ڈیل میں کل 4 فیشل صابن",
+   "1۔ بائیو ایکوا رائس ایکسٹریکٹ فیشل صابن",
+   "2۔ گلوٹاتھایون فیشل صابن",
+   "3۔ دی آرڈینری نیاسینامائیڈ 10 فیصد + زنک 1 فیصد فیشل صابن",
+   "4۔ کوجک ایسڈ کولاجن وٹامن سی فیشل صابن",
+   "ہر صابن اصل ڈبہ پیکنگ میں",
+   "استعمال: روزانہ منہ کی صفائی",
+   "پہلے پیچ ٹیسٹ کریں، آنکھوں سے بچائیں"
+  ],
+  "image_file": "assets/100-soap-deal-0.jpg"
+ },
+ {
   "id": 99,
   "name": "Decor and Gift Items Deal Candles Tissue Paper Gift Wrap Flowers",
   "price": 700,
