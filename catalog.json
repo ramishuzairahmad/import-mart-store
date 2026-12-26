@@ -1,5 +1,125 @@
 [
   {
+    "id": 103,
+    "name": "Thigh Knee Calf Compression Sleeves Pair Anti-Slip",
+    "price": 1199,
+    "old_price": 1850,
+    "lot_tag": "Imported Lot",
+    "category": "Health & Care",
+    "in_stock": true,
+    "is_sample": false,
+    "image_file": "assets/103-compression-sleeves-1.jpg",
+    "images": [
+      "assets/103-compression-sleeves-1.jpg",
+      "assets/103-compression-sleeves-2.jpg",
+      "assets/103-compression-sleeves-3.jpg",
+      "assets/103-compression-sleeves-4.jpg"
+    ],
+    "specs": [
+      "Anti-slip system with adjustable strap",
+      "3D knitting technology",
+      "Graduated compression",
+      "Breathable material, high elasticity",
+      "Gym, cycling, jogging, running aur bike ke liye"
+    ],
+    "tagline": "Anti-Slip Knee Support",
+    "tagline_ur": "اینٹی سلپ گھٹنا سہارا",
+    "description": "Long compression sleeves covering thigh, knee and calf with anti-slip adjustable strap, 3D knitting, graduated compression and breathable high-elasticity fabric. Comfortable knee support feel for gym, cycling, jogging, running, bike riding and daily physical activities. Asal qeemat Rs 1,850 hai, hamare store par sirf Rs 1,199 mein mile ga.",
+    "description_ur": "یہ لمبی کمپریشن سلیوز ران، گھٹنے اور پنڈلی کو ڈھانپتی ہیں۔ اینٹی سلپ ایڈجسٹ ایبل اسٹریپ، تھری ڈی بنائی، گریجویٹڈ کمپریشن اور ہوا دار لچک دار کپڑا۔ جم، سائیکلنگ، جاگنگ، رننگ، بائیک اور روزمرہ جسمانی سرگرمیوں میں گھٹنے کو سہارا محسوس ہوتا ہے۔ اصل قیمت 1850 روپے ہے، ہمارے اسٹور پر صرف 1199 روپے میں ملے گا۔",
+    "highlights": [
+      "Soft warm inner lining",
+      "Complete pair included",
+      "Grey aur blue rang — order par confirm karein",
+      "Best for winter days",
+      "Comfortable supportive feel"
+    ],
+    "highlights_ur": [
+      "نرم گرم اندرونی استر",
+      "مکمل جوڑا شامل",
+      "سرمئی اور نیلا رنگ — آرڈر پر کنفرم کریں",
+      "سردیوں کے دنوں کے لیے بہترین",
+      "آرام دہ سہارا محسوس ہو"
+    ],
+    "full_description": "Cold winter days can make knees feel stiff and uncomfortable, especially during morning walks, daily work and long hours at home. This pair of warm knee pads is made to give your knees a soft, warm and supportive feel in cold weather. The soft warm inner lining sits comfortably against the skin and helps keep the knee area covered and cosy, while the pad design makes them easy to wear under or over everyday clothing for walking, home use and winter outings. You receive a complete pair, so both knees get the same warmth and support. They are a simple comfort item for elders, walkers, office workers and anyone who wants extra warmth around the knees in winter. This is a brand new pair and stock is limited, so it is a good time to keep a pair ready before the cold gets stronger.",
+    "full_description_ur": "سردیوں کے ٹھنڈے دن گھٹنوں کو اکڑا ہوا اور بے آرام محسوس کرا سکتے ہیں، خاص طور پر صبح کی سیر، روزمرہ کے کام اور گھر میں لمبے اوقات کے دوران۔ گرم گھٹنے پیڈ کا یہ جوڑا سرد موسم میں آپ کے گھٹنوں کو نرم، گرم اور سہارا دینے والا احساس دینے کے لیے بنایا گیا ہے۔ نرم گرم اندرونی تہہ جلد کے ساتھ آرام سے رہتی ہے اور گھٹنے کے حصے کو ڈھکا ہوا اور گرم رکھنے میں مدد دیتی ہے، جبکہ پیڈ کا ڈیزائن انہیں سیر، گھر کے استعمال اور سردیوں میں باہر جانے کے لیے روزمرہ کے کپڑوں کے نیچے یا اوپر پہننا آسان بناتا ہے۔ آپ کو مکمل جوڑا ملتا ہے، اس لیے دونوں گھٹنوں کو ایک جیسی گرمی اور سہارا ملتا ہے۔ یہ بزرگوں، سیر کرنے والوں، دفتر میں کام کرنے والوں اور سردیوں میں گھٹنوں کے گرد اضافی گرمی چاہنے والے ہر شخص کے لیے سادہ آرام دہ چیز ہے۔ یہ بالکل نیا جوڑا ہے اور اسٹاک محدود ہے، اس لیے سردی بڑھنے سے پہلے ایک جوڑا تیار رکھنا اچھا وقت ہے۔",
+    "detailed_specs": [
+      {
+        "label": "Product Type",
+        "value": "Warm knee pads"
+      },
+      {
+        "label": "Pack",
+        "value": "One pair — both knees"
+      },
+      {
+        "label": "Lining",
+        "value": "Soft warm inner lining"
+      },
+      {
+        "label": "Colours",
+        "value": "Grey and blue — confirm on order"
+      },
+      {
+        "label": "Condition",
+        "value": "Brand new pair"
+      },
+      {
+        "label": "Best Season",
+        "value": "Winters"
+      },
+      {
+        "label": "Suitable For",
+        "value": "Daily walking, home use and winter outings — warmth and supportive feel"
+      },
+      {
+        "label": "Category",
+        "value": "Health & Care"
+      },
+      {
+        "label": "Check Warranty",
+        "value": "3-day check warranty"
+      }
+    ],
+    "detailed_specs_ur": [
+      {
+        "label": "پروڈکٹ کی قسم",
+        "value": "گرم گھٹنے کے پیڈ"
+      },
+      {
+        "label": "پیک",
+        "value": "ایک جوڑا — دونوں گھٹنے"
+      },
+      {
+        "label": "اندرونی تہہ",
+        "value": "نرم گرم اندرونی لائننگ"
+      },
+      {
+        "label": "رنگ",
+        "value": "سرمئی اور نیلا — آرڈر پر کنفرم کریں"
+      },
+      {
+        "label": "حالت",
+        "value": "بالکل نیا جوڑا"
+      },
+      {
+        "label": "بہترین موسم",
+        "value": "سردیاں"
+      },
+      {
+        "label": "کس کے لیے موزوں",
+        "value": "روزانہ چہل قدمی، گھر کا استعمال اور سردیوں میں باہر جانا — گرمائش اور سہارے کا احساس"
+      },
+      {
+        "label": "زمرہ",
+        "value": "صحت و نگہداشت"
+      },
+      {
+        "label": "چیک وارنٹی",
+        "value": "3 دن چیک وارنٹی"
+      }
+    ]
+  },
+  {
     "id": 102,
     "name": "QCF Diamond Blocks Elizabeth Tower Gift Series NO.9880 Building Blocks",
     "price": 800,
