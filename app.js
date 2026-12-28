@@ -83,7 +83,7 @@
   /* ---------- language: easy English default + Urdu toggle ---------- */
   var STRINGS = {
     en: {
-      navHome: 'Home', navProducts: 'Products', navCategories: 'Categories',
+      navHome: 'Home', navProducts: 'Products', navCategories: 'Category',
       navContact: 'Contact', navCart: 'Cart',
       waStrip: 'Join WhatsApp Group',
       happyStrip: '⭐ More Than 8000+ Happy Customers',
