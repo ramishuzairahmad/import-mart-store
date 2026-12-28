@@ -13,44 +13,41 @@ jobs:
       - name: Restore original photo paths
         run: |
           python3 - <<'PY'
-          import re, os, subprocess
+          import re, os, subprocess, json
           text = open('catalog.json').read()
           broken = sorted(set(re.findall(r'assets/(\d+)-enh-(\d+)\.jpg', text)), key=lambda x: (int(x[0]), int(x[1])))
           print('Broken enh references:', len(broken))
-          assets = os.listdir('assets')
+          old = json.loads(subprocess.check_output(['git','show','c4a0fac7f6774ce2b7b37c82adc7641f7271f9e4:catalog.json']))
+          prods = {p['id']: p for p in old.get('products', [])}
           commits = subprocess.check_output(['git','rev-list','--all']).decode().split()
           trees = {}
           def tree(c):
               if c not in trees:
-                  trees[c] = subprocess.check_output(['git','ls-tree','-r','--name-only',c,'--','assets']).decode().splitlines()
+                  trees[c] = subprocess.check_output(['git','ls-tree','-r','--name-only',c]).decode().splitlines()
               return trees[c]
           fixed = 0
           for pid, n in broken:
-              pat = re.compile(rf'^{pid}-(?!enh-|pro-).*-{n}\.jpg$')
-              cand = [a for a in assets if pat.match(a)]
-              src = 'current'
-              if not cand:
+              p = prods.get(int(pid), {})
+              imgs = p.get('images') or ([p.get('image_file')] if p.get('image_file') else [])
+              print('PRODUCT', pid, p.get('name'), 'old images:', imgs)
+              target = imgs[int(n)-1] if int(n)-1 < len(imgs) else None
+              if target and not os.path.exists(target):
                   for c in commits:
-                      hits = [p for p in tree(c) if pat.match(os.path.basename(p))]
-                      if hits:
-                          subprocess.check_call(['git','checkout',c,'--',hits[0]])
-                          cand = [os.path.basename(hits[0])]
-                          src = c[:7]
+                      if target in tree(c):
+                          subprocess.check_call(['git','checkout',c,'--',target])
+                          print('RESTORED FILE', target, 'from', c[:7])
                           break
-              if cand:
-                  old = f'assets/{pid}-enh-{n}.jpg'
-                  new = f'assets/{cand[0]}'
-                  text = text.replace(old, new)
+              if target and os.path.exists(target):
+                  text = text.replace(f'assets/{pid}-enh-{n}.jpg', target)
                   fixed += 1
-                  print('FIXED', old, '->', new, src)
+                  print('FIXED', pid, n, '->', target)
               else:
-                  print('UNRESOLVED', pid, n)
+                  print('UNRESOLVED', pid, n, target)
           open('catalog.json','w').write(text)
           print('Fixed count:', fixed)
           refs = sorted(set(re.findall(r'assets/[^" ]+\.(?:jpg|jpeg|png|webp)', text)))
           missing = [r for r in refs if not os.path.exists(r)]
-          print('Total image refs:', len(refs))
-          print('Missing after fix:', len(missing))
+          print('Total image refs:', len(refs), 'Missing after fix:', len(missing))
           for m in missing:
               print('MISSING', m)
           PY
@@ -60,5 +57,5 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add catalog.json assets
           git diff --cached --stat
-          git commit -m "Restore original product photos for broken enh image paths" || echo "Nothing to commit"
+          git commit -m "Restore remaining original product photos" || echo "Nothing to commit"
           git push
