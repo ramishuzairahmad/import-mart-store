@@ -1,0 +1,64 @@
+name: Fix broken product images
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Restore original photo paths
+        run: |
+          python3 - <<'PY'
+          import re, os, subprocess
+          text = open('catalog.json').read()
+          broken = sorted(set(re.findall(r'assets/(\d+)-enh-(\d+)\.jpg', text)), key=lambda x: (int(x[0]), int(x[1])))
+          print('Broken enh references:', len(broken))
+          assets = os.listdir('assets')
+          commits = subprocess.check_output(['git','rev-list','--all']).decode().split()
+          trees = {}
+          def tree(c):
+              if c not in trees:
+                  trees[c] = subprocess.check_output(['git','ls-tree','-r','--name-only',c,'--','assets']).decode().splitlines()
+              return trees[c]
+          fixed = 0
+          for pid, n in broken:
+              pat = re.compile(rf'^{pid}-(?!enh-|pro-).*-{n}\.jpg$')
+              cand = [a for a in assets if pat.match(a)]
+              src = 'current'
+              if not cand:
+                  for c in commits:
+                      hits = [p for p in tree(c) if pat.match(os.path.basename(p))]
+                      if hits:
+                          subprocess.check_call(['git','checkout',c,'--',hits[0]])
+                          cand = [os.path.basename(hits[0])]
+                          src = c[:7]
+                          break
+              if cand:
+                  old = f'assets/{pid}-enh-{n}.jpg'
+                  new = f'assets/{cand[0]}'
+                  text = text.replace(old, new)
+                  fixed += 1
+                  print('FIXED', old, '->', new, src)
+              else:
+                  print('UNRESOLVED', pid, n)
+          open('catalog.json','w').write(text)
+          print('Fixed count:', fixed)
+          refs = sorted(set(re.findall(r'assets/[^" ]+\.(?:jpg|jpeg|png|webp)', text)))
+          missing = [r for r in refs if not os.path.exists(r)]
+          print('Total image refs:', len(refs))
+          print('Missing after fix:', len(missing))
+          for m in missing:
+              print('MISSING', m)
+          PY
+      - name: Commit fix
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add catalog.json assets
+          git diff --cached --stat
+          git commit -m "Restore original product photos for broken enh image paths" || echo "Nothing to commit"
+          git push
