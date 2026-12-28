@@ -18,7 +18,8 @@ jobs:
           broken = sorted(set(re.findall(r'assets/(\d+)-enh-(\d+)\.jpg', text)), key=lambda x: (int(x[0]), int(x[1])))
           print('Broken enh references:', len(broken))
           old = json.loads(subprocess.check_output(['git','show','c4a0fac7f6774ce2b7b37c82adc7641f7271f9e4:catalog.json']))
-          prods = {p['id']: p for p in old.get('products', [])}
+          plist = old if isinstance(old, list) else old.get('products', [])
+          prods = {p['id']: p for p in plist}
           commits = subprocess.check_output(['git','rev-list','--all']).decode().split()
           trees = {}
           def tree(c):
