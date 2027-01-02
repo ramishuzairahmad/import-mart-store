@@ -1209,7 +1209,7 @@
   });
   applyLang(lang, false);
   track('page_view');
-  fetch('catalog.json', { cache: 'no-store' })
+  fetch('catalog.json')
     .then(function (res) { if (!res.ok) throw new Error('catalog load failed'); return res.json(); })
     .then(function (data) {
       products = (data || []).filter(function (p) { return p && p.name && p.price; });
