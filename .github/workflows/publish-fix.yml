@@ -2,7 +2,7 @@ name: Publish website fix zip
 on:
   push:
     branches: [main]
-    paths: ['Import-Mart-website-fix-fast.zip']
+    paths: ['Import-Mart-NOVA69-update.zip']
   workflow_dispatch:
 permissions:
   contents: write
@@ -15,7 +15,7 @@ jobs:
         run: |
           python3 - <<'PY'
           import zipfile, os, json, shutil, subprocess, sys, re
-          zname='Import-Mart-website-fix-fast.zip'
+          zname='Import-Mart-NOVA69-update.zip'
           if not os.path.exists(zname):
               print('zip not present, nothing to do'); sys.exit(0)
           out='/tmp/sitefix'
