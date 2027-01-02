@@ -1,0 +1,72 @@
+name: Publish website fix zip
+on:
+  push:
+    branches: [main]
+    paths: ['Import-Mart-website-fix-fast.zip']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unpack, verify and replace site files
+        run: |
+          python3 - <<'PY'
+          import zipfile, os, json, shutil, subprocess, sys, re
+          zname='Import-Mart-website-fix-fast.zip'
+          if not os.path.exists(zname):
+              print('zip not present, nothing to do'); sys.exit(0)
+          out='/tmp/sitefix'
+          shutil.rmtree(out, ignore_errors=True); os.makedirs(out)
+          with zipfile.ZipFile(zname) as z:
+              print('zip entries:', len(z.namelist()))
+              z.extractall(out)
+          cands=[]
+          for root,dirs,files in os.walk(out):
+              if '__MACOSX' in root: continue
+              if 'index.html' in files:
+                  cands.append(root)
+          print('index.html dirs:', cands)
+          if not cands: sys.exit('No index.html in zip')
+          src=sorted(cands, key=lambda p:(0 if os.path.exists(os.path.join(p,'catalog.json')) else 1, p.count(os.sep)))[0]
+          print('source dir:', src)
+          print('top level:', sorted(os.listdir(src)))
+          cat=os.path.join(src,'catalog.json')
+          if os.path.exists(cat):
+              data=json.load(open(cat,encoding='utf-8'))
+              prods=data if isinstance(data,list) else data.get('products',[])
+              print('products:', len(prods))
+              refs=[]
+              for p in prods:
+                  imgs=p.get('images') or ([p.get('image_file')] if p.get('image_file') else []) or ([p.get('image')] if p.get('image') else [])
+                  refs += [i for i in imgs if isinstance(i,str) and i and not i.startswith('http')]
+              print('picture refs:', len(refs))
+              missing=[r for r in refs if not os.path.exists(os.path.join(src,r.lstrip('./')))]
+              print('missing pictures:', len(missing), missing[:20])
+              if len(prods)<50: sys.exit('Too few products, aborting')
+              if missing: sys.exit('Missing pictures, aborting before replace')
+          total=0; count=0
+          for root,dirs,files in os.walk(src):
+              for f in files:
+                  count+=1; total+=os.path.getsize(os.path.join(root,f))
+          print('files:',count,'bytes:',total)
+          for name in os.listdir('.'):
+              if name in ('.git','.github',zname): continue
+              if os.path.isdir(name): shutil.rmtree(name)
+              else: os.remove(name)
+          for name in os.listdir(src):
+              if name in ('.git','.github','__MACOSX'): continue
+              s=os.path.join(src,name)
+              if os.path.isdir(s): shutil.copytree(s,name)
+              else: shutil.copy2(s,name)
+          os.remove(zname)
+          PY
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git status --short | head -50
+          if git diff --cached --quiet; then echo 'No changes'; exit 0; fi
+          git commit -m 'Publish Import Mart website fix (compressed pictures)'
+          git push
