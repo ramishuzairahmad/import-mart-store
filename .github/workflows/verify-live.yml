@@ -1,0 +1,47 @@
+name: Verify live pictures
+on:
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fetch every live product picture
+        run: |
+          python3 - <<'PY'
+          import urllib.request, json, time, concurrent.futures, sys
+          base='https://importmart.onrender.com/'
+          def get(u):
+              t=time.time()
+              req=urllib.request.Request(u, headers={'User-Agent':'Mozilla/5.0 verify'})
+              with urllib.request.urlopen(req, timeout=30) as r:
+                  b=r.read(); return r.status, r.headers.get('Content-Type'), b, time.time()-t
+          st,ct,b,dt=get(base)
+          print('homepage', st, ct, len(b), 'bytes', round(dt,2),'s')
+          st,ct,b,dt=get(base+'catalog.json')
+          print('catalog', st, len(b), 'bytes', round(dt,2),'s')
+          data=json.loads(b); prods=data if isinstance(data,list) else data.get('products',[])
+          print('products', len(prods))
+          refs=[]
+          for p in prods:
+              imgs=p.get('images') or ([p.get('image_file')] if p.get('image_file') else [])
+              for i in imgs: refs.append((p.get('name','?'), i))
+          print('picture refs', len(refs))
+          def check(x):
+              name,path=x
+              try:
+                  st,ct,b,dt=get(base+path.lstrip('./'))
+                  ok = st==200 and len(b)>1000 and b[:2]==b'\xff\xd8'
+                  return (name,path,st,ct,len(b),round(dt,2),ok)
+              except Exception as e:
+                  return (name,path,str(e),'',0,0,False)
+          t0=time.time()
+          with concurrent.futures.ThreadPoolExecutor(16) as ex:
+              res=list(ex.map(check, refs))
+          bad=[r for r in res if not r[-1]]
+          print('checked', len(res), 'ok', len(res)-len(bad), 'bad', len(bad), 'in', round(time.time()-t0,1),'s')
+          print('total picture MB', round(sum(r[4] for r in res)/1048576,2), 'avg KB', round(sum(r[4] for r in res)/len(res)/1024,1))
+          for r in res:
+              if 'QCF' in r[0] or 'Decor and Gift' in r[0]: print('SPOT', r)
+          for r in bad: print('BAD', r)
+          if bad: sys.exit(1)
+          PY
